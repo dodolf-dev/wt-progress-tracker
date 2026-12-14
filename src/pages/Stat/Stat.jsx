@@ -1,6 +1,6 @@
 // src/pages/Stat/Stat.jsx
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { progressTree } from '../../data/progressTree';
 import { theme } from '../../styles/theme';
 
@@ -51,10 +51,236 @@ const STORAGE_KEY = 'wt-progress-tracker-progress';
 
 const EXCLUDED_EVENT_IDS = new Set([]);
 
+const SL_HISTORY_STORAGE_KEY = 'wt-progress-tracker-sl-history';
+const SL_BASE_STORAGE_KEY = 'wt-progress-tracker-sl-base';
+
+// Calcule un pas d'échelle "propre" (1, 2, 2.5, 5 × 10^n) selon la hauteur en pixels
+const computeNiceTicks = (minVal, maxVal, plotHeightPx) => {
+  const targetTicks = Math.max(2, Math.floor(plotHeightPx / 38));
+  const rawRange = Math.max(maxVal - minVal, 1);
+  const roughStep = rawRange / targetTicks;
+  const magnitude = Math.pow(10, Math.floor(Math.log10(roughStep)));
+  const normalized = roughStep / magnitude;
+
+  let niceNormalized;
+  if (normalized <= 1) niceNormalized = 1;
+  else if (normalized <= 2) niceNormalized = 2;
+  else if (normalized <= 2.5) niceNormalized = 2.5;
+  else if (normalized <= 5) niceNormalized = 5;
+  else niceNormalized = 10;
+
+  const step = Math.max(1, Math.round(niceNormalized * magnitude));
+  const firstTick = Math.ceil(minVal / step) * step;
+  const ticks = [];
+  for (let v = firstTick; v <= maxVal; v += step) {
+    ticks.push(v);
+  }
+  return { ticks, step };
+};
+
+// Raccourcit les libellés longs d'actions pour l'axe X du graphique
+const getShortActionLabel = (label) => {
+  const map = [
+    [/^Temps\s+Jou[ée]/i, 'Temps jeu'],
+    [/^Capture\s+de\s+zones?/i, 'Captures'],
+    [/^Destruction\s+(?:de\s+cibles?|d['’\s]?(?:avions?|chars?|navires?|bases?))/i, 'Kills'],
+    [/^Temps\s+d['’\s]?activit[ée]/i, 'Activité'],
+    [/^Bonus\s+de\s+comp[ée]tence/i, 'Compétence'],
+    [/^Bonus\s+de\s+recherche/i, 'Bonus rech.'],
+    [/^Assistance\s+[àa]\s+la\s+destruction/i, 'Assists'],
+    [/^Prix$/i, 'Prix'],
+    [/^Coups?\s+critiques?/i, 'Critiques'],
+    [/^D[ée]g[âa]ts?\s+importants/i, 'Dégâts imp.'],
+    [/^D[ée]g[âa]ts?\s+inflig[ée]s?/i, 'Dégâts'],
+    [/^Destruction\s+d['’\s]?ennemis\s+rep[ée]r[ée]s?/i, 'Repérage'],
+    [/^Destructions?\s+de\s+munitions?/i, 'Munitions'],
+    [/^Touch[ée]s?\s+sur\s+l['’\s]?ennemi/i, 'Touchés'],
+    [/^R[ée]parations?\s+d['’\s]?alli[ée]s?/i, 'Réparations'],
+    [/^Exploration/i, 'Éclaireur'],
+    [/^Bombardement/i, 'Bases'],
+  ];
+  for (const [regex, short] of map) {
+    if (regex.test(label)) return short;
+  }
+  return label.length > 12 ? `${label.slice(0, 11)}…` : label;
+};
+
+const parseBattleReport = (raw) => {
+  const text = String(raw || '').replace(/\r/g, '');
+  const rawLines = text.split('\n').filter((line) => line.trim().length > 0);
+  const lines = rawLines.map((line) => line.trim());
+
+  const sessionMatch = text.match(/\bSession(?:\s*(?:ID|#|n[°o]|num[eé]ro))?\s*[:：#]?\s*([A-Za-z0-9_-]+)/i);
+  const battle = (lines.find((line) => /^(?:Victoire|Défaite|Égalité)\s+en\s+/i.test(line)) ||
+    lines.find((line) => /(?:arctique|désert|urbain|forêt|base polaire)/i.test(line)) || 'Bataille')
+    .replace(/\s*Temps Joué.*$/i, '').trim();
+
+  const parseSignedNumber = (value) => {
+    const cleaned = String(value || '').replace(/[\s\u00a0\u202f.,]/g, '');
+    const num = Number(cleaned);
+    return Number.isFinite(num) ? num : 0;
+  };
+  const parseNumber = (value) => Math.max(0, parseSignedNumber(value));
+
+  // Privilégie le total net en bas du rapport ("Total: 88709 SL, ...") sinon "Gagné: 88969 SL"
+  const netSlMatch = text.match(/^Total\s*[:：]\s*([+-]?[\d\s\u00a0\u202f.,]+)\s*SL/im);
+  const slMatch = netSlMatch ||
+    text.match(/Gagn[ée]\s*[:：]?\s*([+-]?[\d\s\u00a0\u202f.,]+)\s*SL/i) ||
+    text.match(/SL gagn[ée]s?\s*[:：]?\s*([+-]?[\d\s\u00a0\u202f.,]+)/i);
+
+  // 1. Extraction de "Temps Joué   13:24   2888 RP" (même s'il est sur la ligne du titre)
+  const playTimeMatch = text.match(/Temps\s+Jou[ée][^\d\n]*(\d{1,3}:\d{2})[^\d\n]*([\d\s\u00a0\u202f.,]+)\s*RP\b/i);
+  const playTime = playTimeMatch ? playTimeMatch[1] : null;
+  const playTimeRp = playTimeMatch ? parseNumber(playTimeMatch[2]) : null;
+
+  // 2. Extraction de l'unité recherchée (1 ou 2 lignes)
+  let researchedVehicle = null;
+  let targetSummaryRp = null;
+  let targetRp = null;
+
+  const targetSummaryLine = lines.find((line) =>
+    /\bRP\b/i.test(line) && /:\s*[\d\s\u00a0\u202f.,]+\s*RP\s*:\s*[\d\s\u00a0\u202f.,]+\s*RP\s*$/i.test(line)
+  );
+  if (targetSummaryLine) {
+    const match = targetSummaryLine.match(/^(.+?)\s*:\s*([\d\s\u00a0\u202f.,]+)\s*RP\s*:\s*([\d\s\u00a0\u202f.,]+)\s*RP\s*$/i);
+    if (match) {
+      researchedVehicle = match[1].trim();
+      targetSummaryRp = parseNumber(match[2]);
+      targetRp = parseNumber(match[3]);
+    }
+  }
+
+  const researchedHeaderIdx = lines.findIndex((line) => /^(?:Unité recherchée|Véhicule recherché|Recherche en cours)\s*[:：]/i.test(line));
+  if (!researchedVehicle && researchedHeaderIdx !== -1) {
+    const headerLine = lines[researchedHeaderIdx];
+    const inlineContent = headerLine.replace(/^(?:Unité recherchée|Véhicule recherché|Recherche en cours)\s*[:：]\s*/i, '').trim();
+    const candidateLine = inlineContent || lines[researchedHeaderIdx + 1] || '';
+    const candidateMatch = candidateLine.match(/^(.+?)\s*[:：]\s*([\d\s\u00a0\u202f.,]+)\s*RP\s*$/i);
+    if (candidateMatch) {
+      researchedVehicle = candidateMatch[1].trim();
+      targetRp = parseNumber(candidateMatch[2]);
+    } else if (candidateLine) {
+      researchedVehicle = candidateLine.replace(/\s*[:：]\s*[\d\s\u00a0\u202f.,]+\s*RP\s*$/i, '').trim();
+    }
+  }
+
+  if (researchedVehicle && targetRp === null) {
+    const targetLine = lines.find((line) => line.startsWith(researchedVehicle) && /\bRP\b/i.test(line));
+    const match = targetLine && targetLine.match(/([\d\s\u00a0\u202f.,]+)\s*RP/i);
+    if (match) targetRp = parseNumber(match[1]);
+  }
+
+  // 3. Extraction des véhicules ("Progrès de recherche")
+  const vehicleLines = [];
+  const vehicleLineRegex = /^(.+?)\s*[:：]\s*([\d\s\u00a0\u202f.,]+)\s*RP\s*$/i;
+  lines.forEach((line) => {
+    if (
+      /^Temps\s+Jou[ée]/i.test(line) ||
+      /^Tous les véhicules\s*:/i.test(line) ||
+      line === targetSummaryLine ||
+      /\d+%\s+\d{1,3}:\d{2}/.test(line)
+    ) return;
+    const match = line.match(vehicleLineRegex);
+    if (!match) return;
+    const name = match[1].trim();
+    if (/^(?:total|rp total|gagné|unité recherchée|véhicule recherché|recherche en cours)$/i.test(name)) return;
+    if (researchedVehicle && name.toLowerCase() === researchedVehicle.toLowerCase()) return;
+    vehicleLines.push({ name, rp: parseNumber(match[2]) });
+  });
+
+  // Repli si le rapport n'affiche pas le détail RP par véhicule en bas (ex: batailles aériennes)
+  if (vehicleLines.length === 0) {
+    const damagedMatch = text.match(/V[ée]hicules?\s+endommag[ée]s?\s*[:：]\s*([^\n]+)/i);
+    const fallbackVehicle = damagedMatch
+      ? damagedMatch[1].split(',')[0].trim()
+      : (() => {
+          const detailLine = lines.find((l) => /^\d{1,3}:\d{2}\s+.+?\s+\d+\s+points de score/i.test(l));
+          if (!detailLine) return null;
+          const m = detailLine.match(/^\d{1,3}:\d{2}\s+(.+?)\s{2,}/);
+          return m ? m[1].trim() : null;
+        })();
+
+    const crpMatch = text.match(/Gagn[ée]\s*[:：]?\s*[\d\s\u00a0\u202f.,]+\s*SL\s*,\s*([\d\s\u00a0\u202f.,]+)\s*CRP/i);
+    const fallbackRp = crpMatch ? parseNumber(crpMatch[1]) : targetRp;
+
+    if (fallbackVehicle && fallbackRp > 0) {
+      vehicleLines.push({ name: fallbackVehicle, rp: fallbackRp });
+    }
+  }
+
+  // 4. Extraction des catégories d'actions
+  const actionLines = [];
+  if (playTimeRp !== null && playTimeRp > 0) {
+    actionLines.push({ name: 'Temps joué', rp: playTimeRp });
+  }
+
+  // Extraction explicite de "Temps d'activité" même s'il n'est pas en début de ligne
+  const activityMatch = text.match(/Temps\s+d['’\s]?activit[ée][^\n]*?\b([\d\s\u00a0\u202f.,]+)\s*RP\b/i);
+  if (activityMatch) {
+    const activityRp = parseNumber(activityMatch[1]);
+    if (activityRp > 0) {
+      actionLines.push({ name: "Temps d'activité", rp: activityRp });
+    }
+  }
+
+  const VALID_ACTION_REGEX = /^(?:Capture\s+de\s+zones?|Destruction\s+(?:de\s+cibles?|d['’\s]?(?:avions?|chars?|navires?|bases?))|Bonus\s+de\s+comp[ée]tence|Bonus\s+de\s+recherche\s+de\s+v[ée]hicule|Assistance\s+[àa]\s+la\s+destruction|Prix|R[ée]compenses?\s+et\s+prix|Coups?\s+critiques?(?:\s+inflig[ée]s?)?|D[ée]g[âa]ts?(?:\s+importants)?\s+inflig[ée]s?|Destruction\s+d['’\s]?ennemis\s+rep[ée]r[ée]s?|Destructions?\s+de\s+munitions?|Touch[ée]s?\s+sur\s+l['’\s]?ennemi|R[ée]parations?\s+d['’\s]?alli[ée]s?|Exploration|Rep[ée]rage\s+des\s+adversaires|Bombardement\s+de\s+bases?)\b/i;
+
+  lines.forEach((line) => {
+    if (!VALID_ACTION_REGEX.test(line)) return;
+
+    const actionMatch = line.match(/^(.+?)\s+([\d\s\u00a0\u202f.,]+)\s*RP\b/i);
+    if (!actionMatch) return;
+
+    const rp = parseNumber(actionMatch[2]);
+    if (rp <= 0) return;
+
+    const cleanName = actionMatch[1]
+      .replace(/\s+\d{1,3}:\d{2}\s*$/, '')
+      .replace(/\s+[\d\s\u00a0\u202f.,]+\s*SL\s*$/i, '')
+      .replace(/\s+\d+\s*$/, '')
+      .trim();
+
+    if (cleanName) {
+      actionLines.push({ name: cleanName, rp });
+    }
+  });
+
+  const explicitAllRp = text.match(/Tous les véhicules\s*[:：]?\s*([\d\s\u00a0\u202f.,]+)\s*RP/i) ||
+    text.match(/(?:RP de tous les véhicules|RP total véhicules|Total RP véhicules)\s*[:：]?\s*([\d\s\u00a0\u202f.,]+)\s*RP/i);
+  const allVehicleRp = explicitAllRp
+    ? parseNumber(explicitAllRp[1])
+    : vehicleLines.reduce((sum, vehicle) => sum + vehicle.rp, 0);
+
+  const sl = slMatch ? parseSignedNumber(slMatch[1]) : null;
+  if (sl === null || !researchedVehicle || targetRp === null) return null;
+
+  const fingerprintSource = text.replace(/\s+/g, ' ').trim();
+  let fingerprint = 2166136261;
+  for (let i = 0; i < fingerprintSource.length; i += 1) {
+    fingerprint ^= fingerprintSource.charCodeAt(i);
+    fingerprint = Math.imul(fingerprint, 16777619);
+  }
+  const session = sessionMatch ? sessionMatch[1] : `auto-${(fingerprint >>> 0).toString(16)}`;
+  return {
+    session,
+    battle,
+    sl,
+    playTime,
+    playTimeRp,
+    researchedVehicle,
+    targetSummaryRp,
+    targetRp,
+    vehicleLines,
+    actionLines,
+    allVehicleRp,
+  };
+};
+
+
 /*
- * Exclusions manuelles pour la heatmap
- * Format: { countryName: { typeKey: [rankNames] } }
- * Utile pour les cas où des données existent mais doivent être ignorées
+- Exclusions manuelles pour la heatmap
+- Format: { countryName: { typeKey: [rankNames] } }
+- Utile pour les cas où des données existent mais doivent être ignorées
  */
 const EXCLUDED_RANKS = {
   // Exemple: Israel: { Avion: ['I', 'II', 'III'] },
@@ -192,12 +418,12 @@ const areAllModsCompleted = (vehicleData, progressEntry) => {
 };
 
 /*
- * Retourne tous les véhicules réels d'un rang.
+- Retourne tous les véhicules réels d'un rang.
  *
- * Certains éléments de progressTree sont des groupes possédant
- * des children. On conserve ici le même comportement que le code
- * original : le groupe lui-même n'est pas compté, seuls ses enfants
- * sont considérés comme véhicules.
+- Certains éléments de progressTree sont des groupes possédant
+- des children. On conserve ici le même comportement que le code
+- original : le groupe lui-même n'est pas compté, seuls ses enfants
+- sont considérés comme véhicules.
  */
 const getRankVehicles = (rank) => {
   const vehicles = [];
@@ -218,12 +444,12 @@ const getRankVehicles = (rank) => {
 };
 
 /*
- * Détermine si un véhicule est "commun" ou "non commun"
- * 
- * Commun : premium === false, squadron === false, event === false
- * Non commun : premium === true, squadron === true, event === true
- * 
- * Les véhicules dans FORCED_COMMON_VEHICLES sont toujours considérés comme communs
+- Détermine si un véhicule est "commun" ou "non commun"
+- 
+- Commun : premium === false, squadron === false, event === false
+- Non commun : premium === true, squadron === true, event === true
+- 
+- Les véhicules dans FORCED_COMMON_VEHICLES sont toujours considérés comme communs
  */
 const getVehicleCategory = (vehicle) => {
   // Forcer en commun
@@ -243,6 +469,51 @@ const getVehicleCategory = (vehicle) => {
 
 const Stat = () => {
   const [progressData, setProgressData] = useState(null);
+  const [slHistory, setSlHistory] = useState([]);
+  const [baseSl, setBaseSl] = useState(0);
+  const [battleReportText, setBattleReportText] = useState('');
+  const [reportMessage, setReportMessage] = useState('');
+  const [hoveredBattle, setHoveredBattle] = useState(null);
+  const [pinnedBattleSession, setPinnedBattleSession] = useState(null);
+  const [chartTab, setChartTab] = useState('Par char');
+  const [hoveredBarIndex, setHoveredBarIndex] = useState(null);
+  const [mainChartSize, setMainChartSize] = useState({ height: 220, minWidth: 0 });
+  const [chartSize, setChartSize] = useState({ height: 185, minWidth: 0 });
+  const battleTooltipRef = useRef(null);
+  const tooltipCloseTimeoutRef = useRef(null);
+
+  const openBattleTooltip = (entry, clientX, clientY, capitalAfter = null) => {
+    if (tooltipCloseTimeoutRef.current) {
+      clearTimeout(tooltipCloseTimeoutRef.current);
+      tooltipCloseTimeoutRef.current = null;
+    }
+    setHoveredBattle({ entry, clientX, clientY, capitalAfter });
+  };
+
+  const scheduleCloseBattleTooltip = () => {
+    if (tooltipCloseTimeoutRef.current) {
+      clearTimeout(tooltipCloseTimeoutRef.current);
+    }
+    tooltipCloseTimeoutRef.current = setTimeout(() => {
+      setHoveredBattle(null);
+      tooltipCloseTimeoutRef.current = null;
+    }, 120);
+  };
+
+  useEffect(() => {
+    const handleOutsidePointerDown = (event) => {
+      if (event.target.closest?.('[data-battle-tooltip], [data-battle-point], [data-battle-chart]')) return;
+      setPinnedBattleSession(null);
+    };
+    document.addEventListener('pointerdown', handleOutsidePointerDown);
+    return () => {
+      document.removeEventListener('pointerdown', handleOutsidePointerDown);
+      if (tooltipCloseTimeoutRef.current) {
+        clearTimeout(tooltipCloseTimeoutRef.current);
+      }
+    };
+  }, []);
+
   const [expandedCountry, setExpandedCountry] = useState(null);
   const [expandedType, setExpandedType] = useState(null);
   const [expandedRank, setExpandedRank] = useState(null);
@@ -259,6 +530,88 @@ const Stat = () => {
     setFilterType('all');
     setFilterRank('all');
     setFilterCategory('all');
+  };
+
+  useEffect(() => {
+    try {
+      const savedHistory = localStorage.getItem(SL_HISTORY_STORAGE_KEY);
+      if (savedHistory) setSlHistory(JSON.parse(savedHistory));
+      const savedBaseSl = localStorage.getItem(SL_BASE_STORAGE_KEY);
+      if (savedBaseSl !== null) setBaseSl(Number(savedBaseSl) || 0);
+    } catch (error) {
+      console.warn('Erreur de lecture de l’historique SL', error);
+    }
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem(SL_HISTORY_STORAGE_KEY, JSON.stringify(slHistory));
+  }, [slHistory]);
+
+  useEffect(() => {
+    localStorage.setItem(SL_BASE_STORAGE_KEY, String(baseSl));
+  }, [baseSl]);
+
+  const startMainChartResize = (event, currentHeight, currentWidth) => {
+    event.preventDefault();
+    const startX = event.clientX;
+    const startY = event.clientY;
+
+    const onPointerMove = (moveEvent) => {
+      const nextHeight = Math.max(150, Math.min(700, currentHeight + (moveEvent.clientY - startY)));
+      const nextWidth = Math.max(320, Math.min(2400, currentWidth + (moveEvent.clientX - startX)));
+      setMainChartSize({ height: nextHeight, minWidth: nextWidth });
+    };
+
+    const onPointerUp = () => {
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
+    };
+
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+  };
+
+  const startChartResize = (event, currentHeight, currentWidth) => {
+    event.preventDefault();
+    const startX = event.clientX;
+    const startY = event.clientY;
+
+    const onPointerMove = (moveEvent) => {
+      const nextHeight = Math.max(140, Math.min(700, currentHeight + (moveEvent.clientY - startY)));
+      const nextWidth = Math.max(360, Math.min(2400, currentWidth + (moveEvent.clientX - startX)));
+      setChartSize({ height: nextHeight, minWidth: nextWidth });
+    };
+
+    const onPointerUp = () => {
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
+    };
+
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+  };
+
+  const handleBattleReportPaste = (event) => {
+    const pastedText = event.clipboardData?.getData('text') || '';
+    if (!pastedText.trim()) return;
+    event.preventDefault();
+    const parsed = parseBattleReport(pastedText);
+    // Le rapport est traité directement depuis le presse-papiers : ne pas le conserver dans la zone.
+    setBattleReportText('');
+    if (!parsed) {
+      setReportMessage('Rapport non reconnu : vérifie l’identifiant Session, les SL gagnés et les RP du véhicule recherché.');
+      return;
+    }
+    setReportMessage('');
+    setSlHistory((current) => {
+      const existingIndex = current.findIndex((entry) => String(entry.session) === String(parsed.session));
+      if (existingIndex !== -1) {
+        const updated = [...current];
+        updated[existingIndex] = parsed;
+        return updated;
+      }
+      return [...current, parsed];
+    });
   };
 
   useEffect(() => {
@@ -283,8 +636,8 @@ const Stat = () => {
   };
 
   /*
-   * Fonction utilitaire pour vérifier si un véhicule doit être inclus
-   * selon les filtres actuels (pays, type, rang, catégorie)
+- Fonction utilitaire pour vérifier si un véhicule doit être inclus
+- selon les filtres actuels (pays, type, rang, catégorie)
    */
   const shouldIncludeVehicle = (vehicle, countryName, vehicleType, rankName) => {
     if (!vehicle?.id) return false;
@@ -301,9 +654,9 @@ const Stat = () => {
   };
 
   /*
-   * Calcule les statistiques d'un ensemble de véhicules.
-   * Cette fonction sert à la fois pour les statistiques globales
-   * et pour les cartes de pays.
+- Calcule les statistiques d'un ensemble de véhicules.
+- Cette fonction sert à la fois pour les statistiques globales
+- et pour les cartes de pays.
    */
   const calculateVehicleStats = (vehicles) => {
     const stats = {
@@ -333,7 +686,7 @@ const Stat = () => {
       const prog = progressData?.[vehicle.id] || {};
       const purchased = prog.purchased === true;
       if (purchased && areAllModsCompleted(vehicle, prog)) {
-      stats.modsComplete++;
+        stats.modsComplete++;
       }
 
       const isSpecial =
@@ -389,7 +742,7 @@ const Stat = () => {
   };
 
   /*
-   * Calcule les statistiques globales avec les filtres appliqués
+- Calcule les statistiques globales avec les filtres appliqués
    */
   const getGlobalStats = () => {
     const vehicles = [];
@@ -429,7 +782,7 @@ const Stat = () => {
 
 
   /*
-   * Calcule les totaux SL/RP pour un pays et un type avec les filtres
+- Calcule les totaux SL/RP pour un pays et un type avec les filtres
    */
   const getTotalsForCountryAndType = (countryName, type) => {
     const treeKey = `${countryName}_${type}`;
@@ -516,7 +869,7 @@ const Stat = () => {
   };
 
   /*
-   * Calcule les totaux SL/RP pour un rang avec les filtres
+- Calcule les totaux SL/RP pour un rang avec les filtres
    */
   const getTotalsForRank = (countryName, type, rank) => {
     const treeKey = `${countryName}_${type}`;
@@ -596,7 +949,7 @@ const Stat = () => {
   };
 
   /*
-   * Statistiques détaillées d'un rang avec les filtres
+- Statistiques détaillées d'un rang avec les filtres
    */
   const getRankStats = (countryName, typeKey, rank) => {
     const treeKey = `${countryName}_${typeKey}`;
@@ -681,8 +1034,8 @@ const Stat = () => {
         if (crewLevel >= 3) stats.aceCrew++;
 
         if (purchased && areAllModsCompleted(v, prog)) {
-  stats.modsComplete++;
-}
+          stats.modsComplete++;
+        }
       }
     };
 
@@ -723,8 +1076,8 @@ const Stat = () => {
   };
 
   /*
-   * Statistiques simplifiées pour la carte pays
-   * avec tous les filtres appliqués
+- Statistiques simplifiées pour la carte pays
+- avec tous les filtres appliqués
    */
   const getNationCardStats = (countryName) => {
     const stats = {
@@ -780,7 +1133,7 @@ const Stat = () => {
 
             // Modifications complètes
             if (purchased && areAllModsCompleted(v, prog)) {
-            stats.modsComplete++;
+              stats.modsComplete++;
             }
 
             // Équipage expert (cumulatif)
@@ -868,10 +1221,10 @@ const Stat = () => {
   };
 
   /*
-   * PARTIE 9 - Heatmap
-   * Calcule le pourcentage de véhicules possédés pour un pays et un rang donnés,
-   * en tenant compte de tous les filtres.
-   * Retourne null si aucun véhicule n'existe à ce rang.
+- PARTIE 9 - Heatmap
+- Calcule le pourcentage de véhicules possédés pour un pays et un rang donnés,
+- en tenant compte de tous les filtres.
+- Retourne null si aucun véhicule n'existe à ce rang.
    */
   const getRankCompletion = (countryName, rankName) => {
     let total = 0;
@@ -971,7 +1324,7 @@ const Stat = () => {
       : 0;
 
   /*
-   * Styles communs au nouveau dashboard.
+- Styles communs au nouveau dashboard.
    */
   const cardStyle = {
     backgroundColor: theme.colors.surface,
@@ -1387,6 +1740,990 @@ const Stat = () => {
             <GeIcon />
           </span>
         </div>
+      </div>
+
+      {/* ========================================================= */}
+      {/* BATTLELOG                                                 */}
+      {/* ========================================================= */}
+      <div
+        style={{
+          ...cardStyle,
+          padding: '20px',
+          marginBottom: '20px',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '12px',
+            marginBottom: '12px',
+          }}
+        >
+          <div style={{ fontWeight: 'bold', color: theme.colors.text }}>
+            Battlelog
+          </div>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            <label
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                fontSize: '0.85rem',
+                color: theme.colors.textMuted,
+              }}
+            >
+              <span>Capital de départ :</span>
+              <input
+                type="number"
+                step="1000"
+                value={baseSl}
+                onChange={(event) => {
+                  const val = event.target.value;
+                  setBaseSl(val === '' ? 0 : Number(val) || 0);
+                }}
+                style={{
+                  width: '130px',
+                  padding: '5px 8px',
+                  borderRadius: theme.radius.sm,
+                  border: `1px solid ${theme.colors.border}`,
+                  background: theme.colors.surfaceLight,
+                  color: theme.colors.text,
+                  font: 'inherit',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              />
+              <SlIcon size="1.1em" />
+            </label>
+
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                padding: '5px 10px',
+                borderRadius: theme.radius.sm,
+                background: theme.colors.surfaceLight,
+                border: `1px solid ${theme.colors.border}`,
+                fontSize: '0.85rem',
+                color: theme.colors.text,
+                fontWeight: '600',
+              }}
+            >
+              <span style={{ color: theme.colors.textMuted, fontWeight: '400', marginRight: '6px' }}>
+                Capital actuel :
+              </span>
+              {(baseSl + slHistory.reduce((sum, entry) => sum + entry.sl, 0)).toLocaleString('fr-FR')}
+              <SlIcon size="1.1em" />
+            </div>
+          </div>
+        </div>
+        <textarea
+          value={battleReportText}
+          onChange={(event) => setBattleReportText(event.target.value)}
+          onPaste={handleBattleReportPaste}
+          placeholder="Colle un rapport de bataille…"
+          rows={1}
+          style={{
+            width: '100%',
+            boxSizing: 'border-box',
+            height: '42px',
+            minHeight: '42px',
+            maxHeight: '42px',
+            resize: 'none',
+            overflow: 'hidden',
+            padding: '8px 10px',
+            borderRadius: theme.radius.sm,
+            border: `1px solid ${theme.colors.border}`,
+            background: theme.colors.surfaceLight,
+            color: theme.colors.text,
+            font: 'inherit',
+          }}
+        />
+        {reportMessage && (
+          <div role="status" style={{ color: theme.colors.textMuted, fontSize: '0.85rem', marginTop: '8px' }}>
+            {reportMessage}
+          </div>
+        )}
+        <button
+          type="button"
+          onClick={() => {
+            setSlHistory((current) => current.slice(0, -1));
+            setReportMessage('');
+          }}
+          disabled={slHistory.length === 0}
+          style={{
+            marginTop: '10px',
+            padding: '7px 12px',
+            borderRadius: theme.radius.sm,
+            border: `1px solid ${theme.colors.border}`,
+            background: theme.colors.surfaceLight,
+            color: theme.colors.text,
+            cursor: slHistory.length === 0 ? 'not-allowed' : 'pointer',
+            opacity: slHistory.length === 0 ? 0.5 : 1,
+            font: 'inherit',
+            fontSize: '0.85rem',
+          }}
+        >
+          Annuler le dernier ajout
+        </button>
+        {(slHistory.length > 0 || baseSl !== 0) && (() => {
+          // Construction des points cumulés : point 0 = capital de départ, puis +SL à chaque bataille
+          let runningCapital = baseSl;
+          const cumulativePoints = [
+            {
+              key: 'base-sl',
+              isBase: true,
+              capital: runningCapital,
+              delta: 0,
+              entry: null,
+            },
+            ...slHistory.map((entry) => {
+              runningCapital += entry.sl;
+              return {
+                key: entry.session,
+                isBase: false,
+                capital: runningCapital,
+                delta: entry.sl,
+                entry,
+              };
+            }),
+          ];
+
+          const capitals = cumulativePoints.map((p) => p.capital);
+          const minCap = Math.min(...capitals);
+          const maxCap = Math.max(...capitals);
+          const span = maxCap - minCap;
+          const padRange = span === 0 ? Math.max(Math.abs(maxCap) * 0.05, 10000) : span * 0.12;
+          const yMin = minCap - padRange;
+          const yMax = maxCap + padRange;
+          const yRange = Math.max(yMax - yMin, 1);
+
+          const defaultMainMinWidth = Math.max(320, cumulativePoints.length * 56);
+          const effectiveMainMinWidth = Math.max(defaultMainMinWidth, mainChartSize.minWidth || 0);
+          const isMainResized = mainChartSize.height !== 220 || mainChartSize.minWidth > 0;
+
+          const width = effectiveMainMinWidth;
+          const height = mainChartSize.height;
+          const padLeft = 92;
+          const padRight = 24;
+          const padTop = 22;
+          const padBottom = 24;
+          const plotW = Math.max(width - padLeft - padRight, 10);
+          const plotH = Math.max(height - padTop - padBottom, 10);
+
+          // Échelle dynamique adaptée au zoom / étirement vertical
+          const { ticks: yTicks, step: yStep } = computeNiceTicks(yMin, yMax, plotH);
+
+          const getPointCoords = (pt, index) => {
+            const x = cumulativePoints.length === 1
+              ? padLeft + plotW / 2
+              : padLeft + (index * plotW) / (cumulativePoints.length - 1);
+            const y = padTop + plotH - ((pt.capital - yMin) / yRange) * plotH;
+            return { x, y };
+          };
+
+          const baseY = padTop + plotH - ((baseSl - yMin) / yRange) * plotH;
+          const polylinePoints = cumulativePoints
+            .map((pt, index) => {
+              const { x, y } = getPointCoords(pt, index);
+              return `${x},${y}`;
+            })
+            .join(' ');
+          const firstX = getPointCoords(cumulativePoints[0], 0).x;
+          const lastX = getPointCoords(cumulativePoints[cumulativePoints.length - 1], cumulativePoints.length - 1).x;
+          const areaPoints = `${firstX},${padTop + plotH} ${polylinePoints} ${lastX},${padTop + plotH}`;
+
+          const tooltipRowDivider = '1px solid rgba(255, 255, 255, 0.18)';
+          const selectedBattle = slHistory.find((entry) => String(entry.session) === String(pinnedBattleSession));
+
+          return (
+            <div style={{ marginTop: '18px' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  flexWrap: 'wrap',
+                  gap: '8px',
+                  marginBottom: '8px',
+                }}
+              >
+                <div style={{ color: theme.colors.textMuted, fontSize: '0.85rem' }}>
+                  {slHistory.length} bataille{slHistory.length > 1 ? 's' : ''} enregistrée{slHistory.length > 1 ? 's' : ''} · Échelle : {yStep.toLocaleString('fr-FR')} SL / palier
+                </div>
+
+                {isMainResized && (
+                  <button
+                    type="button"
+                    onClick={() => setMainChartSize({ height: 220, minWidth: 0 })}
+                    title="Réinitialiser la taille du graphique"
+                    style={{
+                      padding: '4px 10px',
+                      borderRadius: theme.radius.sm,
+                      border: `1px solid ${theme.colors.border}`,
+                      backgroundColor: theme.colors.surfaceLight,
+                      color: theme.colors.textMuted,
+                      cursor: 'pointer',
+                      fontSize: '0.78rem',
+                    }}
+                  >
+                    ↺ Taille
+                  </button>
+                )}
+              </div>
+
+              <div
+                style={{
+                  position: 'relative',
+                  backgroundColor: theme.colors.surfaceLight,
+                  border: `1px solid ${theme.colors.border}`,
+                  borderRadius: theme.radius.md,
+                  padding: '10px 12px 18px 12px',
+                  userSelect: 'none',
+                }}
+              >
+                <div style={{ width: '100%', overflowX: 'auto' }}>
+                  <div style={{ position: 'relative', width: '100%', minWidth: `${effectiveMainMinWidth}px` }}>
+                    <svg
+                      viewBox={`0 0 ${width} ${height}`}
+                      style={{ width: '100%', height: `${height}px`, display: 'block' }}
+                      role="img"
+                      aria-label="Évolution du capital SL par bataille"
+                    >
+                      <defs>
+                        <linearGradient id="slCapitalAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stopColor={theme.colors.accent} stopOpacity="0.28" />
+                          <stop offset="100%" stopColor={theme.colors.accent} stopOpacity="0.02" />
+                        </linearGradient>
+                      </defs>
+
+                      {/* Axe vertical Y */}
+                      <line
+                        x1={padLeft}
+                        y1={padTop}
+                        x2={padLeft}
+                        y2={padTop + plotH}
+                        stroke={theme.colors.border}
+                      />
+
+                      {/* Graduations dynamiques de l'échelle SL selon le zoom/étirement */}
+                      {yTicks.map((tickVal) => {
+                        const tickY = padTop + plotH - ((tickVal - yMin) / yRange) * plotH;
+                        return (
+                          <g key={`ytick-${tickVal}`}>
+                            <line
+                              x1={padLeft}
+                              y1={tickY}
+                              x2={width - padRight}
+                              y2={tickY}
+                              stroke="rgba(255, 255, 255, 0.14)"
+                              strokeDasharray="3 3"
+                            />
+                            <line
+                              x1={padLeft - 4}
+                              y1={tickY}
+                              x2={padLeft}
+                              y2={tickY}
+                              stroke={theme.colors.textMuted}
+                            />
+                            <text
+                              x={padLeft - 8}
+                              y={tickY}
+                              textAnchor="end"
+                              dominantBaseline="middle"
+                              fill={theme.colors.textMuted}
+                              fontSize="11"
+                            >
+                              {tickVal.toLocaleString('fr-FR')} SL
+                            </text>
+                          </g>
+                        );
+                      })}
+
+                      {/* Ligne de référence du capital de départ */}
+                      <line
+                        x1={padLeft}
+                        y1={baseY}
+                        x2={width - padRight}
+                        y2={baseY}
+                        stroke={theme.colors.accent}
+                        strokeOpacity="0.45"
+                        strokeDasharray="5 4"
+                      />
+
+                      {/* Axe bas */}
+                      <line
+                        x1={padLeft}
+                        y1={padTop + plotH}
+                        x2={width - padRight}
+                        y2={padTop + plotH}
+                        stroke={theme.colors.border}
+                      />
+
+                      {/* Aire sous la courbe */}
+                      {cumulativePoints.length > 1 && (
+                        <polygon points={areaPoints} fill="url(#slCapitalAreaGrad)" />
+                      )}
+
+                      {/* Courbe du capital cumulé */}
+                      {cumulativePoints.length > 1 && (
+                        <polyline
+                          points={polylinePoints}
+                          fill="none"
+                          stroke={theme.colors.accent}
+                          strokeWidth="2.5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      )}
+
+                      {/* Points : point 0 = capital initial, points suivants = capital cumulé */}
+                      {cumulativePoints.map((pt, index) => {
+                        const { x, y } = getPointCoords(pt, index);
+                        if (pt.isBase) {
+                          return (
+                            <g key={pt.key}>
+                              <circle
+                                cx={x}
+                                cy={y}
+                                r="5.5"
+                                fill={theme.colors.surface}
+                                stroke={theme.colors.accent}
+                                strokeWidth="2.5"
+                              />
+                              <title>{`Capital de départ : ${pt.capital.toLocaleString('fr-FR')} SL`}</title>
+                            </g>
+                          );
+                        }
+
+                        const entry = pt.entry;
+                        const cleanBattleName = String(entry.battle || 'Bataille').replace(/temps joué\s*:?[^\n]*/ig, '').trim();
+                        const cleanResearchedVehicle = String(entry.researchedVehicle || '').replace(/\s*[:：]\s*[\d\s\u00a0\u202f.,]+\s*RP\s*$/i, '').trim();
+                        const tooltip = [
+                          cleanBattleName,
+                          `Capital SL : ${pt.capital.toLocaleString('fr-FR')}`,
+                          `Bataille : ${entry.sl >= 0 ? '+' : ''}${entry.sl.toLocaleString('fr-FR')} SL`,
+                          `${cleanResearchedVehicle} : ${entry.targetRp.toLocaleString('fr-FR')} RP`,
+                          ...entry.vehicleLines.map((vehicle) => `${vehicle.name} : ${vehicle.rp.toLocaleString('fr-FR')} RP`),
+                          `Tous les véhicules : ${entry.allVehicleRp.toLocaleString('fr-FR')} RP`,
+                        ].join('\n');
+                        const isPinned = pinnedBattleSession === entry.session;
+                        const isNegative = entry.sl < 0;
+
+                        return (
+                          <circle
+                            key={pt.key}
+                            data-battle-point="true"
+                            cx={x}
+                            cy={y}
+                            r={isPinned ? '8' : '6'}
+                            fill={isPinned ? '#fff' : (isNegative ? theme.colors.danger : theme.colors.accent)}
+                            stroke={isPinned ? theme.colors.accent : theme.colors.background}
+                            strokeWidth={isPinned ? '3' : '2'}
+                            style={{ cursor: 'pointer', transition: 'r 0.15s ease' }}
+                            onMouseEnter={(event) => {
+                              openBattleTooltip(entry, event.clientX, event.clientY, pt.capital);
+                            }}
+                            onMouseMove={(event) => {
+                              if (!battleTooltipRef.current?.matches(':hover')) {
+                                openBattleTooltip(entry, event.clientX, event.clientY, pt.capital);
+                              }
+                            }}
+                            onMouseLeave={() => {
+                              scheduleCloseBattleTooltip();
+                            }}
+                            onClick={() => {
+                              if (pinnedBattleSession === entry.session) {
+                                setPinnedBattleSession(null);
+                              } else {
+                                setPinnedBattleSession(entry.session);
+                                setHoveredBarIndex(null);
+                              }
+                            }}
+                            onFocus={(event) => {
+                              const rect = event.currentTarget.getBoundingClientRect();
+                              openBattleTooltip(entry, rect.left + rect.width / 2, rect.top, pt.capital);
+                            }}
+                            onBlur={() => {
+                              scheduleCloseBattleTooltip();
+                            }}
+                            tabIndex="0"
+                            role="button"
+                            aria-label={`${tooltip}. Cliquer pour afficher le graphique détaillé.`}
+                          />
+                        );
+                      })}
+                    </svg>
+                  </div>
+                </div>
+
+                {/* Poignée de redimensionnement libre du graphique principal */}
+                <div
+                  onPointerDown={(e) => {
+                    const containerWidth = e.currentTarget.parentElement?.getBoundingClientRect().width || effectiveMainMinWidth;
+                    startMainChartResize(e, mainChartSize.height, Math.max(effectiveMainMinWidth, Math.round(containerWidth)));
+                  }}
+                  title="Glisser pour étirer en largeur et en hauteur"
+                  style={{
+                    position: 'absolute',
+                    right: '4px',
+                    bottom: '4px',
+                    width: '18px',
+                    height: '18px',
+                    cursor: 'nwse-resize',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: theme.colors.textMuted,
+                    fontSize: '0.85rem',
+                    lineHeight: 1,
+                    touchAction: 'none',
+                  }}
+                >
+                  ◢
+                </div>
+
+                {/* Fenêtre flottante uniquement au survol du point ou de la bulle */}
+                {hoveredBattle && (() => {
+                  const cleanResearchedName = String(hoveredBattle.entry.researchedVehicle || '')
+                    .replace(/\s*[:：]\s*[\d\s\u00a0\u202f.,]+\s*RP\s*$/i, '')
+                    .trim();
+
+                  let playTime = hoveredBattle.entry.playTime;
+                  let playTimeRp = hoveredBattle.entry.playTimeRp;
+                  if (!playTime) {
+                    const legacyPt = hoveredBattle.entry.vehicleLines.find((v) => /^Temps\s+Jou[ée]/i.test(v.name));
+                    if (legacyPt) {
+                      const mins = legacyPt.name.replace(/^Temps\s+Jou[ée]\s*/i, '').trim();
+                      const rawDigits = String(legacyPt.rp || '');
+                      if (mins && rawDigits.length > 2) {
+                        playTime = `${mins}:${rawDigits.slice(0, 2)}`;
+                        playTimeRp = Number(rawDigits.slice(2)) || 0;
+                      }
+                    }
+                  }
+
+                  const cleanVehicleLines = hoveredBattle.entry.vehicleLines.filter(
+                    (v) =>
+                      !/^Temps\s+Jou[ée]/i.test(v.name) &&
+                      !/\d+%/.test(v.name) &&
+                      v.name.trim().toLowerCase() !== cleanResearchedName.toLowerCase()
+                  );
+
+                  return (
+                    <div
+                      role="tooltip"
+                      data-battle-tooltip="true"
+                      ref={battleTooltipRef}
+                      onMouseEnter={() => {
+                        if (tooltipCloseTimeoutRef.current) {
+                          clearTimeout(tooltipCloseTimeoutRef.current);
+                          tooltipCloseTimeoutRef.current = null;
+                        }
+                      }}
+                      onMouseLeave={() => {
+                        scheduleCloseBattleTooltip();
+                      }}
+                      style={{
+                        position: 'fixed',
+                        left: `${Math.max(8, Math.min(hoveredBattle.clientX + 14, (typeof window !== 'undefined' ? window.innerWidth : 1200) - 310))}px`,
+                        top: `${Math.max(8, Math.min(hoveredBattle.clientY - 12, (typeof window !== 'undefined' ? window.innerHeight : 800) - 240))}px`,
+                        zIndex: 20,
+                        minWidth: '230px',
+                        maxWidth: 'min(300px, calc(100vw - 16px))',
+                        maxHeight: 'min(320px, calc(100vh - 16px))',
+                        overflowY: 'auto',
+                        padding: '8px 12px',
+                        borderRadius: theme.radius.sm,
+                        border: `1px solid ${theme.colors.border}`,
+                        background: theme.colors.surface,
+                        color: theme.colors.text,
+                        boxShadow: '0 4px 14px rgba(0,0,0,0.25)',
+                        fontSize: '0.8rem',
+                        lineHeight: 1.45,
+                        whiteSpace: 'pre-line',
+                        pointerEvents: 'auto',
+                      }}
+                    >
+                      <div style={{ display: 'flex', flexDirection: 'column' }}>
+                        {/* Capital cumulé après cette partie */}
+                        {hoveredBattle.capitalAfter !== null && (
+                          <div
+                            style={{
+                              display: 'flex',
+                              justifyContent: 'space-between',
+                              alignItems: 'center',
+                              gap: '12px',
+                              padding: '5px 0',
+                              borderBottom: tooltipRowDivider,
+                            }}
+                          >
+                            <span style={{ minWidth: 0, overflowWrap: 'anywhere', textAlign: 'left', color: theme.colors.accent }}>
+                              Capital SL
+                            </span>
+                            <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0, fontWeight: '700', color: theme.colors.accent }}>
+                              {hoveredBattle.capitalAfter.toLocaleString('fr-FR')}
+                              <SlIcon size="1.15em" />
+                            </span>
+                          </div>
+                        )}
+
+                        {/* Bloc SL de la bataille */}
+                        <div
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            gap: '12px',
+                            padding: '5px 0',
+                            borderBottom: tooltipRowDivider,
+                          }}
+                        >
+                          <span style={{ minWidth: 0, overflowWrap: 'anywhere', textAlign: 'left' }}>
+                            SL gagnés
+                          </span>
+                          <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0, fontWeight: '600' }}>
+                            {hoveredBattle.entry.sl >= 0 ? '+' : ''}
+                            {hoveredBattle.entry.sl.toLocaleString('fr-FR')}
+                            <SlIcon size="1.15em" />
+                          </span>
+                        </div>
+
+                        {/* Bloc Temps Joué */}
+                        {playTime && playTimeRp != null && (
+                          <div
+                            style={{
+                              display: 'grid',
+                              gridTemplateColumns: '1fr auto 1fr',
+                              alignItems: 'center',
+                              gap: '8px',
+                              padding: '5px 0',
+                              borderBottom: tooltipRowDivider,
+                            }}
+                          >
+                            <span style={{ textAlign: 'left' }}>Temps Joué</span>
+                            <span style={{ textAlign: 'center', color: theme.colors.textMuted }}>
+                              {playTime}
+                            </span>
+                            <span style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'flex-end', fontWeight: '600' }}>
+                              {playTimeRp.toLocaleString('fr-FR')}
+                              <RpIcon size="1.15em" />
+                            </span>
+                          </div>
+                        )}
+
+                        {/* Bloc Véhicule recherché */}
+                        <div
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            gap: '12px',
+                            padding: '5px 0',
+                            borderBottom: cleanVehicleLines.length > 0 ? tooltipRowDivider : 'none',
+                          }}
+                        >
+                          <span style={{ minWidth: 0, overflowWrap: 'anywhere', textAlign: 'left' }}>
+                            {cleanResearchedName}
+                          </span>
+                          <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0, fontWeight: '600' }}>
+                            {hoveredBattle.entry.targetRp.toLocaleString('fr-FR')}
+                            <RpIcon size="1.15em" />
+                          </span>
+                        </div>
+
+                        {/* Blocs Véhicules joués */}
+                        {cleanVehicleLines.map((vehicle, index) => {
+                          const isLast = index === cleanVehicleLines.length - 1;
+                          return (
+                            <div
+                              key={`${vehicle.name}-${index}`}
+                              style={{
+                                display: 'flex',
+                                justifyContent: 'space-between',
+                                alignItems: 'center',
+                                gap: '12px',
+                                padding: '5px 0',
+                                borderBottom: isLast ? 'none' : tooltipRowDivider,
+                              }}
+                            >
+                              <span style={{ minWidth: 0, overflowWrap: 'anywhere', textAlign: 'left' }}>
+                                {vehicle.name}
+                              </span>
+                              <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0, fontWeight: '600' }}>
+                                {vehicle.rp.toLocaleString('fr-FR')}
+                                <RpIcon size="1.15em" />
+                              </span>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  );
+                })()}
+              </div>
+
+              {/* ===================================================== */}
+              {/* GRAPHIQUE EN BARRES AU CLIC SUR UN POINT (RP)         */}
+              {/* ===================================================== */}
+              {selectedBattle && (() => {
+                const cleanResearchedName = String(selectedBattle.researchedVehicle || '')
+                  .replace(/\s*[:：]\s*[\d\s\u00a0\u202f.,]+\s*RP\s*$/i, '')
+                  .trim();
+
+                // Données onglet "Par char"
+                const charItems = selectedBattle.vehicleLines
+                  .filter(
+                    (v) =>
+                      !/^Temps\s+Jou[ée]/i.test(v.name) &&
+                      !/\d+%/.test(v.name) &&
+                      v.name.trim().toLowerCase() !== cleanResearchedName.toLowerCase() &&
+                      v.rp > 0
+                  )
+                  .map((v) => {
+                    const vehicleOnly = v.name.split(/\s+-\s+/)[0].trim();
+                    const shortLabel = vehicleOnly
+                      .replace(/^Begleitpanzer\s+/i, 'Begleit ')
+                      .replace(/\s+TOW$/i, '')
+                      .replace(/\s*\([^)]+\)\s*/g, '')
+                      .trim();
+                    return {
+                      label: shortLabel.length > 13 ? `${shortLabel.slice(0, 12)}…` : shortLabel,
+                      fullName: v.name,
+                      value: v.rp,
+                    };
+                  })
+                  .sort((a, b) => b.value - a.value);
+
+                // Données onglet "Par action"
+                const actionItems = (selectedBattle.actionLines || [])
+                  .filter((a) => a.rp > 0)
+                  .map((a) => ({
+                    label: getShortActionLabel(a.name),
+                    fullName: a.name,
+                    value: a.rp,
+                  }))
+                  .sort((a, b) => b.value - a.value);
+
+                const activeTab = actionItems.length === 0 ? 'Par char' : chartTab;
+                const activeData = activeTab === 'Par action' ? actionItems : charItems;
+
+                if (activeData.length === 0) return null;
+
+                const rawMaxVal = Math.max(...activeData.map((d) => d.value), 1);
+                const step = 500;
+                const maxVal = Math.max(step, Math.ceil(rawMaxVal / step) * step);
+                const gridLevels = [];
+                for (let v = step; v <= maxVal; v += step) {
+                  gridLevels.push(v);
+                }
+                const hoveredItem = hoveredBarIndex !== null ? activeData[hoveredBarIndex] : null;
+                const defaultMinWidth = Math.max(360, activeData.length * 76);
+                const effectiveMinWidth = Math.max(defaultMinWidth, chartSize.minWidth || 0);
+                const isResized = chartSize.height !== 185 || chartSize.minWidth > 0;
+
+                return (
+                  <div
+                    data-battle-chart="true"
+                    style={{
+                      position: 'relative',
+                      marginTop: '18px',
+                      padding: '18px 20px 22px 20px',
+                      backgroundColor: theme.colors.surfaceLight,
+                      border: `1px solid ${theme.colors.border}`,
+                      borderRadius: theme.radius.md,
+                      userSelect: 'none',
+                    }}
+                  >
+                    {/* En-tête du graphique */}
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        flexWrap: 'wrap',
+                        gap: '12px',
+                        marginBottom: '14px',
+                      }}
+                    >
+                      <div>
+                        <div style={{ fontWeight: 'bold', fontSize: '1rem', color: theme.colors.text }}>
+                          Répartition des RP de la partie
+                        </div>
+                        <div style={{ fontSize: '0.8rem', color: theme.colors.textMuted, marginTop: '2px' }}>
+                          {selectedBattle.battle}
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                        {['Par char', 'Par action'].map((tab) => {
+                          const disabled = tab === 'Par action' && actionItems.length === 0;
+                          const isActive = activeTab === tab;
+                          return (
+                            <button
+                              key={tab}
+                              type="button"
+                              disabled={disabled}
+                              onClick={() => {
+                                setChartTab(tab);
+                                setHoveredBarIndex(null);
+                              }}
+                              style={{
+                                padding: '6px 12px',
+                                borderRadius: theme.radius.sm,
+                                border: isActive
+                                  ? `1px solid ${theme.colors.accent}`
+                                  : `1px solid ${theme.colors.border}`,
+                                backgroundColor: isActive ? theme.colors.accent : theme.colors.surface,
+                                color: isActive ? theme.colors.background : theme.colors.textMuted,
+                                fontWeight: isActive ? '600' : '400',
+                                fontSize: '0.8rem',
+                                cursor: disabled ? 'not-allowed' : 'pointer',
+                                opacity: disabled ? 0.45 : 1,
+                                transition: 'all 0.15s ease',
+                              }}
+                            >
+                              {tab}
+                            </button>
+                          );
+                        })}
+
+                        {isResized && (
+                          <button
+                            type="button"
+                            onClick={() => setChartSize({ height: 185, minWidth: 0 })}
+                            title="Réinitialiser la taille du graphique"
+                            style={{
+                              padding: '6px 10px',
+                              borderRadius: theme.radius.sm,
+                              border: `1px solid ${theme.colors.border}`,
+                              backgroundColor: theme.colors.surface,
+                              color: theme.colors.textMuted,
+                              cursor: 'pointer',
+                              fontSize: '0.8rem',
+                            }}
+                          >
+                            ↺ Taille
+                          </button>
+                        )}
+
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setPinnedBattleSession(null);
+                          }}
+                          title="Fermer le graphique"
+                          style={{
+                            padding: '6px 10px',
+                            borderRadius: theme.radius.sm,
+                            border: `1px solid ${theme.colors.border}`,
+                            backgroundColor: theme.colors.surface,
+                            color: theme.colors.textMuted,
+                            cursor: 'pointer',
+                            fontSize: '0.8rem',
+                          }}
+                        >
+                          ✕
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Détail au survol d'une barre (hauteur fixe pour éviter tout décalage) */}
+                    <div
+                      style={{
+                        height: '22px',
+                        marginBottom: '10px',
+                        display: 'flex',
+                        alignItems: 'center',
+                        fontSize: '0.82rem',
+                        color: theme.colors.accent,
+                        fontWeight: '600',
+                        visibility: hoveredItem ? 'visible' : 'hidden',
+                      }}
+                    >
+                      {hoveredItem && (
+                        <>
+                          {hoveredItem.fullName} : {hoveredItem.value.toLocaleString('fr-FR')}
+                          <RpIcon size="1.15em" />
+                        </>
+                      )}
+                    </div>
+
+                    {/* Zone des barres */}
+                    <div style={{ overflowX: 'auto', paddingBottom: '4px' }}>
+                      <div style={{ paddingTop: '24px', minWidth: `${effectiveMinWidth}px` }}>
+                        <div
+                          style={{
+                            position: 'relative',
+                            display: 'flex',
+                            alignItems: 'flex-end',
+                            gap: '12px',
+                            height: `${chartSize.height}px`,
+                            padding: '0 64px 0 10px',
+                            borderBottom: `1px solid ${theme.colors.border}`,
+                          }}
+                        >
+                          {/* Lignes de repère tous les 500 points (alignées exactement sur la hauteur des barres) */}
+                          {gridLevels.map((level) => {
+                            const levelPercent = (level / maxVal) * 100;
+                            return (
+                              <div
+                                key={`grid-${level}`}
+                                style={{
+                                  position: 'absolute',
+                                  left: 0,
+                                  right: 0,
+                                  bottom: `${levelPercent}%`,
+                                  borderTop: '1px dashed rgba(255, 255, 255, 0.22)',
+                                  pointerEvents: 'none',
+                                  zIndex: 1,
+                                }}
+                              >
+                                <span
+                                  style={{
+                                    position: 'absolute',
+                                    right: '4px',
+                                    top: '0',
+                                    transform: 'translateY(-50%)',
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    fontSize: '0.7rem',
+                                    color: theme.colors.textMuted,
+                                    backgroundColor: theme.colors.surfaceLight,
+                                    padding: '0 4px',
+                                    borderRadius: '4px',
+                                  }}
+                                >
+                                  {level.toLocaleString('fr-FR')}
+                                  <RpIcon size="1em" />
+                                </span>
+                              </div>
+                            );
+                          })}
+
+                          {activeData.map((item, idx) => {
+                            const heightPct = (item.value / maxVal) * 100;
+                            const isBarHovered = hoveredBarIndex === idx;
+                            return (
+                              <div
+                                key={`${item.fullName}-${idx}`}
+                                onMouseEnter={() => setHoveredBarIndex(idx)}
+                                onMouseLeave={() => setHoveredBarIndex(null)}
+                                style={{
+                                  position: 'relative',
+                                  flex: 1,
+                                  minWidth: '58px',
+                                  height: '100%',
+                                  display: 'flex',
+                                  flexDirection: 'column',
+                                  justifyContent: 'flex-end',
+                                  alignItems: 'center',
+                                  cursor: 'pointer',
+                                  zIndex: 2,
+                                }}
+                              >
+                                {/* Barre */}
+                                <div
+                                  style={{
+                                    position: 'relative',
+                                    width: '100%',
+                                    maxWidth: '48px',
+                                    height: `${heightPct}%`,
+                                    minHeight: '3px',
+                                    backgroundColor: isBarHovered ? '#58a6ff' : theme.colors.accent,
+                                    borderRadius: '6px 6px 0 0',
+                                    transition: 'background-color 0.15s ease',
+                                    boxShadow: isBarHovered ? '0 0 12px rgba(88, 166, 255, 0.35)' : 'none',
+                                  }}
+                                >
+                                  {/* Valeur au-dessus de la barre sans décaler l'échelle */}
+                                  <div
+                                    style={{
+                                      position: 'absolute',
+                                      bottom: '100%',
+                                      left: '50%',
+                                      transform: 'translateX(-50%)',
+                                      marginBottom: '4px',
+                                      fontSize: '0.74rem',
+                                      fontWeight: '600',
+                                      color: isBarHovered ? theme.colors.accent : theme.colors.text,
+                                      whiteSpace: 'nowrap',
+                                    }}
+                                  >
+                                    {item.value.toLocaleString('fr-FR')}
+                                  </div>
+                                </div>
+                              </div>
+                            );
+                          })}
+                        </div>
+
+                        {/* Libellés axe X */}
+                        <div
+                          style={{
+                            display: 'flex',
+                            gap: '12px',
+                            padding: '8px 64px 0 10px',
+                          }}
+                        >
+                          {activeData.map((item, idx) => (
+                            <div
+                              key={`label-${item.fullName}-${idx}`}
+                              title={item.fullName}
+                              style={{
+                                flex: 1,
+                                minWidth: '58px',
+                                textAlign: 'center',
+                                fontSize: '0.75rem',
+                                color: hoveredBarIndex === idx ? theme.colors.text : theme.colors.textMuted,
+                                fontWeight: hoveredBarIndex === idx ? '600' : '400',
+                                overflow: 'hidden',
+                                textOverflow: 'ellipsis',
+                                whiteSpace: 'nowrap',
+                              }}
+                            >
+                              {item.label}
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Poignée de redimensionnement en bas à droite */}
+                    <div
+                      onPointerDown={(e) => {
+                        const containerWidth = e.currentTarget.parentElement?.getBoundingClientRect().width || effectiveMinWidth;
+                        startChartResize(e, chartSize.height, Math.max(effectiveMinWidth, Math.round(containerWidth)));
+                      }}
+                      title="Glisser pour étirer en largeur et en hauteur"
+                      style={{
+                        position: 'absolute',
+                        right: '4px',
+                        bottom: '4px',
+                        width: '18px',
+                        height: '18px',
+                        cursor: 'nwse-resize',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        color: theme.colors.textMuted,
+                        fontSize: '0.85rem',
+                        lineHeight: 1,
+                        touchAction: 'none',
+                      }}
+                    >
+                      ◢
+                    </div>
+                  </div>
+                );
+              })()}
+            </div>
+          );
+        })()}
       </div>
 
       {/* ========================================================= */}
