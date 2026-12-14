@@ -469,8 +469,27 @@ const getVehicleCategory = (vehicle) => {
 
 const Stat = () => {
   const [progressData, setProgressData] = useState(null);
-  const [slHistory, setSlHistory] = useState([]);
-  const [baseSl, setBaseSl] = useState(0);
+  const [slHistory, setSlHistory] = useState(() => {
+    try {
+      const saved = localStorage.getItem(SL_HISTORY_STORAGE_KEY);
+      const parsed = saved ? JSON.parse(saved) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (error) {
+      console.warn('Erreur de lecture de l’historique SL', error);
+      return [];
+    }
+  });
+
+  const [baseSl, setBaseSl] = useState(() => {
+    try {
+      const saved = localStorage.getItem(SL_BASE_STORAGE_KEY);
+      const parsed = Number(saved);
+      return saved !== null && Number.isFinite(parsed) ? parsed : 0;
+    } catch (error) {
+      return 0;
+    }
+  });
+
   const [battleReportText, setBattleReportText] = useState('');
   const [reportMessage, setReportMessage] = useState('');
   const [hoveredBattle, setHoveredBattle] = useState(null);
@@ -533,22 +552,17 @@ const Stat = () => {
   };
 
   useEffect(() => {
-    try {
-      const savedHistory = localStorage.getItem(SL_HISTORY_STORAGE_KEY);
-      if (savedHistory) setSlHistory(JSON.parse(savedHistory));
-      const savedBaseSl = localStorage.getItem(SL_BASE_STORAGE_KEY);
-      if (savedBaseSl !== null) setBaseSl(Number(savedBaseSl) || 0);
-    } catch (error) {
-      console.warn('Erreur de lecture de l’historique SL', error);
-    }
-  }, []);
-
-  useEffect(() => {
-    localStorage.setItem(SL_HISTORY_STORAGE_KEY, JSON.stringify(slHistory));
+    localStorage.setItem(
+      SL_HISTORY_STORAGE_KEY,
+      JSON.stringify(slHistory)
+    );
   }, [slHistory]);
 
   useEffect(() => {
-    localStorage.setItem(SL_BASE_STORAGE_KEY, String(baseSl));
+    localStorage.setItem(
+      SL_BASE_STORAGE_KEY,
+      String(baseSl)
+    );
   }, [baseSl]);
 
   const startMainChartResize = (event, currentHeight, currentWidth) => {
@@ -602,14 +616,25 @@ const Stat = () => {
       setReportMessage('Rapport non reconnu : vérifie l’identifiant Session, les SL gagnés et les RP du véhicule recherché.');
       return;
     }
+    parsed.recordedAt = new Date().toISOString();
     setReportMessage('');
     setSlHistory((current) => {
-      const existingIndex = current.findIndex((entry) => String(entry.session) === String(parsed.session));
+      const existingIndex = current.findIndex(
+        (entry) => String(entry.session) === String(parsed.session)
+      );
+
       if (existingIndex !== -1) {
         const updated = [...current];
-        updated[existingIndex] = parsed;
+
+        updated[existingIndex] = {
+          ...parsed,
+          recordedAt:
+            current[existingIndex].recordedAt || parsed.recordedAt,
+        };
+
         return updated;
       }
+
       return [...current, parsed];
     });
   };
@@ -628,6 +653,37 @@ const Stat = () => {
       setProgressData({});
     }
   }, []);
+
+  useEffect(() => {
+    const refreshProgress = () => {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        setProgressData(saved ? JSON.parse(saved) : {});
+      } catch (error) {
+        console.warn('Erreur de mise à jour des dépenses SL', error);
+      }
+    };
+
+    window.addEventListener('wt-progress-updated', refreshProgress);
+
+    return () => {
+      window.removeEventListener('wt-progress-updated', refreshProgress);
+    };
+  }, []);
+
+  const getAutomaticSlExpenses = () => {
+    if (!progressData) return [];
+
+    return Object.entries(progressData).flatMap(
+      ([vehicleId, progress]) => {
+        return (progress.slPurchases || []).map((purchase) => ({
+          ...purchase,
+          vehicleId,
+          source: 'tech-tree',
+        }));
+      }
+    );
+  };
 
   const getAvailableTypes = (countryName) => {
     return VEHICLE_TYPES.filter(
@@ -1318,6 +1374,12 @@ const Stat = () => {
   const globalStats = getGlobalStats();
   const globalTotals = getGlobalTotals();
 
+  const automaticExpenses = getAutomaticSlExpenses();
+  const totalAutomaticExpenses = automaticExpenses.reduce(
+    (total, expense) => total + expense.amount,
+    0
+  );
+
   const globalProgress =
     globalStats.total > 0
       ? Math.round((globalStats.owned / globalStats.total) * 100)
@@ -1816,7 +1878,7 @@ const Stat = () => {
               <span style={{ color: theme.colors.textMuted, fontWeight: '400', marginRight: '6px' }}>
                 Capital actuel :
               </span>
-              {(baseSl + slHistory.reduce((sum, entry) => sum + entry.sl, 0)).toLocaleString('fr-FR')}
+              {(baseSl + slHistory.reduce((sum, entry) => sum + entry.sl, 0) - totalAutomaticExpenses).toLocaleString('fr-FR')}
               <SlIcon size="1.1em" />
             </div>
           </div>
@@ -1870,9 +1932,84 @@ const Stat = () => {
         >
           Annuler le dernier ajout
         </button>
-        {(slHistory.length > 0 || baseSl !== 0) && (() => {
+
+        {/* Dépenses automatiques de l'arbre */}
+        <div
+          style={{
+            marginTop: '16px',
+            padding: '14px 16px',
+            backgroundColor: theme.colors.surfaceLight,
+            border: `1px solid ${theme.colors.border}`,
+            borderRadius: theme.radius.md,
+          }}
+        >
+          <h3
+            style={{
+              margin: '0 0 10px 0',
+              fontSize: '0.95rem',
+              color: theme.colors.text,
+            }}
+          >
+            Dépenses automatiques de l'arbre
+          </h3>
+
+          {automaticExpenses.map((expense) => (
+            <div
+              key={expense.id}
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                padding: '6px 10px',
+                marginBottom: '6px',
+                backgroundColor: theme.colors.surface,
+                borderRadius: theme.radius.sm,
+                fontSize: '0.85rem',
+              }}
+            >
+              <span>{expense.name}</span>
+              <strong style={{ display: 'inline-flex', alignItems: 'center', color: theme.colors.danger }}>
+                -{expense.amount.toLocaleString()} SL
+              </strong>
+            </div>
+          ))}
+
+          <strong style={{ display: 'block', marginTop: '8px', color: theme.colors.text }}>
+            Total : {totalAutomaticExpenses.toLocaleString()} SL
+          </strong>
+        </div>
+
+        {(slHistory.length > 0 || baseSl !== 0 || automaticExpenses.length > 0) && (() => {
           // Construction des points cumulés : point 0 = capital de départ, puis +SL à chaque bataille
           let runningCapital = baseSl;
+
+          // Récupère les dépenses enregistrées dans l'arbre de progression.
+          const allPurchases = Object.entries(progressData || {})
+            .flatMap(([vehicleId, progress]) =>
+              (progress.slPurchases || []).map((purchase) => ({
+                ...purchase,
+                vehicleId,
+                dateMs: Date.parse(purchase.date),
+                uniqueId: `${vehicleId}:${purchase.id}`,
+              }))
+            )
+            .filter(
+              (purchase) =>
+                Number(purchase.amount) > 0 &&
+                Number.isFinite(purchase.dateMs)
+            )
+            .sort((a, b) => a.dateMs - b.dateMs);
+
+          // Les batailles sont classées par date d'enregistrement.
+          // Les anciennes batailles sans date gardent leur ordre d'origine.
+          const sortedBattles = [...slHistory].sort((a, b) => {
+            const dateA = Date.parse(a.recordedAt);
+            const dateB = Date.parse(b.recordedAt);
+
+            if (!Number.isFinite(dateA) || !Number.isFinite(dateB)) return 0;
+            return dateA - dateB;
+          });
+
           const cumulativePoints = [
             {
               key: 'base-sl',
@@ -1881,17 +2018,69 @@ const Stat = () => {
               delta: 0,
               entry: null,
             },
-            ...slHistory.map((entry) => {
-              runningCapital += entry.sl;
-              return {
-                key: entry.session,
-                isBase: false,
-                capital: runningCapital,
-                delta: entry.sl,
-                entry,
-              };
-            }),
           ];
+
+          const processedPurchases = new Set();
+          let previousBattleTime = -Infinity;
+
+          const addExpenseGroup = (purchases, groupKey) => {
+            if (purchases.length === 0) return;
+
+            const total = purchases.reduce(
+              (sum, purchase) => sum + Number(purchase.amount),
+              0
+            );
+
+            runningCapital -= total;
+
+            cumulativePoints.push({
+              key: `expenses-${groupKey}`,
+              isBase: false,
+              isExpense: true,
+              capital: runningCapital,
+              delta: -total,
+              purchases,
+              total,
+            });
+          };
+
+          sortedBattles.forEach((entry) => {
+            const battleTime = Date.parse(entry.recordedAt);
+
+            if (Number.isFinite(battleTime)) {
+              const purchasesBetweenBattles = allPurchases.filter(
+                (purchase) =>
+                  !processedPurchases.has(purchase.uniqueId) &&
+                  purchase.dateMs > previousBattleTime &&
+                  purchase.dateMs < battleTime
+              );
+
+              purchasesBetweenBattles.forEach((purchase) =>
+                processedPurchases.add(purchase.uniqueId)
+              );
+
+              addExpenseGroup(purchasesBetweenBattles, `before-${entry.session}`);
+              previousBattleTime = battleTime;
+            }
+
+            runningCapital += Number(entry.sl) || 0;
+
+            cumulativePoints.push({
+              key: `battle-${entry.session}`,
+              isBase: false,
+              isExpense: false,
+              capital: runningCapital,
+              delta: Number(entry.sl) || 0,
+              entry,
+            });
+          });
+
+          // Les dépenses effectuées après la dernière bataille sont également visibles.
+          const remainingPurchases = allPurchases.filter(
+            (purchase) => !processedPurchases.has(purchase.uniqueId)
+          );
+
+          addExpenseGroup(remainingPurchases, 'after-last-battle');
 
           const capitals = cumulativePoints.map((p) => p.capital);
           const minCap = Math.min(...capitals);
@@ -2081,7 +2270,7 @@ const Stat = () => {
                         />
                       )}
 
-                      {/* Points : point 0 = capital initial, points suivants = capital cumulé */}
+                      {/* Points : point 0 = capital initial, points suivants = capital cumulé ou dépenses */}
                       {cumulativePoints.map((pt, index) => {
                         const { x, y } = getPointCoords(pt, index);
                         if (pt.isBase) {
@@ -2096,6 +2285,32 @@ const Stat = () => {
                                 strokeWidth="2.5"
                               />
                               <title>{`Capital de départ : ${pt.capital.toLocaleString('fr-FR')} SL`}</title>
+                            </g>
+                          );
+                        }
+
+                        if (pt.isExpense) {
+                          const expenseTooltip = [
+                            'Dépenses entre les batailles',
+                            ...pt.purchases.map(
+                              (purchase) =>
+                                `${purchase.name} : -${Number(purchase.amount).toLocaleString('fr-FR')} SL`
+                            ),
+                            `Total dépensé : -${pt.total.toLocaleString('fr-FR')} SL`,
+                            `Capital après dépenses : ${pt.capital.toLocaleString('fr-FR')} SL`,
+                          ].join('\n');
+
+                          return (
+                            <g key={pt.key}>
+                              <circle
+                                cx={x}
+                                cy={y}
+                                r="7"
+                                fill={theme.colors.danger}
+                                stroke={theme.colors.background}
+                                strokeWidth="2"
+                              />
+                              <title>{expenseTooltip}</title>
                             </g>
                           );
                         }

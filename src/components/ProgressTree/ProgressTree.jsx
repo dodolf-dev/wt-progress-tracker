@@ -49,6 +49,7 @@ const ProgressTree = ({ country, vehicle, initialVehicleId }) => {
         acesRpResearched: Number.isInteger(savedEntry.acesRpResearched) ? savedEntry.acesRpResearched : (v.acesRpResearched || 0),
         modRpValues: savedEntry.modRpValues || v.modifications?.modRpValues || {},
         researchedMods: savedEntry.researchedMods || v.modifications?.researchedMods || [],
+        slPurchases: savedEntry.slPurchases || [],
       };
       (v.children || []).forEach(initVehicle);
     };
@@ -78,45 +79,43 @@ const ProgressTree = ({ country, vehicle, initialVehicleId }) => {
 
   const [selectedVehicle, setSelectedVehicle] = useState(null);
 
-useEffect(() => {
-  if (!initialVehicleId) return;
+  useEffect(() => {
+    if (!initialVehicleId) return;
 
-  let targetVehicle = null;
+    let targetVehicle = null;
 
-  for (const rank of treeData.ranks || []) {
-    for (const vehicle of Object.values(rank.vehicles || {})) {
+    for (const rank of treeData.ranks || []) {
+      for (const vehicle of Object.values(rank.vehicles || {})) {
+        // Véhicule normal
+        if (vehicle.id === initialVehicleId) {
+          targetVehicle = vehicle;
+          break;
+        }
 
-      // Véhicule normal
-      if (vehicle.id === initialVehicleId) {
-        targetVehicle = vehicle;
-        break;
+        // Véhicule enfant
+        const child = (vehicle.children || []).find(
+          (child) => child.id === initialVehicleId
+        );
+
+        if (child) {
+          targetVehicle = child;
+          break;
+        }
       }
 
-      // Véhicule enfant
-      const child = (vehicle.children || []).find(
-        (child) => child.id === initialVehicleId
-      );
-
-      if (child) {
-        targetVehicle = child;
+      if (targetVehicle) {
         break;
       }
     }
 
     if (targetVehicle) {
-      break;
+      setSelectedVehicle(targetVehicle);
+    } else {
+      console.warn(
+        `Véhicule avec l'id "${initialVehicleId}" introuvable dans ${treeKey}`
+      );
     }
-  }
-
-  if (targetVehicle) {
-    setSelectedVehicle(targetVehicle);
-  } else {
-    console.warn(
-      `Véhicule avec l'id "${initialVehicleId}" introuvable dans ${treeKey}`
-    );
-  }
-}, [initialVehicleId, treeData, treeKey]);
-
+  }, [initialVehicleId, treeData, treeKey]);
 
   const [researchingVehicles, setResearchingVehicles] = useState(() => {
     try {
@@ -153,18 +152,19 @@ useEffect(() => {
       console.warn('Impossible de sauvegarder dans sessionStorage');
     }
   }, [expandedCells, collapsedRanks]);
+
   useEffect(() => {
-  try {
-    sessionStorage.setItem(
-      RESEARCHING_SESSION_KEY,
-      JSON.stringify(researchingVehicles)
-    );
-  } catch (e) {
-    console.warn(
-      'Impossible de sauvegarder les véhicules recherchés dans sessionStorage'
-    );
-  }
-}, [researchingVehicles]);
+    try {
+      sessionStorage.setItem(
+        RESEARCHING_SESSION_KEY,
+        JSON.stringify(researchingVehicles)
+      );
+    } catch (e) {
+      console.warn(
+        'Impossible de sauvegarder les véhicules recherchés dans sessionStorage'
+      );
+    }
+  }, [researchingVehicles]);
 
   // ========== HANDLERS ==========
   const updateVehicleProgress = useCallback((vehicleId, updates) => {
@@ -175,10 +175,89 @@ useEffect(() => {
   }, []);
 
   const handleRpResearchedChange = (vehicleId, newValue) => updateVehicleProgress(vehicleId, { rpResearched: newValue });
-  const handleVehiclePurchase = (vehicleId) => updateVehicleProgress(vehicleId, { purchased: true });
+
+  const addSlPurchase = (progress, purchase) => ({
+    ...progress,
+    slPurchases: [
+      ...(progress.slPurchases || []).filter(p => p.id !== purchase.id),
+      purchase,
+    ],
+  });
+
+  const removeSlPurchases = (progress, predicate) => ({
+    ...progress,
+    slPurchases: (progress.slPurchases || []).filter(p => !predicate(p)),
+  });
+
+  const handleVehiclePurchase = (vehicleId) => {
+    const cost = Number(selectedVehicle?.sl_cost) || 0;
+
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+      let next = { ...current, purchased: true };
+
+      if (!current.purchased && cost > 0) {
+        next = addSlPurchase(next, {
+          id: `vehicle:${vehicleId}`,
+          name: selectedVehicle?.name || 'Achat du véhicule',
+          amount: cost,
+          type: 'vehicle',
+          date: new Date().toISOString(),
+        });
+      }
+
+      return { ...prev, [vehicleId]: next };
+    });
+  };
+
   const handleTalismanPurchase = (vehicleId) => updateVehicleProgress(vehicleId, { talisman_purchased: true });
 
-  const handleCrewPurchasedChange = (vehicleId, value) => updateVehicleProgress(vehicleId, { crewPurchased: value });
+  const handleCrewPurchasedChange = (vehicleId, value) => {
+    const nextLevel = Number(value) || 0;
+    const vehicleData = selectedVehicle;
+
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+      const previousLevel = Number(current.crewPurchased) || 0;
+
+      let next = removeSlPurchases(
+        current,
+        purchase =>
+          purchase.type === 'crew' &&
+          purchase.id.startsWith(`crew:${vehicleId}:`) &&
+          Number(purchase.id.split(':').pop()) > nextLevel
+      );
+
+      for (let level = previousLevel + 1; level <= nextLevel; level++) {
+        const amount = level === 1
+          ? Number(vehicleData?.crew_training_sl) || 0
+          : level === 2
+            ? Number(vehicleData?.experts_sl) || 0
+            : 0;
+
+        if (amount > 0) {
+          next = addSlPurchase(next, {
+            id: `crew:${vehicleId}:${level}`,
+            name: `${vehicleData?.name || 'Véhicule'} - ${
+              level === 1 ? 'Équipage de base' : 'Équipage expert'
+            }`,
+            amount,
+            type: 'crew',
+            date: new Date().toISOString(),
+          });
+        }
+      }
+
+      return {
+        ...prev,
+        [vehicleId]: {
+          ...next,
+          crewPurchased: nextLevel,
+        },
+      };
+    });
+  };
+
   const handleAcesRpResearchedChange = (vehicleId, value) => updateVehicleProgress(vehicleId, { acesRpResearched: value });
 
   const handleModRpChange = (vehicleId, modId, newValue) => {
@@ -192,35 +271,87 @@ useEffect(() => {
   };
 
   const handleModPurchase = (vehicleId, modId) => {
-    setVehicleProgress(prev => ({
-      ...prev,
-      [vehicleId]: {
-        ...prev[vehicleId],
-        researchedMods: [...new Set([...prev[vehicleId].researchedMods, modId])],
-      },
-    }));
+    const modData = Object.values(
+      selectedVehicle?.modifications?.categories || {}
+    )
+      .flatMap(category => Object.values(category.mods || {}))
+      .find(mod => mod.id === modId);
+
+    const cost = Number(modData?.sl_cost) || 0;
+
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+
+      let next = {
+        ...current,
+        researchedMods: [
+          ...new Set([...(current.researchedMods || []), modId]),
+        ],
+      };
+
+      if (cost > 0) {
+        next = addSlPurchase(next, {
+          id: `mod:${vehicleId}:${modId}`,
+          name: `${selectedVehicle?.name || 'Véhicule'} - ${modData?.name || modId}`,
+          amount: cost,
+          type: 'mod',
+          date: new Date().toISOString(),
+        });
+      }
+
+      return { ...prev, [vehicleId]: next };
+    });
   };
 
   const handleModReset = (vehicleId, modId) => {
-    setVehicleProgress(prev => ({
-      ...prev,
-      [vehicleId]: {
-        ...prev[vehicleId],
-        modRpValues: { ...prev[vehicleId].modRpValues, [modId]: 0 },
-        researchedMods: prev[vehicleId].researchedMods.filter(id => id !== modId),
-      },
-    }));
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+
+      return {
+        ...prev,
+        [vehicleId]: {
+          ...current,
+
+          modRpValues: {
+            ...current.modRpValues,
+            [modId]: 0,
+          },
+
+          researchedMods: (current.researchedMods || [])
+            .filter(id => id !== modId),
+
+          slPurchases: (current.slPurchases || [])
+            .filter(purchase =>
+              purchase.id !== `mod:${vehicleId}:${modId}`
+            ),
+        },
+      };
+    });
   };
 
-  const handleVehicleReset = (vehicleId) => updateVehicleProgress(vehicleId, {
-    rpResearched: 0,
-    purchased: false,
-    talisman_purchased: false,
-    crewPurchased: 0,
-    acesRpResearched: 0,
-    modRpValues: {},
-    researchedMods: [],
-  });
+  const handleVehicleReset = (vehicleId) => {
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+
+      return {
+        ...prev,
+        [vehicleId]: {
+          ...current,
+
+          rpResearched: 0,
+          purchased: false,
+          talisman_purchased: false,
+          crewPurchased: 0,
+          acesRpResearched: 0,
+          modRpValues: {},
+          researchedMods: [],
+
+          // Supprime les dépenses du véhicule et de ses modifications
+          slPurchases: [],
+        },
+      };
+    });
+  };
 
   const handleAutoCompleteAll = (vehicleId) => {
     const vData = selectedVehicle;
@@ -235,18 +366,62 @@ useEffect(() => {
       });
     });
 
-    setVehicleProgress(prev => ({
-      ...prev,
-      [vehicleId]: {
-        ...prev[vehicleId],
-        purchased: true,
-        rpResearched: Number(vData.rp_cost) || 0,
-        crewPurchased: 1,
-        acesRpResearched: 0,
-        modRpValues,
-        researchedMods,
-      },
-    }));
+    setVehicleProgress(prev => {
+      const current = prev[vehicleId] || {};
+      let slPurchases = [...(current.slPurchases || [])];
+
+      // Achat du véhicule
+      const vehicleCost = Number(vData.sl_cost) || 0;
+
+      if (vehicleCost > 0) {
+        slPurchases = slPurchases.filter(
+          p => p.id !== `vehicle:${vehicleId}`
+        );
+
+        slPurchases.push({
+          id: `vehicle:${vehicleId}`,
+          name: vData.name,
+          amount: vehicleCost,
+          type: 'vehicle',
+          date: new Date().toISOString(),
+        });
+      }
+
+      // Achats des modifications
+      Object.values(vData.modifications?.categories || {}).forEach(cat => {
+        Object.values(cat.mods || {}).forEach(mod => {
+          const cost = Number(mod.sl_cost) || 0;
+
+          if (cost > 0) {
+            slPurchases = slPurchases.filter(
+              p => p.id !== `mod:${vehicleId}:${mod.id}`
+            );
+
+            slPurchases.push({
+              id: `mod:${vehicleId}:${mod.id}`,
+              name: `${vData.name} - ${mod.name}`,
+              amount: cost,
+              type: 'mod',
+              date: new Date().toISOString(),
+            });
+          }
+        });
+      });
+
+      return {
+        ...prev,
+        [vehicleId]: {
+          ...current,
+          purchased: true,
+          rpResearched: Number(vData.rp_cost) || 0,
+          crewPurchased: 1,
+          acesRpResearched: 0,
+          modRpValues,
+          researchedMods,
+          slPurchases,
+        },
+      };
+    });
   };
 
   const handleResetAllMods = (vehicleId) => {
@@ -258,6 +433,8 @@ useEffect(() => {
         researchedMods: [],
         crewPurchased: 0,
         acesRpResearched: 0,
+        slPurchases: (prev[vehicleId]?.slPurchases || [])
+          .filter(purchase => purchase.type !== 'mod' && purchase.type !== 'modification'),
       },
     }));
   };
@@ -301,8 +478,6 @@ useEffect(() => {
       return next;
     });
   };
-
-  // ... renderCell (inchangé mais il faut garder le code existant)
 
   const renderCell = (hasContent, rank, rowIndex, colIndex) => {
     if (!hasContent) {
@@ -357,14 +532,9 @@ useEffect(() => {
         const childEffectivelyPurchased = childPurchased || childSlCost === 0;
         return childEffectivelyPurchased && areAllModsCompleted(child, childProg);
       });
-      // Option : exiger aussi que le parent soit acheté (si son coût RP > 0)
-      // const parentRpCost = Number(vehicleData.rp_cost) || 0;
-      // const parentPurchased = progress.purchased || false;
-      // const parentEffectivePurchased = parentPurchased || parentRpCost === 0;
-      // allModsDone = allModsDone && parentEffectivePurchased;
     } else {
       // Véhicule standard (sans enfant)
-        allModsDone =purchased &&areAllModsCompleted(vehicleData, progress);
+      allModsDone = purchased && areAllModsCompleted(vehicleData, progress);
     }
     // ----- FIN MODIFICATION -----
 
@@ -413,7 +583,8 @@ useEffect(() => {
     return (
       <div
         key={`cell-${rowIndex}-${colIndex}`}
-        className={`grid-cell ${hasChildren ? 'has-children' : ''} ${isExpanded ? 'expanded' : ''} ${themeClass} ${isResearchingVehicle ? 'researching-vehicle' : ''}`}        style={cellStyle}
+        className={`grid-cell ${hasChildren ? 'has-children' : ''} ${isExpanded ? 'expanded' : ''} ${themeClass} ${isResearchingVehicle ? 'researching-vehicle' : ''}`}
+        style={cellStyle}
         onClick={(e) => {
           if (hasChildren) {
             toggleCellExpansion(e, rank.name, rowIndex, colIndex);
@@ -621,8 +792,8 @@ useEffect(() => {
         {/* Le contenu reste monté, seule la hauteur change */}
         <div
           style={{
-            maxHeight: isCollapsed ? '0px' : '2000px', // hauteur max suffisante pour l'animation
-            transition: 'max-height 0.6s ease-in-out', // transition identique dans les deux sens
+            maxHeight: isCollapsed ? '0px' : '2000px',
+            transition: 'max-height 0.6s ease-in-out',
             opacity: isCollapsed ? 0 : 1,
             transitionProperty: 'max-height, opacity',
           }}
@@ -671,47 +842,47 @@ useEffect(() => {
       )}
 
       {selectedVehicle && (
-      <VehicleModifications
-        vehicle={{
-          ...selectedVehicle,
-          rp_researched: vehicleProgress[selectedVehicle.id]?.rpResearched ?? 0,
-          purchased: vehicleProgress[selectedVehicle.id]?.purchased ?? false,
-          talisman_purchased: vehicleProgress[selectedVehicle.id]?.talisman_purchased ?? false,
-          crewPurchased: vehicleProgress[selectedVehicle.id]?.crewPurchased ?? 0,
-          acesRpResearched: vehicleProgress[selectedVehicle.id]?.acesRpResearched ?? 0,
-          modRpValues: vehicleProgress[selectedVehicle.id]?.modRpValues || {},
-          researchedMods: vehicleProgress[selectedVehicle.id]?.researchedMods || [],
-        }}
-        onRpResearchedChange={(val) => handleRpResearchedChange(selectedVehicle.id, val)}
-        onVehiclePurchase={() => handleVehiclePurchase(selectedVehicle.id)}
-        onTalismanPurchase={() => handleTalismanPurchase(selectedVehicle.id)}
-        onCrewPurchasedChange={(val) => handleCrewPurchasedChange(selectedVehicle.id, val)}
-        onAcesRpResearchedChange={(val) => handleAcesRpResearchedChange(selectedVehicle.id, val)}
-        onAutoCompleteAll={() => handleAutoCompleteAll(selectedVehicle.id)}
-        onResetAllMods={() => handleResetAllMods(selectedVehicle.id)}
-        onModRpChange={(modId, val) => handleModRpChange(selectedVehicle.id, modId, val)}
-        onModPurchase={(modId) => handleModPurchase(selectedVehicle.id, modId)}
-        onModReset={(modId) => handleModReset(selectedVehicle.id, modId)}
-        onVehicleReset={() => handleVehicleReset(selectedVehicle.id)}
-        onClose={() => setSelectedVehicle(null)}
+        <VehicleModifications
+          vehicle={{
+            ...selectedVehicle,
+            rp_researched: vehicleProgress[selectedVehicle.id]?.rpResearched ?? 0,
+            purchased: vehicleProgress[selectedVehicle.id]?.purchased ?? false,
+            talisman_purchased: vehicleProgress[selectedVehicle.id]?.talisman_purchased ?? false,
+            crewPurchased: vehicleProgress[selectedVehicle.id]?.crewPurchased ?? 0,
+            acesRpResearched: vehicleProgress[selectedVehicle.id]?.acesRpResearched ?? 0,
+            modRpValues: vehicleProgress[selectedVehicle.id]?.modRpValues || {},
+            researchedMods: vehicleProgress[selectedVehicle.id]?.researchedMods || [],
+          }}
+          onRpResearchedChange={(val) => handleRpResearchedChange(selectedVehicle.id, val)}
+          onVehiclePurchase={() => handleVehiclePurchase(selectedVehicle.id)}
+          onTalismanPurchase={() => handleTalismanPurchase(selectedVehicle.id)}
+          onCrewPurchasedChange={(val) => handleCrewPurchasedChange(selectedVehicle.id, val)}
+          onAcesRpResearchedChange={(val) => handleAcesRpResearchedChange(selectedVehicle.id, val)}
+          onAutoCompleteAll={() => handleAutoCompleteAll(selectedVehicle.id)}
+          onResetAllMods={() => handleResetAllMods(selectedVehicle.id)}
+          onModRpChange={(modId, val) => handleModRpChange(selectedVehicle.id, modId, val)}
+          onModPurchase={(modId) => handleModPurchase(selectedVehicle.id, modId)}
+          onModReset={(modId) => handleModReset(selectedVehicle.id, modId)}
+          onVehicleReset={() => handleVehicleReset(selectedVehicle.id)}
+          onClose={() => setSelectedVehicle(null)}
 
-        isResearching={researchingVehicles[treeKey] === selectedVehicle.id}
+          isResearching={researchingVehicles[treeKey] === selectedVehicle.id}
 
-        onSetResearching={() => {
-          setResearchingVehicles(prev => ({
-            ...prev,
-            [treeKey]: selectedVehicle.id,
-          }));
-        }}
+          onSetResearching={() => {
+            setResearchingVehicles(prev => ({
+              ...prev,
+              [treeKey]: selectedVehicle.id,
+            }));
+          }}
 
-        onStopResearching={() => {
-          setResearchingVehicles(prev => {
-            const next = { ...prev };
-            delete next[treeKey];
-            return next;
-          });
-        }}
-      />
+          onStopResearching={() => {
+            setResearchingVehicles(prev => {
+              const next = { ...prev };
+              delete next[treeKey];
+              return next;
+            });
+          }}
+        />
       )}
     </div>
   );

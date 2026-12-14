@@ -160,7 +160,11 @@ const Header = () => {
       createSafetyBackup();
 
       // Remplacement par la progression importée
-      restoreProgress(importedBackup.progress);
+      restoreProgress(
+        importedBackup.progress,
+        importedBackup.researchingVehicles || {},
+        importedBackup.battlelog || {}
+      );
 
       setShowImportModal(false);
       setImportedBackup(null);

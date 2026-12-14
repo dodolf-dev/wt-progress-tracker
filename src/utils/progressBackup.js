@@ -1,5 +1,7 @@
 const STORAGE_KEY = 'wt-progress-tracker-progress';
 const RESEARCHING_SESSION_KEY = 'wt-progress-tracker-researching';
+const SL_HISTORY_STORAGE_KEY = 'wt-progress-tracker-sl-history';
+const SL_BASE_STORAGE_KEY = 'wt-progress-tracker-sl-base';
 const BACKUP_VERSION = 1;
 const BACKUP_PREFIX = 'wt-progress-backup';
 
@@ -47,6 +49,30 @@ export const getStoredResearchingVehicles = () => {
   }
 };
 
+const getStoredBattlelog = () => {
+  try {
+    const slHistory = JSON.parse(
+      localStorage.getItem(SL_HISTORY_STORAGE_KEY) || '[]'
+    );
+
+    const baseSl = Number(
+      localStorage.getItem(SL_BASE_STORAGE_KEY) || 0
+    );
+
+    return {
+      slHistory: Array.isArray(slHistory) ? slHistory : [],
+      baseSl: Number.isFinite(baseSl) ? baseSl : 0,
+    };
+  } catch (error) {
+    console.error('Erreur lors de la lecture du Battlelog :', error);
+
+    return {
+      slHistory: [],
+      baseSl: 0,
+    };
+  }
+};
+
 export const exportProgress = () => {
   const progress = getStoredProgress();
   const researchingVehicles = getStoredResearchingVehicles();
@@ -57,6 +83,7 @@ export const exportProgress = () => {
     exportedAt: new Date().toISOString(),
     progress,
     researchingVehicles,
+    battlelog: getStoredBattlelog(),
   };
 
   const json = JSON.stringify(backup, null, 2);
@@ -172,6 +199,7 @@ export const createSafetyBackup = () => {
     exportedAt: new Date().toISOString(),
     progress,
     researchingVehicles,
+    battlelog: getStoredBattlelog(),
   };
 
   localStorage.setItem(
@@ -184,7 +212,8 @@ export const createSafetyBackup = () => {
 
 export const restoreProgress = (
   progress,
-  researchingVehicles = {}
+  researchingVehicles = {},
+  battlelog = {}
 ) => {
   if (
     !progress ||
@@ -220,6 +249,27 @@ export const restoreProgress = (
       error
     );
   }
+
+  const safeBattlelog =
+    battlelog && typeof battlelog === 'object' && !Array.isArray(battlelog)
+      ? battlelog
+      : {};
+
+  const slHistory = Array.isArray(safeBattlelog.slHistory)
+    ? safeBattlelog.slHistory
+    : [];
+
+  const baseSl = Number(safeBattlelog.baseSl);
+
+  localStorage.setItem(
+    SL_HISTORY_STORAGE_KEY,
+    JSON.stringify(slHistory)
+  );
+
+  localStorage.setItem(
+    SL_BASE_STORAGE_KEY,
+    String(Number.isFinite(baseSl) ? baseSl : 0)
+  );
 };
 
 export { STORAGE_KEY };
