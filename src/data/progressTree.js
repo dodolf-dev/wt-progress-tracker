@@ -5457,7 +5457,7 @@ export const progressTree = {
           ],
           [
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -5698,9 +5698,9 @@ export const progressTree = {
             }
           },
           "2": {
-            "id": "p-36g",
-            "name": "P-36G",
-            "image": "https://static.encyclopedia.warthunder.com/slots/p-36g.png",
+            "id": "p_35a",
+            "name": "P-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/p_35a.png",
             "premium": false,
             "squadron": false,
             "event": false,
@@ -7313,393 +7313,191 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/p-38_group.png"
           },
           "9": {
-            "id": "p-40_group",
-            "children": [
-              {
-                "id": "p-40e",
-                "name": "P-40E-1",
-                "image": "https://static.encyclopedia.warthunder.com/slots/p-40e.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 9200,
-                "sl_cost": 9200,
-                "talisman_cost_ge": 640,
-                "crew_training_sl": 4500,
-                "experts_sl": 16000,
-                "aces_ge": 180,
-                "research_aces_rp": 190000,
-                "modifications": {
-                  "categories": {
-                    "Flight performance": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Flight_performance_1",
-                          "name": "Fuselage repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                          "rp_cost": 560,
-                          "sl_cost": 630,
-                          "ge_cost": 85,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Flight_performance_2",
-                          "name": "Radiator",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                          "rp_cost": 560,
-                          "sl_cost": 630,
-                          "ge_cost": 85,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Flight_performance_3",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 630,
-                          "sl_cost": 710,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Flight_performance_4",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 700,
-                          "sl_cost": 790,
-                          "ge_cost": 105,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Flight_performance_5",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                          "rp_cost": 700,
-                          "sl_cost": 790,
-                          "ge_cost": 105,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
-                          "name": "Engine injection",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                          "rp_cost": 910,
-                          "sl_cost": 1000,
-                          "ge_cost": 140,
-                          "progress": 0
-                        }
-                      }
+            "id": "p-36g",
+            "name": "P-36G",
+            "image": "https://static.encyclopedia.warthunder.com/slots/p-36g.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 7900,
+            "sl_cost": 7900,
+            "talisman_cost_ge": 530,
+            "crew_training_sl": 3000,
+            "experts_sl": 10000,
+            "aces_ge": 125,
+            "research_aces_rp": 160000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 460,
+                      "sl_cost": 450,
+                      "ge_cost": 75,
+                      "progress": 0
                     },
-                    "Survivability": {
-                      "grid": [
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Survivability_1",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 630,
-                          "sl_cost": 710,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Survivability_2",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 910,
-                          "sl_cost": 1000,
-                          "ge_cost": 140,
-                          "progress": 0
-                        }
-                      }
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Radiator",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                      "rp_cost": 460,
+                      "sl_cost": 450,
+                      "ge_cost": 75,
+                      "progress": 0
                     },
-                    "Weaponry": {
-                      "grid": [
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Weaponry_1",
-                          "name": "Offensive 12.7 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 560,
-                          "sl_cost": 630,
-                          "ge_cost": 85,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Weaponry_2",
-                          "name": "FSBC mk.1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                          "rp_cost": 630,
-                          "sl_cost": 710,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Weaponry_3",
-                          "name": "New 12.7 mm MGs",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 700,
-                          "sl_cost": 790,
-                          "ge_cost": 105,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Weaponry_4",
-                          "name": "FMBC mk.1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                          "rp_cost": 910,
-                          "sl_cost": 1000,
-                          "ge_cost": 140,
-                          "progress": 0
-                        }
-                      }
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "rp_cost": 520,
+                      "sl_cost": 510,
+                      "ge_cost": 85,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 580,
+                      "sl_cost": 560,
+                      "ge_cost": 95,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "rp_cost": 580,
+                      "sl_cost": 560,
+                      "ge_cost": 95,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine injection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                      "rp_cost": 750,
+                      "sl_cost": 730,
+                      "ge_cost": 120,
+                      "progress": 0
                     }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 520,
+                      "sl_cost": 510,
+                      "ge_cost": 85,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 750,
+                      "sl_cost": 730,
+                      "ge_cost": 120,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 7.62 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 460,
+                      "sl_cost": 450,
+                      "ge_cost": 75,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "New 7.62 mm MGs",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 520,
+                      "sl_cost": 510,
+                      "ge_cost": 85,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "Offensive 12.7 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 580,
+                      "sl_cost": 560,
+                      "ge_cost": 95,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 12.7 mm MGs",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 750,
+                      "sl_cost": 730,
+                      "ge_cost": 120,
+                      "progress": 0
+                    }
+                  }
                 }
               },
-              {
-                "id": "p-40f_10",
-                "name": "P-40F-10",
-                "image": "https://static.encyclopedia.warthunder.com/slots/p-40f_10.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 5600,
-                "sl_cost": 5600,
-                "talisman_cost_ge": 750,
-                "crew_training_sl": 6300,
-                "experts_sl": 22000,
-                "aces_ge": 250,
-                "research_aces_rp": 220000,
-                "modifications": {
-                  "categories": {
-                    "Flight performance": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Flight_performance_1",
-                          "name": "Fuselage repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                          "rp_cost": 690,
-                          "sl_cost": 910,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Flight_performance_2",
-                          "name": "Radiator",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                          "rp_cost": 690,
-                          "sl_cost": 910,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Flight_performance_3",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 780,
-                          "sl_cost": 1000,
-                          "ge_cost": 110,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Flight_performance_4",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 870,
-                          "sl_cost": 1200,
-                          "ge_cost": 120,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Flight_performance_5",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                          "rp_cost": 870,
-                          "sl_cost": 1200,
-                          "ge_cost": 120,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
-                          "name": "Engine injection",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                          "rp_cost": 1100,
-                          "sl_cost": 1500,
-                          "ge_cost": 155,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Survivability": {
-                      "grid": [
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Survivability_1",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 780,
-                          "sl_cost": 1000,
-                          "ge_cost": 110,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Survivability_2",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 1100,
-                          "sl_cost": 1500,
-                          "ge_cost": 155,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Weaponry": {
-                      "grid": [
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Weaponry_1",
-                          "name": "Offensive 12.7 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 690,
-                          "sl_cost": 910,
-                          "ge_cost": 95,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Weaponry_2",
-                          "name": "FSBC mk.1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                          "rp_cost": 780,
-                          "sl_cost": 1000,
-                          "ge_cost": 110,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Weaponry_3",
-                          "name": "New 12.7 mm MGs",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 870,
-                          "sl_cost": 1200,
-                          "ge_cost": 120,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Weaponry_4",
-                          "name": "FMBC mk.1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                          "rp_cost": 1100,
-                          "sl_cost": 1500,
-                          "ge_cost": 155,
-                          "progress": 0
-                        }
-                      }
-                    }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
-                }
-              }
-            ],
-            "name": "P-40",
-            "image": "https://static.encyclopedia.warthunder.com/slots/p-40_group.png"
+              "availableRP": 0,
+              "researchedMods": []
+            }
           },
           "10": {
             "id": "f4f_group",
@@ -9562,204 +9360,393 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/p-39_group.png"
           },
           "16": {
-            "id": "p-51c-10-nt",
-            "name": "P-51C-10",
-            "image": "https://static.encyclopedia.warthunder.com/slots/p-51c-10-nt.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 11000,
-            "sl_cost": 11000,
-            "talisman_cost_ge": 750,
-            "crew_training_sl": 6300,
-            "experts_sl": 22000,
-            "aces_ge": 250,
-            "research_aces_rp": 220000,
-            "modifications": {
-              "categories": {
-                "Flight performance": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Flight_performance_1",
-                      "name": "Fuselage repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 690,
-                      "sl_cost": 910,
-                      "ge_cost": 105,
-                      "progress": 0
+            "id": "p-40_group",
+            "children": [
+              {
+                "id": "p-40e",
+                "name": "P-40E-1",
+                "image": "https://static.encyclopedia.warthunder.com/slots/p-40e.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 9200,
+                "sl_cost": 9200,
+                "talisman_cost_ge": 640,
+                "crew_training_sl": 4500,
+                "experts_sl": 16000,
+                "aces_ge": 180,
+                "research_aces_rp": 190000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 560,
+                          "sl_cost": 630,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 560,
+                          "sl_cost": 630,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 630,
+                          "sl_cost": 710,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 700,
+                          "sl_cost": 790,
+                          "ge_cost": 105,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 700,
+                          "sl_cost": 790,
+                          "ge_cost": 105,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 910,
+                          "sl_cost": 1000,
+                          "ge_cost": 140,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "2": {
-                      "id": "mod_Flight_performance_2",
-                      "name": "Radiator",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 690,
-                      "sl_cost": 910,
-                      "ge_cost": 105,
-                      "progress": 0
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 630,
+                          "sl_cost": 710,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 910,
+                          "sl_cost": 1000,
+                          "ge_cost": 140,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "3": {
-                      "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 780,
-                      "sl_cost": 1000,
-                      "ge_cost": 115,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 650,
-                      "sl_cost": 860,
-                      "ge_cost": 100,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 650,
-                      "sl_cost": 860,
-                      "ge_cost": 100,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Flight_performance_6",
-                      "name": "Engine injection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1500,
-                      "ge_cost": 165,
-                      "progress": 0
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 12.7 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 560,
+                          "sl_cost": 630,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "FSBC mk.1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 630,
+                          "sl_cost": 710,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Weaponry_3",
+                          "name": "New 12.7 mm MGs",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 700,
+                          "sl_cost": 790,
+                          "ge_cost": 105,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Weaponry_4",
+                          "name": "FMBC mk.1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 910,
+                          "sl_cost": 1000,
+                          "ge_cost": 140,
+                          "progress": 0
+                        }
+                      }
                     }
-                  }
-                },
-                "Survivability": {
-                  "grid": [
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 780,
-                      "sl_cost": 1000,
-                      "ge_cost": 115,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1500,
-                      "ge_cost": 165,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Weaponry": {
-                  "grid": [
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Weaponry_1",
-                      "name": "Offensive 12.7 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 690,
-                      "sl_cost": 910,
-                      "ge_cost": 105,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Weaponry_2",
-                      "name": "FSBC mk.1",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 780,
-                      "sl_cost": 1000,
-                      "ge_cost": 115,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Weaponry_3",
-                      "name": "New 12.7 mm MGs",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 650,
-                      "sl_cost": 860,
-                      "ge_cost": 100,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Weaponry_4",
-                      "name": "FSBC mk.5",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 650,
-                      "sl_cost": 860,
-                      "ge_cost": 100,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Weaponry_5",
-                      "name": "FMBC mk.1",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1500,
-                      "ge_cost": 165,
-                      "progress": 0
-                    }
-                  }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
                 }
               },
-              "availableRP": 0,
-              "researchedMods": []
-            }
+              {
+                "id": "p-40f_10",
+                "name": "P-40F-10",
+                "image": "https://static.encyclopedia.warthunder.com/slots/p-40f_10.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 5600,
+                "sl_cost": 5600,
+                "talisman_cost_ge": 750,
+                "crew_training_sl": 6300,
+                "experts_sl": 22000,
+                "aces_ge": 250,
+                "research_aces_rp": 220000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 690,
+                          "sl_cost": 910,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 690,
+                          "sl_cost": 910,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 780,
+                          "sl_cost": 1000,
+                          "ge_cost": 110,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 870,
+                          "sl_cost": 1200,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 870,
+                          "sl_cost": 1200,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1500,
+                          "ge_cost": 155,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 780,
+                          "sl_cost": 1000,
+                          "ge_cost": 110,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1500,
+                          "ge_cost": 155,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 12.7 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 690,
+                          "sl_cost": 910,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "FSBC mk.1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 780,
+                          "sl_cost": 1000,
+                          "ge_cost": 110,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Weaponry_3",
+                          "name": "New 12.7 mm MGs",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 870,
+                          "sl_cost": 1200,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Weaponry_4",
+                          "name": "FMBC mk.1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1500,
+                          "ge_cost": 155,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "P-40",
+            "image": "https://static.encyclopedia.warthunder.com/slots/p-40_group.png"
           },
           "17": {
             "id": "f4u_group",
@@ -11377,6 +11364,206 @@ export const progressTree = {
             }
           },
           "22": {
+            "id": "p-51c-10-nt",
+            "name": "P-51C-10",
+            "image": "https://static.encyclopedia.warthunder.com/slots/p-51c-10-nt.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 11000,
+            "sl_cost": 11000,
+            "talisman_cost_ge": 750,
+            "crew_training_sl": 6300,
+            "experts_sl": 22000,
+            "aces_ge": 250,
+            "research_aces_rp": 220000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 690,
+                      "sl_cost": 910,
+                      "ge_cost": 105,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Radiator",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                      "rp_cost": 690,
+                      "sl_cost": 910,
+                      "ge_cost": 105,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "rp_cost": 780,
+                      "sl_cost": 1000,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 650,
+                      "sl_cost": 860,
+                      "ge_cost": 100,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "rp_cost": 650,
+                      "sl_cost": 860,
+                      "ge_cost": 100,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine injection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                      "rp_cost": 1100,
+                      "sl_cost": 1500,
+                      "ge_cost": 165,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 780,
+                      "sl_cost": 1000,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 1100,
+                      "sl_cost": 1500,
+                      "ge_cost": 165,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 12.7 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 690,
+                      "sl_cost": 910,
+                      "ge_cost": 105,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "FSBC mk.1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 780,
+                      "sl_cost": 1000,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "New 12.7 mm MGs",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 650,
+                      "sl_cost": 860,
+                      "ge_cost": 100,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "FSBC mk.5",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 650,
+                      "sl_cost": 860,
+                      "ge_cost": 100,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "FMBC mk.1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 1100,
+                      "sl_cost": 1500,
+                      "ge_cost": 165,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "23": {
             "id": "p-38g_metal",
             "name": "XP-38G",
             "image": "https://static.encyclopedia.warthunder.com/slots/p-38g_metal.png",
@@ -11574,7 +11761,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "23": {
+          "24": {
             "id": "pbm_3",
             "name": "PBM-3 \"Mariner\"",
             "image": "https://static.encyclopedia.warthunder.com/slots/pbm_3.png",
@@ -11776,7 +11963,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "24": {
+          "25": {
             "id": "ki_61_1a_otsu_usa",
             "name": "▃Ki-61-Ib",
             "image": "https://static.encyclopedia.warthunder.com/slots/ki_61_1a_otsu_usa.png",
@@ -45700,6 +45887,15 @@ export const progressTree = {
             1,
             0,
             0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
           ]
         ],
         "vehicles": {
@@ -46943,6 +47139,273 @@ export const progressTree = {
                       "rp_cost": 14000,
                       "sl_cost": 22000,
                       "ge_cost": 670,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
+            "id": "f_35a",
+            "name": "F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
                       "progress": 0
                     }
                   }
@@ -73840,7 +74303,7 @@ export const progressTree = {
             0,
             0,
             0,
-            0,
+            1,
             1,
             1
           ],
@@ -78381,6 +78844,246 @@ export const progressTree = {
             }
           },
           "16": {
+            "id": "us_m1134",
+            "name": "M1134",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_m1134.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 190000,
+            "sl_cost": 190000,
+            "talisman_cost_ge": 2600,
+            "crew_training_sl": 150000,
+            "experts_sl": 520000,
+            "aces_ge": 2100,
+            "research_aces_rp": 950000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tires",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_wheels.png",
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_car_suspension.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 11000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 3900,
+                      "sl_cost": 20000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_us.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "TOW-2A",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Laser rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "TOW-2B",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "17": {
             "id": "us_xm1_chrysler",
             "name": "XM1 (Chrysler)",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_xm1_chrysler.png",
@@ -78627,7 +79330,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "17": {
+          "18": {
             "id": "us_merkava_mk_2b_late",
             "name": "▃Merkava Mk.2B",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_merkava_mk_2b_late.png",
@@ -78903,7 +79606,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "18": {
+          "19": {
             "id": "us_xm1_gm",
             "name": "XM1 (GM)",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_xm1_gm.png",
@@ -79151,7 +79854,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "19": {
+          "20": {
             "id": "us_xm_8",
             "name": "XM8",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_xm_8.png",
@@ -79449,7 +80152,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "20": {
+          "21": {
             "id": "us_stingray_2",
             "name": "Stingray II",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_stingray_2.png",
@@ -88535,11 +89238,13 @@ export const progressTree = {
             1,
             1,
             0,
+            0,
             1,
             0
           ],
           [
             1,
+            0,
             0,
             0,
             0,
@@ -89530,6 +90235,7 @@ export const progressTree = {
             1,
             1,
             1,
+            0,
             1,
             0
           ],
@@ -89537,12 +90243,14 @@ export const progressTree = {
             1,
             1,
             0,
+            0,
             1,
             0
           ],
           [
             0,
             1,
+            0,
             0,
             0,
             0
@@ -91684,12 +92392,14 @@ export const progressTree = {
             1,
             1,
             1,
+            1,
             1
           ],
           [
             1,
             1,
             1,
+            0,
             1,
             1
           ],
@@ -91697,10 +92407,12 @@ export const progressTree = {
             0,
             0,
             0,
+            0,
             1,
             1
           ],
           [
+            0,
             0,
             0,
             0,
@@ -92520,6 +93232,171 @@ export const progressTree = {
             }
           },
           "4": {
+            "id": "us_sub_cachalot",
+            "name": "USS Cachalot",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_sub_cachalot.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 21000,
+            "sl_cost": 21000,
+            "talisman_cost_ge": 1200,
+            "crew_training_sl": 20000,
+            "experts_sl": 70000,
+            "aces_ge": 590,
+            "research_aces_rp": 360000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 125,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 2100,
+                      "sl_cost": 4200,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 2400,
+                      "sl_cost": 4800,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 195,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 125,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 2100,
+                      "sl_cost": 4200,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 195,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "76 mm AP Mk.29",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/apcbc_tank.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 125,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
+                      "rp_cost": 2400,
+                      "sl_cost": 4800,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 195,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
             "id": "us_destroyer_gearing_frank_knox",
             "name": "USS Frank Knox",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_gearing_frank_knox.png",
@@ -92803,7 +93680,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "us_destroyer_somers_davis",
             "name": "USS Davis",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_somers_davis.png",
@@ -93068,7 +93945,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "us_destroyer_somers",
             "name": "USS Somers",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_somers.png",
@@ -93317,7 +94194,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "us_cruiser_omaha_class_raleigh",
             "name": "USS Raleigh",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_omaha_class_raleigh.png",
@@ -93593,7 +94470,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
             "id": "us_destroyer_gearing",
             "name": "USS Gearing",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_gearing.png",
@@ -93878,7 +94755,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "9": {
+          "10": {
             "id": "us_destroyer_fletcher_cowell",
             "name": "USS Cowell",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_fletcher_cowell.png",
@@ -94161,7 +95038,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "10": {
+          "11": {
             "id": "us_destroyer_porter_1944",
             "name": "USS Phelps",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_porter_1944.png",
@@ -94444,7 +95321,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "11": {
+          "12": {
             "id": "us_destroyer_porter_1942",
             "name": "USS Moffett",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_porter_1942.png",
@@ -94728,7 +95605,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "12": {
+          "13": {
             "id": "us_cruiser_omaha_class_detroit",
             "name": "USS Detroit",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_omaha_class_detroit.png",
@@ -94993,7 +95870,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "13": {
+          "14": {
             "id": "us_destroyer_fletcher_bennion",
             "name": "USS Bennion",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_fletcher_bennion.png",
@@ -95286,6 +96163,7 @@ export const progressTree = {
             1,
             1,
             1,
+            1,
             0
           ],
           [
@@ -95293,10 +96171,12 @@ export const progressTree = {
             1,
             1,
             0,
+            1,
             0
           ],
           [
             1,
+            0,
             0,
             0,
             0,
@@ -96616,18 +97496,182 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_northampton_pensacola_group.png"
           },
           "4": {
-            "id": "us_cruiser_brooklyn_class_helena",
-            "name": "USS Helena",
-            "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_brooklyn_class_helena.png",
+            "id": "us_sub_porpoise",
+            "name": "USS Porpoise",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_sub_porpoise.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 46000,
+            "sl_cost": 46000,
+            "talisman_cost_ge": 1500,
+            "crew_training_sl": 43000,
+            "experts_sl": 150000,
+            "aces_ge": 940,
+            "research_aces_rp": 480000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 5000,
+                      "sl_cost": 9000,
+                      "ge_cost": 260,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 10000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 5000,
+                      "sl_cost": 9000,
+                      "ge_cost": 260,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "76 mm AP Mk.29",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/apcbc_tank.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 10000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
+            "id": "us_sub_plunger",
+            "name": "USS Plunger",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_sub_plunger.png",
             "premium": true,
             "squadron": false,
             "event": false,
-            "ge_cost": 8020,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
-            "experts_sl": 550000,
-            "aces_ge": 1500,
-            "research_aces_rp": 1340000,
+            "experts_sl": 370000,
+            "aces_ge": 1200,
+            "research_aces_rp": 1140000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
@@ -96687,19 +97731,15 @@ export const progressTree = {
                 "Unsinkability": {
                   "grid": [
                     [
-                      1,
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
                       0
                     ],
                     [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
                       1
                     ]
                   ],
@@ -96724,44 +97764,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
-                      "name": "Smokescreen",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Unsinkability_4",
-                      "name": "Shrapnel Protection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Unsinkability_5",
-                      "name": "Ventilation",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Unsinkability_6",
                       "name": "New Pumps",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Unsinkability_7",
-                      "name": "Ammo Wetting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -96772,30 +97776,22 @@ export const progressTree = {
                 "Firepower": {
                   "grid": [
                     [
-                      1,
-                      0,
                       1
                     ],
                     [
-                      1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
                       0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "6 inch Mk.35 AP",
+                      "name": "4 inch SAP",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
@@ -96804,8 +97800,8 @@ export const progressTree = {
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "Anti-Air Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -96813,71 +97809,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "6 inch Mk.34 HC (base fuze)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_base_fuse_tank.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "5 inch SP Common Mk.46",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "5 inch AAVT Mk.31",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "9": {
-                      "id": "mod_Firepower_9",
-                      "name": "6 inch Mk.34 HC-VT",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "10": {
-                      "id": "mod_Firepower_10",
-                      "name": "Hydroplane",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/shipsupportplane.png",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -96890,7 +97823,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "us_destroyer_forrestsherman_class",
             "name": "USS Forrest Sherman",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_destroyer_forrestsherman_class.png",
@@ -97139,7 +98072,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "us_cruiser_fargo_brooklyn_group",
             "children": [
               {
@@ -97689,7 +98622,7 @@ export const progressTree = {
             "name": "Us Cruiser Fargo Brooklyn",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_fargo_brooklyn_group.png"
           },
-          "7": {
+          "8": {
             "id": "us_cruiser_new_orleans_class",
             "name": "USS New Orleans",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_new_orleans_class.png",
@@ -97956,20 +98889,19 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
-            "id": "us_cruiser_atlanta_class_atlanta",
-            "name": "USS Atlanta",
-            "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_class_atlanta.png",
-            "premium": false,
+          "9": {
+            "id": "us_cruiser_brooklyn_class_helena",
+            "name": "USS Helena",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_brooklyn_class_helena.png",
+            "premium": true,
             "squadron": false,
             "event": false,
-            "rp_cost": 59000,
-            "sl_cost": 59000,
-            "talisman_cost_ge": 1700,
-            "crew_training_sl": 53000,
-            "experts_sl": 185000,
-            "aces_ge": 1100,
-            "research_aces_rp": 520000,
+            "ge_cost": 8020,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 550000,
+            "aces_ge": 1500,
+            "research_aces_rp": 1340000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
@@ -97992,36 +98924,36 @@ export const progressTree = {
                       "id": "mod_Seakeeping_1",
                       "name": "Dry-Docking",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 6600,
-                      "ge_cost": 300,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Seakeeping_2",
                       "name": "Rudder Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 2500,
-                      "sl_cost": 4600,
-                      "ge_cost": 210,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Seakeeping_3",
                       "name": "Propeller Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Seakeeping_4",
                       "name": "Engine Maintenance",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 4400,
-                      "sl_cost": 8100,
-                      "ge_cost": 370,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -98050,63 +98982,63 @@ export const progressTree = {
                       "id": "mod_Unsinkability_1",
                       "name": "Damage Control Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 6600,
-                      "ge_cost": 300,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Unsinkability_2",
                       "name": "Fire Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 2500,
-                      "sl_cost": 4600,
-                      "ge_cost": 210,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
                       "name": "Smokescreen",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 2500,
-                      "sl_cost": 4600,
-                      "ge_cost": 210,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Unsinkability_4",
                       "name": "Shrapnel Protection",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Unsinkability_5",
                       "name": "Ventilation",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Unsinkability_6",
                       "name": "New Pumps",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 4400,
-                      "sl_cost": 8100,
-                      "ge_cost": 370,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "7": {
                       "id": "mod_Unsinkability_7",
                       "name": "Ammo Wetting",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
-                      "rp_cost": 4400,
-                      "sl_cost": 8100,
-                      "ge_cost": 370,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -98114,14 +99046,9 @@ export const progressTree = {
                 "Firepower": {
                   "grid": [
                     [
+                      1,
                       0,
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1,
-                      0
+                      1
                     ],
                     [
                       1,
@@ -98130,72 +99057,104 @@ export const progressTree = {
                     ],
                     [
                       1,
-                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
                       0
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "5 inch Common Mk.32",
+                      "name": "6 inch Mk.35 AP",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 6600,
-                      "ge_cost": 300,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 2500,
-                      "sl_cost": 4600,
-                      "ge_cost": 210,
+                      "name": "Anti-Air Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "5 inch SP Common Mk.46",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 2500,
-                      "sl_cost": 4600,
-                      "ge_cost": 210,
+                      "name": "6 inch Mk.34 HC (base fuze)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_base_fuse_tank.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Firepower_4",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "name": "5 inch SP Common Mk.46",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Firepower_5",
-                      "name": "5 inch AAVT Mk.31",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Firepower_6",
                       "name": "Improved Rangefinder",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 4200,
-                      "ge_cost": 190,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "7": {
                       "id": "mod_Firepower_7",
-                      "name": "Torpedo Mode",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
-                      "rp_cost": 4400,
-                      "sl_cost": 8100,
-                      "ge_cost": 370,
+                      "name": "5 inch AAVT Mk.31",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "6 inch Mk.34 HC-VT",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "Hydroplane",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/shipsupportplane.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -98204,6 +99163,511 @@ export const progressTree = {
               "availableRP": 0,
               "researchedMods": []
             }
+          },
+          "10": {
+            "id": "us_cruiser_atlanta_juneau_group",
+            "children": [
+              {
+                "id": "us_cruiser_atlanta_class_atlanta",
+                "name": "USS Atlanta",
+                "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_class_atlanta.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 59000,
+                "sl_cost": 59000,
+                "talisman_cost_ge": 1700,
+                "crew_training_sl": 53000,
+                "experts_sl": 185000,
+                "aces_ge": 1100,
+                "research_aces_rp": 520000,
+                "modifications": {
+                  "categories": {
+                    "Seakeeping": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Seakeeping_1",
+                          "name": "Dry-Docking",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                          "rp_cost": 3600,
+                          "sl_cost": 6600,
+                          "ge_cost": 300,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Seakeeping_2",
+                          "name": "Rudder Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4600,
+                          "ge_cost": 210,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Seakeeping_3",
+                          "name": "Propeller Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Seakeeping_4",
+                          "name": "Engine Maintenance",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                          "rp_cost": 4400,
+                          "sl_cost": 8100,
+                          "ge_cost": 370,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Unsinkability": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Unsinkability_1",
+                          "name": "Damage Control Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                          "rp_cost": 3600,
+                          "sl_cost": 6600,
+                          "ge_cost": 300,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Unsinkability_2",
+                          "name": "Fire Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4600,
+                          "ge_cost": 210,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Unsinkability_3",
+                          "name": "Smokescreen",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4600,
+                          "ge_cost": 210,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Unsinkability_4",
+                          "name": "Shrapnel Protection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Unsinkability_5",
+                          "name": "Ventilation",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Unsinkability_6",
+                          "name": "New Pumps",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                          "rp_cost": 4400,
+                          "sl_cost": 8100,
+                          "ge_cost": 370,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Unsinkability_7",
+                          "name": "Ammo Wetting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                          "rp_cost": 4400,
+                          "sl_cost": 8100,
+                          "ge_cost": 370,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Firepower": {
+                      "grid": [
+                        [
+                          0,
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "5 inch Common Mk.32",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 3600,
+                          "sl_cost": 6600,
+                          "ge_cost": 300,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "Auxiliary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4600,
+                          "ge_cost": 210,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "5 inch SP Common Mk.46",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4600,
+                          "ge_cost": 210,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "Primary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "5 inch AAVT Mk.31",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "Improved Rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 4200,
+                          "ge_cost": 190,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "Torpedo Mode",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                          "rp_cost": 4400,
+                          "sl_cost": 8100,
+                          "ge_cost": 370,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              },
+              {
+                "id": "us_cruiser_juneau_class",
+                "name": "USS Juneau",
+                "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_juneau_class.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 36000,
+                "sl_cost": 36000,
+                "talisman_cost_ge": 1800,
+                "crew_training_sl": 67000,
+                "experts_sl": 230000,
+                "aces_ge": 1200,
+                "research_aces_rp": 570000,
+                "modifications": {
+                  "categories": {
+                    "Seakeeping": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Seakeeping_1",
+                          "name": "Dry-Docking",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                          "rp_cost": 4500,
+                          "sl_cost": 8000,
+                          "ge_cost": 330,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Seakeeping_2",
+                          "name": "Rudder Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Seakeeping_3",
+                          "name": "Propeller Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Seakeeping_4",
+                          "name": "Engine Maintenance",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                          "rp_cost": 7300,
+                          "sl_cost": 13000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Unsinkability": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Unsinkability_1",
+                          "name": "Damage Control Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                          "rp_cost": 4500,
+                          "sl_cost": 8000,
+                          "ge_cost": 330,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Unsinkability_2",
+                          "name": "Fire Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Unsinkability_3",
+                          "name": "Smokescreen",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Unsinkability_4",
+                          "name": "Shrapnel Protection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Unsinkability_5",
+                          "name": "Ventilation",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Unsinkability_6",
+                          "name": "New Pumps",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                          "rp_cost": 7300,
+                          "sl_cost": 13000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Unsinkability_7",
+                          "name": "Ammo Wetting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                          "rp_cost": 7300,
+                          "sl_cost": 13000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Firepower": {
+                      "grid": [
+                        [
+                          0,
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          0,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "5 inch Common Mk.32",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 4500,
+                          "sl_cost": 8000,
+                          "ge_cost": 330,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "Auxiliary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "5 inch SP Common Mk.46",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "76 mm AA Mk.31",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 4500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "Primary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "5 inch AAVT Mk.31",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "Improved Rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                          "rp_cost": 2800,
+                          "sl_cost": 5000,
+                          "ge_cost": 200,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "Us Cruiser Atlanta Juneau",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_juneau_group.png"
           }
         }
       },
@@ -98215,12 +99679,14 @@ export const progressTree = {
             1,
             1,
             1,
+            1,
             1
           ],
           [
             1,
             1,
             1,
+            0,
             1,
             1
           ]
@@ -98983,6 +100449,171 @@ export const progressTree = {
             }
           },
           "4": {
+            "id": "us_sub_dolphin",
+            "name": "USS Dolphin",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_sub_dolphin.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 90000,
+            "sl_cost": 90000,
+            "talisman_cost_ge": 1900,
+            "crew_training_sl": 80000,
+            "experts_sl": 280000,
+            "aces_ge": 1400,
+            "research_aces_rp": 620000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 195,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 9500,
+                      "sl_cost": 16000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 19000,
+                      "ge_cost": 380,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 310,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 195,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 9500,
+                      "sl_cost": 16000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 310,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "4 inch SP common",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aphebc_tank.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 195,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 19000,
+                      "ge_cost": 380,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 310,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
             "id": "us_cruiser_baltimore_class",
             "name": "USS Baltimore",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_baltimore_class.png",
@@ -99258,7 +100889,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "us_cruiser_des_moines_class_newport_news",
             "name": "USS Newport News",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_des_moines_class_newport_news.png",
@@ -99538,7 +101169,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "us_battleship_texas",
             "name": "USS Texas",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_battleship_texas.png",
@@ -99769,7 +101400,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "us_battleship_wyoming_class",
             "name": "USS Wyoming",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_battleship_wyoming_class.png",
@@ -100000,7 +101631,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
             "id": "us_cruiser_oregon_class",
             "name": "USS Oregon City",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_oregon_class.png",
@@ -100276,13 +101907,14 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "9": {
+          "10": {
             "id": "us_battleship_arkansas",
             "name": "USS Arkansas",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_battleship_arkansas.png",
             "premium": true,
             "squadron": false,
             "event": false,
+            "ge_cost": 8020,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
             "experts_sl": 550000,
@@ -100503,10 +102135,9 @@ export const progressTree = {
               },
               "availableRP": 0,
               "researchedMods": []
-            },
-            "ge_cost": 8020
+            }
           },
-          "10": {
+          "11": {
             "id": "us_cruiser_des_moines_class",
             "name": "USS Des Moines",
             "image": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_des_moines_class.png",
@@ -100781,12 +102412,14 @@ export const progressTree = {
             1,
             1,
             1,
+            0,
             1,
             1
           ],
           [
             1,
             1,
+            0,
             0,
             1,
             0
@@ -102811,11 +104444,13 @@ export const progressTree = {
             1,
             0,
             0,
+            0,
             0
           ],
           [
             0,
             1,
+            0,
             0,
             0,
             0
@@ -108679,7 +110314,7 @@ export const progressTree = {
             1,
             0,
             1,
-            0
+            1
           ]
         ],
         "vehicles": {
@@ -109606,19 +111241,18 @@ export const progressTree = {
             }
           },
           "5": {
-            "id": "us_pce_842_class",
-            "name": "PCE-842",
-            "image": "https://static.encyclopedia.warthunder.com/slots/us_pce_842_class.png",
-            "premium": false,
+            "id": "us_mark6",
+            "name": "Mark VI",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_mark6.png",
+            "premium": true,
             "squadron": false,
             "event": false,
-            "rp_cost": 0,
-            "sl_cost": 0,
-            "talisman_cost_ge": 2000,
-            "crew_training_sl": 200000,
-            "experts_sl": 700000,
-            "aces_ge": 1500,
-            "research_aces_rp": 670000,
+            "ge_cost": 4880,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 490000,
+            "aces_ge": 1100,
+            "research_aces_rp": 1050000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
@@ -109641,36 +111275,36 @@ export const progressTree = {
                       "id": "mod_Seakeeping_1",
                       "name": "Dry-Docking",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
-                      "rp_cost": 8400,
-                      "sl_cost": 13000,
-                      "ge_cost": 230,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Seakeeping_2",
                       "name": "Rudder Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Seakeeping_3",
                       "name": "Propeller Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 21000,
-                      "ge_cost": 360,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Seakeeping_4",
                       "name": "Engine Maintenance",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 17000,
-                      "sl_cost": 27000,
-                      "ge_cost": 480,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -109691,7 +111325,7 @@ export const progressTree = {
                     ],
                     [
                       1,
-                      1
+                      0
                     ]
                   ],
                   "mods": {
@@ -109699,45 +111333,36 @@ export const progressTree = {
                       "id": "mod_Unsinkability_1",
                       "name": "Damage Control Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
-                      "rp_cost": 8400,
-                      "sl_cost": 13000,
-                      "ge_cost": 230,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Unsinkability_2",
                       "name": "Fire Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
                       "name": "Smokescreen",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Unsinkability_4",
                       "name": "New Pumps",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 17000,
-                      "sl_cost": 27000,
-                      "ge_cost": 480,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Unsinkability_5",
-                      "name": "Degaussing Coils",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 17000,
-                      "sl_cost": 27000,
-                      "ge_cost": 480,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -109745,14 +111370,9 @@ export const progressTree = {
                 "Firepower": {
                   "grid": [
                     [
+                      0,
                       1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
-                      1
+                      0
                     ],
                     [
                       1,
@@ -109763,97 +111383,66 @@ export const progressTree = {
                       1,
                       0,
                       0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "76 mm AP Mk.29",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/apcbc_tank.png",
-                      "rp_cost": 8400,
-                      "sl_cost": 13000,
-                      "ge_cost": 230,
+                      "name": ".50 AP",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "40 mm HE",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 8400,
-                      "sl_cost": 13000,
-                      "ge_cost": 230,
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "Anti-Air Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
-                      "rp_cost": 8400,
-                      "sl_cost": 13000,
-                      "ge_cost": 230,
+                      "name": ".50 API-T",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Firepower_4",
-                      "name": "76 mm AA Mk.31",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
+                      "name": "25 mm APDS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Firepower_5",
-                      "name": "40 mm AP",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Firepower_6",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 220,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "Depth Charges",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/depth_charge.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 21000,
-                      "ge_cost": 360,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 21000,
-                      "ge_cost": 360,
-                      "progress": 0
-                    },
-                    "9": {
-                      "id": "mod_Firepower_9",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 21000,
-                      "ge_cost": 360,
-                      "progress": 0
-                    },
-                    "10": {
-                      "id": "mod_Firepower_10",
-                      "name": "Bomb mortar",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_mortar.png",
-                      "rp_cost": 17000,
-                      "sl_cost": 27000,
-                      "ge_cost": 480,
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_art_support.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -110564,6 +112153,264 @@ export const progressTree = {
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "9": {
+            "id": "us_pce_842_class",
+            "name": "PCE-842",
+            "image": "https://static.encyclopedia.warthunder.com/slots/us_pce_842_class.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 0,
+            "sl_cost": 0,
+            "talisman_cost_ge": 2000,
+            "crew_training_sl": 200000,
+            "experts_sl": 700000,
+            "aces_ge": 1500,
+            "research_aces_rp": 670000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 8400,
+                      "sl_cost": 13000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 21000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 27000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 8400,
+                      "sl_cost": 13000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "Smokescreen",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Unsinkability_4",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 27000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Unsinkability_5",
+                      "name": "Degaussing Coils",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 27000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "76 mm AP Mk.29",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/apcbc_tank.png",
+                      "rp_cost": 8400,
+                      "sl_cost": 13000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "40 mm HE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 8400,
+                      "sl_cost": 13000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Anti-Air Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                      "rp_cost": 8400,
+                      "sl_cost": 13000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "76 mm AA Mk.31",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "40 mm AP",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Depth Charges",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/depth_charge.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 21000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 21000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 21000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "Bomb mortar",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_mortar.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 27000,
+                      "ge_cost": 480,
                       "progress": 0
                     }
                   }
@@ -112071,11 +113918,20 @@ export const progressTree = {
             1
           ],
           [
-            1,
+            0,
             1,
             0,
             1,
             1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
             1,
             1
           ],
@@ -112087,27 +113943,18 @@ export const progressTree = {
             0,
             1,
             1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
           ]
         ],
         "vehicles": {
           "1": {
-            "id": "fokker_d7",
-            "name": "Fokker D.VII",
-            "image": "https://static.encyclopedia.warthunder.com/slots/fokker_d7.png",
+            "id": "bf-109b_2",
+            "name": "Bf 109 B-1",
+            "image": "https://static.encyclopedia.warthunder.com/slots/bf-109b_2.png",
             "premium": false,
             "squadron": false,
-            "event": true,
-            "rp_cost": 0,
-            "sl_cost": 0,
+            "event": false,
+            "rp_cost": 2900,
+            "sl_cost": 2900,
             "talisman_cost_ge": 190,
             "crew_training_sl": 200,
             "experts_sl": 1000,
@@ -112131,7 +113978,7 @@ export const progressTree = {
                     ],
                     [
                       0,
-                      0
+                      1
                     ]
                   ],
                   "mods": {
@@ -112141,7 +113988,7 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
                       "rp_cost": 200,
                       "sl_cost": 60,
-                      "ge_cost": 35,
+                      "ge_cost": 40,
                       "progress": 0
                     },
                     "2": {
@@ -112150,34 +113997,43 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
                       "rp_cost": 200,
                       "sl_cost": 60,
-                      "ge_cost": 35,
+                      "ge_cost": 40,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
                       "name": "Compressor",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 670,
-                      "sl_cost": 200,
-                      "ge_cost": 115,
+                      "rp_cost": 330,
+                      "sl_cost": 100,
+                      "ge_cost": 65,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
                       "name": "Wings repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 185,
-                      "sl_cost": 55,
-                      "ge_cost": 30,
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 50,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Flight_performance_5",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 185,
-                      "sl_cost": 55,
-                      "ge_cost": 30,
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 50,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine injection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                      "rp_cost": 480,
+                      "sl_cost": 145,
+                      "ge_cost": 95,
                       "progress": 0
                     }
                   }
@@ -112188,10 +114044,10 @@ export const progressTree = {
                       0
                     ],
                     [
-                      0
+                      1
                     ],
                     [
-                      1
+                      0
                     ],
                     [
                       1
@@ -112202,18 +114058,18 @@ export const progressTree = {
                       "id": "mod_Survivability_1",
                       "name": "Airframe",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 185,
-                      "sl_cost": 55,
-                      "ge_cost": 30,
+                      "rp_cost": 330,
+                      "sl_cost": 100,
+                      "ge_cost": 65,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Survivability_2",
                       "name": "Cover",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 970,
-                      "sl_cost": 290,
-                      "ge_cost": 170,
+                      "rp_cost": 480,
+                      "sl_cost": 145,
+                      "ge_cost": 95,
                       "progress": 0
                     }
                   }
@@ -112240,16 +114096,16 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
                       "rp_cost": 200,
                       "sl_cost": 60,
-                      "ge_cost": 35,
+                      "ge_cost": 40,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
                       "name": "New 7.92 mm MGs",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 185,
-                      "sl_cost": 55,
-                      "ge_cost": 30,
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 50,
                       "progress": 0
                     }
                   }
@@ -114105,19 +115961,19 @@ export const progressTree = {
             }
           },
           "8": {
-            "id": "bf-109b_2",
-            "name": "Bf 109 B-1",
-            "image": "https://static.encyclopedia.warthunder.com/slots/bf-109b_2.png",
+            "id": "bf-109c_1",
+            "name": "Bf 109 C-1",
+            "image": "https://static.encyclopedia.warthunder.com/slots/bf-109c_1.png",
             "premium": false,
             "squadron": false,
             "event": false,
-            "rp_cost": 2900,
-            "sl_cost": 2900,
-            "talisman_cost_ge": 190,
-            "crew_training_sl": 200,
-            "experts_sl": 1000,
-            "aces_ge": 20,
-            "research_aces_rp": 96000,
+            "rp_cost": 4000,
+            "sl_cost": 4000,
+            "talisman_cost_ge": 300,
+            "crew_training_sl": 600,
+            "experts_sl": 2100,
+            "aces_ge": 45,
+            "research_aces_rp": 110000,
             "modifications": {
               "categories": {
                 "Flight performance": {
@@ -114144,54 +116000,54 @@ export const progressTree = {
                       "id": "mod_Flight_performance_1",
                       "name": "Fuselage repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 40,
+                      "rp_cost": 300,
+                      "sl_cost": 180,
+                      "ge_cost": 45,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Flight_performance_2",
                       "name": "Radiator",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 40,
+                      "rp_cost": 300,
+                      "sl_cost": 180,
+                      "ge_cost": 45,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
                       "name": "Compressor",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 330,
-                      "sl_cost": 100,
-                      "ge_cost": 65,
+                      "rp_cost": 500,
+                      "sl_cost": 300,
+                      "ge_cost": 75,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
                       "name": "Wings repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 50,
+                      "rp_cost": 370,
+                      "sl_cost": 220,
+                      "ge_cost": 55,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Flight_performance_5",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 50,
+                      "rp_cost": 370,
+                      "sl_cost": 220,
+                      "ge_cost": 55,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Flight_performance_6",
                       "name": "Engine injection",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 480,
-                      "sl_cost": 145,
-                      "ge_cost": 95,
+                      "rp_cost": 720,
+                      "sl_cost": 440,
+                      "ge_cost": 110,
                       "progress": 0
                     }
                   }
@@ -114216,18 +116072,18 @@ export const progressTree = {
                       "id": "mod_Survivability_1",
                       "name": "Airframe",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 330,
-                      "sl_cost": 100,
-                      "ge_cost": 65,
+                      "rp_cost": 500,
+                      "sl_cost": 300,
+                      "ge_cost": 75,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Survivability_2",
                       "name": "Cover",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 480,
-                      "sl_cost": 145,
-                      "ge_cost": 95,
+                      "rp_cost": 720,
+                      "sl_cost": 440,
+                      "ge_cost": 110,
                       "progress": 0
                     }
                   }
@@ -114252,18 +116108,18 @@ export const progressTree = {
                       "id": "mod_Weaponry_1",
                       "name": "Offensive 7.92 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 40,
+                      "rp_cost": 300,
+                      "sl_cost": 180,
+                      "ge_cost": 45,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
                       "name": "New 7.92 mm MGs",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 50,
+                      "rp_cost": 370,
+                      "sl_cost": 220,
+                      "ge_cost": 55,
                       "progress": 0
                     }
                   }
@@ -116272,175 +118128,6 @@ export const progressTree = {
             }
           },
           "15": {
-            "id": "bf-109c_1",
-            "name": "Bf 109 C-1",
-            "image": "https://static.encyclopedia.warthunder.com/slots/bf-109c_1.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 4000,
-            "sl_cost": 4000,
-            "talisman_cost_ge": 300,
-            "crew_training_sl": 600,
-            "experts_sl": 2100,
-            "aces_ge": 45,
-            "research_aces_rp": 110000,
-            "modifications": {
-              "categories": {
-                "Flight performance": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Flight_performance_1",
-                      "name": "Fuselage repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 300,
-                      "sl_cost": 180,
-                      "ge_cost": 45,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Flight_performance_2",
-                      "name": "Radiator",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 300,
-                      "sl_cost": 180,
-                      "ge_cost": 45,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 500,
-                      "sl_cost": 300,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 370,
-                      "sl_cost": 220,
-                      "ge_cost": 55,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 370,
-                      "sl_cost": 220,
-                      "ge_cost": 55,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Flight_performance_6",
-                      "name": "Engine injection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 720,
-                      "sl_cost": 440,
-                      "ge_cost": 110,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Survivability": {
-                  "grid": [
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 500,
-                      "sl_cost": 300,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 720,
-                      "sl_cost": 440,
-                      "ge_cost": 110,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Weaponry": {
-                  "grid": [
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Weaponry_1",
-                      "name": "Offensive 7.92 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 300,
-                      "sl_cost": 180,
-                      "ge_cost": 45,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Weaponry_2",
-                      "name": "New 7.92 mm MGs",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 370,
-                      "sl_cost": 220,
-                      "ge_cost": 55,
-                      "progress": 0
-                    }
-                  }
-                }
-              },
-              "availableRP": 0,
-              "researchedMods": []
-            }
-          },
-          "16": {
             "id": "he_100d_1",
             "name": "He 100 D-1",
             "image": "https://static.encyclopedia.warthunder.com/slots/he_100d_1.png",
@@ -116609,7 +118296,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "17": {
+          "16": {
             "id": "ju-87g_group",
             "children": [
               {
@@ -116998,7 +118685,7 @@ export const progressTree = {
             "name": "JU-87G",
             "image": "https://static.encyclopedia.warthunder.com/slots/ju-87g_group.png"
           },
-          "18": {
+          "17": {
             "id": "he-111h-2",
             "name": "He 111 H-3",
             "image": "https://static.encyclopedia.warthunder.com/slots/he-111h-2.png",
@@ -117189,7 +118876,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "19": {
+          "18": {
             "id": "fiat_cr42_marcolin",
             "name": "▀Marcolin's C.R.42 CN",
             "image": "https://static.encyclopedia.warthunder.com/slots/fiat_cr42_marcolin.png",
@@ -117365,7 +119052,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "20": {
+          "19": {
             "id": "bf-109c_1_promo",
             "name": "Bf 109 C-1",
             "image": "https://static.encyclopedia.warthunder.com/slots/bf-109c_1_promo.png",
@@ -117534,7 +119221,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "21": {
+          "20": {
             "id": "fiat_group",
             "children": [
               {
@@ -118088,7 +119775,7 @@ export const progressTree = {
             "name": "Fiat",
             "image": "https://static.encyclopedia.warthunder.com/slots/fiat_group.png"
           },
-          "22": {
+          "21": {
             "id": "fw-189a-1",
             "name": "Fw 189 A-1",
             "image": "https://static.encyclopedia.warthunder.com/slots/fw-189a-1.png",
@@ -118282,7 +119969,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "23": {
+          "22": {
             "id": "mc200_serie3",
             "children": [
               {
@@ -119005,6 +120692,166 @@ export const progressTree = {
                       "rp_cost": 500,
                       "sl_cost": 380,
                       "ge_cost": 75,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "23": {
+            "id": "fokker_d7",
+            "name": "Fokker D.VII",
+            "image": "https://static.encyclopedia.warthunder.com/slots/fokker_d7.png",
+            "premium": false,
+            "squadron": false,
+            "event": true,
+            "rp_cost": 0,
+            "sl_cost": 0,
+            "talisman_cost_ge": 190,
+            "crew_training_sl": 200,
+            "experts_sl": 1000,
+            "aces_ge": 20,
+            "research_aces_rp": 96000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Radiator",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "rp_cost": 670,
+                      "sl_cost": 200,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 185,
+                      "sl_cost": 55,
+                      "ge_cost": 30,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "rp_cost": 185,
+                      "sl_cost": 55,
+                      "ge_cost": 30,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      0
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 185,
+                      "sl_cost": 55,
+                      "ge_cost": 30,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 970,
+                      "sl_cost": 290,
+                      "ge_cost": 170,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 7.92 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "New 7.92 mm MGs",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 185,
+                      "sl_cost": 55,
+                      "ge_cost": 30,
                       "progress": 0
                     }
                   }
@@ -151686,7 +153533,7 @@ export const progressTree = {
             0,
             1,
             1,
-            0
+            1
           ],
           [
             0,
@@ -153074,6 +154921,302 @@ export const progressTree = {
             }
           },
           "6": {
+            "id": "f_4f_kws_lv_wtd61",
+            "name": "◄F-4F KWS LV WTD61",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_4f_kws_lv_wtd61.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1410000,
+            "aces_ge": 3600,
+            "research_aces_rp": 2700000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Flares/Chaff",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Mk82",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 20 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "LAU-3/A",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_block_rocket.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "M117",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "New 20 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "LAU-10/A",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_block_rocket_large.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-9L/I",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "Mk83",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "SUU-23/A. gun pod",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/gunpods.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AGM-65D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_middle_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Weaponry_11",
+                      "name": "Mk84",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "12": {
+                      "id": "mod_Weaponry_12",
+                      "name": "Mk118",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "13": {
+                      "id": "mod_Weaponry_13",
+                      "name": "AGM-65G",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_middle_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "14": {
+                      "id": "mod_Weaponry_14",
+                      "name": "AIM-120A",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "7": {
             "id": "mig_29_9_12g",
             "name": "◄MiG-29G",
             "image": "https://static.encyclopedia.warthunder.com/slots/mig_29_9_12g.png",
@@ -153362,7 +155505,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "fa_18c_switzerland",
             "name": "◌F/A-18C",
             "image": "https://static.encyclopedia.warthunder.com/slots/fa_18c_switzerland.png",
@@ -153617,7 +155760,7 @@ export const progressTree = {
           [
             1,
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -153911,6 +156054,273 @@ export const progressTree = {
             }
           },
           "2": {
+            "id": "f_35a_germany",
+            "name": "◄F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_germany.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "3": {
             "id": "ef_2000_aesa",
             "name": "◄EF-2000 (AESA)",
             "image": "https://static.encyclopedia.warthunder.com/slots/ef_2000_aesa.png",
@@ -181256,17 +183666,17 @@ export const progressTree = {
             }
           },
           "16": {
-            "id": "germ_panzerjager_tiger_p_elefant",
-            "name": "Elefant",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panzerjager_tiger_p_elefant.png",
+            "id": "germ_panzerjager_panther_g2",
+            "name": "Jagdpanther G2",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panzerjager_panther_g2.png",
             "premium": true,
             "squadron": false,
             "event": false,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
-            "experts_sl": 340000,
-            "aces_ge": 890,
-            "research_aces_rp": 1180000,
+            "experts_sl": 250000,
+            "aces_ge": 630,
+            "research_aces_rp": 870000,
             "modifications": {
               "categories": {
                 "Mobility": {
@@ -181357,7 +183767,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      0
+                      1
                     ]
                   ],
                   "mods": {
@@ -181387,6 +183797,15 @@ export const progressTree = {
                       "sl_cost": 0,
                       "ge_cost": 0,
                       "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Camouflage net",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_camouflage.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
                     }
                   }
                 },
@@ -181394,19 +183813,23 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
+                      0,
                       0
                     ],
                     [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
                       1,
                       1
-                    ],
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      0
                     ]
                   ],
                   "mods": {
@@ -181450,6 +183873,24 @@ export const progressTree = {
                       "id": "mod_Firepower_5",
                       "name": "PzGr 40/43",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -181679,19 +184120,17 @@ export const progressTree = {
             }
           },
           "18": {
-            "id": "germ_panther_ii",
-            "name": "Panther II",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panther_ii.png",
-            "premium": false,
+            "id": "germ_panzerjager_tiger_p_elefant",
+            "name": "Elefant",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panzerjager_tiger_p_elefant.png",
+            "premium": true,
             "squadron": false,
-            "event": true,
-            "rp_cost": 0,
-            "sl_cost": 0,
-            "talisman_cost_ge": 2000,
-            "crew_training_sl": 78000,
-            "experts_sl": 270000,
-            "aces_ge": 1100,
-            "research_aces_rp": 670000,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 340000,
+            "aces_ge": 890,
+            "research_aces_rp": 1180000,
             "modifications": {
               "categories": {
                 "Mobility": {
@@ -181718,54 +184157,54 @@ export const progressTree = {
                       "id": "mod_Mobility_1",
                       "name": "Tracks",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                      "rp_cost": 4000,
-                      "sl_cost": 6500,
-                      "ge_cost": 185,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Mobility_2",
                       "name": "Suspension",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 5800,
-                      "ge_cost": 165,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Mobility_3",
                       "name": "Brake System",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 5800,
-                      "ge_cost": 165,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Mobility_4",
                       "name": "Filters",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                      "rp_cost": 6700,
-                      "sl_cost": 11000,
-                      "ge_cost": 310,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Mobility_5",
                       "name": "Transmission",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                      "rp_cost": 5200,
-                      "sl_cost": 8400,
-                      "ge_cost": 240,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Mobility_6",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                      "rp_cost": 5200,
-                      "sl_cost": 8400,
-                      "ge_cost": 240,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -181790,27 +184229,27 @@ export const progressTree = {
                       "id": "mod_Protection_1",
                       "name": "Improved Parts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                      "rp_cost": 4000,
-                      "sl_cost": 6500,
-                      "ge_cost": 185,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Protection_2",
                       "name": "Improved FPE",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 5800,
-                      "ge_cost": 165,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Protection_3",
                       "name": "Crew Replenishment",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                      "rp_cost": 6700,
-                      "sl_cost": 11000,
-                      "ge_cost": 310,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -181819,23 +184258,19 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
-                      1,
                       0
                     ],
                     [
-                      1,
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      0,
-                      0
-                    ],
-                    [
-                      1,
                       1,
                       1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
                     ]
                   ],
                   "mods": {
@@ -181843,72 +184278,45 @@ export const progressTree = {
                       "id": "mod_Firepower_1",
                       "name": "Horizontal Drive",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                      "rp_cost": 4000,
-                      "sl_cost": 6500,
-                      "ge_cost": 185,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "NVD",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/night_vision_device.png",
-                      "rp_cost": 4000,
-                      "sl_cost": 6500,
-                      "ge_cost": 185,
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "Adjustment of Fire",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 5800,
-                      "ge_cost": 165,
+                      "name": "Hl.Gr 39",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Firepower_4",
-                      "name": "Hl.Gr 39",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 3600,
-                      "sl_cost": 5800,
-                      "ge_cost": 165,
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Firepower_5",
-                      "name": "Elevation Mechanism",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                      "rp_cost": 6700,
-                      "sl_cost": 11000,
-                      "ge_cost": 310,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Artillery Support",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
-                      "rp_cost": 5200,
-                      "sl_cost": 8400,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
                       "name": "PzGr 40/43",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 5200,
-                      "sl_cost": 8400,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
-                      "rp_cost": 5200,
-                      "sl_cost": 8400,
-                      "ge_cost": 240,
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -182141,17 +184549,19 @@ export const progressTree = {
             }
           },
           "20": {
-            "id": "germ_panzerjager_panther_g2",
-            "name": "Jagdpanther G2",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panzerjager_panther_g2.png",
-            "premium": true,
+            "id": "germ_panther_ii",
+            "name": "Panther II",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_panther_ii.png",
+            "premium": false,
             "squadron": false,
-            "event": false,
-            "talisman_cost_ge": 0,
-            "crew_training_sl": 10000,
-            "experts_sl": 250000,
-            "aces_ge": 630,
-            "research_aces_rp": 870000,
+            "event": true,
+            "rp_cost": 0,
+            "sl_cost": 0,
+            "talisman_cost_ge": 2000,
+            "crew_training_sl": 78000,
+            "experts_sl": 270000,
+            "aces_ge": 1100,
+            "research_aces_rp": 670000,
             "modifications": {
               "categories": {
                 "Mobility": {
@@ -182178,54 +184588,54 @@ export const progressTree = {
                       "id": "mod_Mobility_1",
                       "name": "Tracks",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 4000,
+                      "sl_cost": 6500,
+                      "ge_cost": 185,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Mobility_2",
                       "name": "Suspension",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 3600,
+                      "sl_cost": 5800,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Mobility_3",
                       "name": "Brake System",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 3600,
+                      "sl_cost": 5800,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Mobility_4",
                       "name": "Filters",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 310,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Mobility_5",
                       "name": "Transmission",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 5200,
+                      "sl_cost": 8400,
+                      "ge_cost": 240,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Mobility_6",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 5200,
+                      "sl_cost": 8400,
+                      "ge_cost": 240,
                       "progress": 0
                     }
                   }
@@ -182242,7 +184652,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      1
+                      0
                     ]
                   ],
                   "mods": {
@@ -182250,36 +184660,27 @@ export const progressTree = {
                       "id": "mod_Protection_1",
                       "name": "Improved Parts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 4000,
+                      "sl_cost": 6500,
+                      "ge_cost": 185,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Protection_2",
                       "name": "Improved FPE",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 3600,
+                      "sl_cost": 5800,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Protection_3",
                       "name": "Crew Replenishment",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Protection_4",
-                      "name": "Camouflage net",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_camouflage.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 310,
                       "progress": 0
                     }
                   }
@@ -182288,7 +184689,7 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
-                      0,
+                      1,
                       0
                     ],
                     [
@@ -182312,63 +184713,72 @@ export const progressTree = {
                       "id": "mod_Firepower_1",
                       "name": "Horizontal Drive",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 4000,
+                      "sl_cost": 6500,
+                      "ge_cost": 185,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "Adjustment of Fire",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/night_vision_device.png",
+                      "rp_cost": 4000,
+                      "sl_cost": 6500,
+                      "ge_cost": 185,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "Hl.Gr 39",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 3600,
+                      "sl_cost": 5800,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Firepower_4",
-                      "name": "Elevation Mechanism",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Hl.Gr 39",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 3600,
+                      "sl_cost": 5800,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Firepower_5",
-                      "name": "PzGr 40/43",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 6700,
+                      "sl_cost": 11000,
+                      "ge_cost": 310,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Firepower_6",
-                      "name": "Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 5200,
+                      "sl_cost": 8400,
+                      "ge_cost": 240,
                       "progress": 0
                     },
                     "7": {
                       "id": "mod_Firepower_7",
-                      "name": "Smoke grenade",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "PzGr 40/43",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 5200,
+                      "sl_cost": 8400,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
+                      "rp_cost": 5200,
+                      "sl_cost": 8400,
+                      "ge_cost": 240,
                       "progress": 0
                     }
                   }
@@ -182642,8 +185052,8 @@ export const progressTree = {
           ],
           [
             1,
-            0,
-            0,
+            1,
+            1,
             1,
             1,
             1,
@@ -185161,6 +187571,482 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_marder_group.png"
           },
           "9": {
+            "id": "germ_mkpz_m48a2ga2",
+            "name": "M48A2 G A2",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_m48a2ga2.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 135000,
+            "sl_cost": 135000,
+            "talisman_cost_ge": 2300,
+            "crew_training_sl": 110000,
+            "experts_sl": 380000,
+            "aces_ge": 1400,
+            "research_aces_rp": 830000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                      "rp_cost": 6000,
+                      "sl_cost": 9600,
+                      "ge_cost": 210,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                      "rp_cost": 6800,
+                      "sl_cost": 11000,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 6800,
+                      "sl_cost": 11000,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 7500,
+                      "sl_cost": 12000,
+                      "ge_cost": 270,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 1800,
+                      "sl_cost": 9600,
+                      "ge_cost": 210,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 11000,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
+                      "rp_cost": 7500,
+                      "sl_cost": 12000,
+                      "ge_cost": 270,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 6000,
+                      "sl_cost": 9600,
+                      "ge_cost": 210,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "DM512",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 6000,
+                      "sl_cost": 9600,
+                      "ge_cost": 210,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 6800,
+                      "sl_cost": 11000,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 7500,
+                      "sl_cost": 12000,
+                      "ge_cost": 270,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "DM23",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 7500,
+                      "sl_cost": 12000,
+                      "ge_cost": 270,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
+                      "rp_cost": 7900,
+                      "sl_cost": 13000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "10": {
+            "id": "germ_leopard_1a3",
+            "name": "Leopard A3A1",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_1a3.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 135000,
+            "sl_cost": 135000,
+            "talisman_cost_ge": 2300,
+            "crew_training_sl": 110000,
+            "experts_sl": 380000,
+            "aces_ge": 1400,
+            "research_aces_rp": 830000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                      "rp_cost": 8100,
+                      "sl_cost": 13000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                      "rp_cost": 5400,
+                      "sl_cost": 8600,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 5400,
+                      "sl_cost": 8600,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 16000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 5300,
+                      "sl_cost": 13000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 3500,
+                      "sl_cost": 8600,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 16000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 8100,
+                      "sl_cost": 13000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 5400,
+                      "sl_cost": 8600,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "DM512",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 5400,
+                      "sl_cost": 8600,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 16000,
+                      "ge_cost": 360,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "DM12",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
+                      "rp_cost": 6500,
+                      "sl_cost": 10000,
+                      "ge_cost": 230,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "11": {
             "id": "germ_sppz2_luchs_a2",
             "name": "Luchs A2",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_sppz2_luchs_a2.png",
@@ -185418,7 +188304,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "10": {
+          "12": {
             "id": "germ_raketen_group",
             "children": [
               {
@@ -185803,7 +188689,7 @@ export const progressTree = {
             "name": "Germ Raketen",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_raketen_group.png"
           },
-          "11": {
+          "13": {
             "id": "germ_marder_clovis",
             "name": "CLOVIS",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_marder_clovis.png",
@@ -186046,7 +188932,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "12": {
+          "14": {
             "id": "germ_pzkpfw_maus",
             "name": "Maus",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_pzkpfw_maus.png",
@@ -186286,7 +189172,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "13": {
+          "15": {
             "id": "germ_erprobungstrager_3_achs_turm",
             "name": "Turm III",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_erprobungstrager_3_achs_turm.png",
@@ -186527,7 +189413,7 @@ export const progressTree = {
           ],
           [
             0,
-            1,
+            0,
             0,
             0,
             0,
@@ -187096,240 +189982,505 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_tam_sk_group.png"
           },
           "2": {
-            "id": "germ_mkpz_m48a2ga2",
-            "name": "M48A2 G A2",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_m48a2ga2.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 135000,
-            "sl_cost": 135000,
-            "talisman_cost_ge": 2300,
-            "crew_training_sl": 110000,
-            "experts_sl": 380000,
-            "aces_ge": 1400,
-            "research_aces_rp": 830000,
-            "modifications": {
-              "categories": {
-                "Mobility": {
-                  "grid": [
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Mobility_1",
-                      "name": "Tracks",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                      "rp_cost": 6000,
-                      "sl_cost": 9600,
-                      "ge_cost": 210,
-                      "progress": 0
+            "id": "germ_kpz_super_group",
+            "children": [
+              {
+                "id": "germ_kpz_70",
+                "name": "KPz-70",
+                "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_70.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 190000,
+                "sl_cost": 190000,
+                "talisman_cost_ge": 2600,
+                "crew_training_sl": 150000,
+                "experts_sl": 520000,
+                "aces_ge": 2100,
+                "research_aces_rp": 950000,
+                "modifications": {
+                  "categories": {
+                    "Mobility": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Mobility_1",
+                          "name": "Tracks",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                          "rp_cost": 8400,
+                          "sl_cost": 13000,
+                          "ge_cost": 320,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Mobility_2",
+                          "name": "Suspension",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                          "rp_cost": 7600,
+                          "sl_cost": 12000,
+                          "ge_cost": 290,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Mobility_3",
+                          "name": "Brake System",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                          "rp_cost": 7600,
+                          "sl_cost": 12000,
+                          "ge_cost": 290,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Mobility_4",
+                          "name": "Filters",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 410,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Mobility_5",
+                          "name": "Transmission",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                          "rp_cost": 14000,
+                          "sl_cost": 22000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Mobility_6",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                          "rp_cost": 14000,
+                          "sl_cost": 22000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "2": {
-                      "id": "mod_Mobility_2",
-                      "name": "Suspension",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                      "rp_cost": 6800,
-                      "sl_cost": 11000,
-                      "ge_cost": 240,
-                      "progress": 0
+                    "Protection": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Protection_1",
+                          "name": "Improved Parts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                          "rp_cost": 2500,
+                          "sl_cost": 13000,
+                          "ge_cost": 320,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Protection_2",
+                          "name": "Improved FPE",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 12000,
+                          "ge_cost": 290,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Protection_3",
+                          "name": "Crew Replenishment",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 410,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "3": {
-                      "id": "mod_Mobility_3",
-                      "name": "Brake System",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                      "rp_cost": 6800,
-                      "sl_cost": 11000,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Mobility_4",
-                      "name": "Filters",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                      "rp_cost": 7500,
-                      "sl_cost": 12000,
-                      "ge_cost": 270,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Mobility_5",
-                      "name": "Transmission",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Mobility_6",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 280,
-                      "progress": 0
+                    "Firepower": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "Horizontal Drive",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                          "rp_cost": 8400,
+                          "sl_cost": 13000,
+                          "ge_cost": 320,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "XM410E1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 8400,
+                          "sl_cost": 13000,
+                          "ge_cost": 320,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "Adjustment of Fire",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                          "rp_cost": 7600,
+                          "sl_cost": 12000,
+                          "ge_cost": 290,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "XM578E1",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 7600,
+                          "sl_cost": 12000,
+                          "ge_cost": 290,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "Elevation Mechanism",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 410,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "Smoke grenade",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 410,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "Artillery Support",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                          "rp_cost": 14000,
+                          "sl_cost": 22000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        },
+                        "8": {
+                          "id": "mod_Firepower_8",
+                          "name": "Laser rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
+                          "rp_cost": 14000,
+                          "sl_cost": 22000,
+                          "ge_cost": 530,
+                          "progress": 0
+                        }
+                      }
                     }
-                  }
-                },
-                "Protection": {
-                  "grid": [
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Protection_1",
-                      "name": "Improved Parts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                      "rp_cost": 1800,
-                      "sl_cost": 9600,
-                      "ge_cost": 210,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Protection_2",
-                      "name": "Improved FPE",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                      "rp_cost": 2000,
-                      "sl_cost": 11000,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Protection_3",
-                      "name": "Crew Replenishment",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                      "rp_cost": 7500,
-                      "sl_cost": 12000,
-                      "ge_cost": 270,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Protection_4",
-                      "name": "Smoke grenade",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Firepower": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Firepower_1",
-                      "name": "Horizontal Drive",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                      "rp_cost": 6000,
-                      "sl_cost": 9600,
-                      "ge_cost": 210,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Firepower_2",
-                      "name": "DM512",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 6000,
-                      "sl_cost": 9600,
-                      "ge_cost": 210,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Firepower_3",
-                      "name": "Adjustment of Fire",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                      "rp_cost": 6800,
-                      "sl_cost": 11000,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "Elevation Mechanism",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                      "rp_cost": 7500,
-                      "sl_cost": 12000,
-                      "ge_cost": 270,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "DM23",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 7500,
-                      "sl_cost": 12000,
-                      "ge_cost": 270,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Artillery Support",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_rangefinder.png",
-                      "rp_cost": 7900,
-                      "sl_cost": 13000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    }
-                  }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
                 }
               },
-              "availableRP": 0,
-              "researchedMods": []
-            }
+              {
+                "id": "germ_mkpz_super_m48",
+                "name": "M48 Super",
+                "image": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_super_m48.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 110000,
+                "sl_cost": 110000,
+                "talisman_cost_ge": 2700,
+                "crew_training_sl": 175000,
+                "experts_sl": 620000,
+                "aces_ge": 2100,
+                "research_aces_rp": 1010000,
+                "modifications": {
+                  "categories": {
+                    "Mobility": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Mobility_1",
+                          "name": "Tracks",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                          "rp_cost": 7800,
+                          "sl_cost": 12000,
+                          "ge_cost": 280,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Mobility_2",
+                          "name": "Suspension",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 400,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Mobility_3",
+                          "name": "Brake System",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 400,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Mobility_4",
+                          "name": "Filters",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                          "rp_cost": 9800,
+                          "sl_cost": 15000,
+                          "ge_cost": 360,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Mobility_5",
+                          "name": "Transmission",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                          "rp_cost": 13000,
+                          "sl_cost": 20000,
+                          "ge_cost": 470,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Mobility_6",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                          "rp_cost": 13000,
+                          "sl_cost": 20000,
+                          "ge_cost": 470,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Protection": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Protection_1",
+                          "name": "Improved Parts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                          "rp_cost": 2300,
+                          "sl_cost": 12000,
+                          "ge_cost": 280,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Protection_2",
+                          "name": "Improved FPE",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                          "rp_cost": 3300,
+                          "sl_cost": 17000,
+                          "ge_cost": 400,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Protection_3",
+                          "name": "Crew Replenishment",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
+                          "rp_cost": 9800,
+                          "sl_cost": 15000,
+                          "ge_cost": 360,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Firepower": {
+                      "grid": [
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "Horizontal Drive",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                          "rp_cost": 7800,
+                          "sl_cost": 12000,
+                          "ge_cost": 280,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "DM512",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 7800,
+                          "sl_cost": 12000,
+                          "ge_cost": 280,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "DM23",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 7800,
+                          "sl_cost": 12000,
+                          "ge_cost": 280,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "Adjustment of Fire",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                          "rp_cost": 11000,
+                          "sl_cost": 17000,
+                          "ge_cost": 400,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "Elevation Mechanism",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                          "rp_cost": 9800,
+                          "sl_cost": 15000,
+                          "ge_cost": 360,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "Smoke grenade",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                          "rp_cost": 9800,
+                          "sl_cost": 15000,
+                          "ge_cost": 360,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "NVD",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                          "rp_cost": 9800,
+                          "sl_cost": 15000,
+                          "ge_cost": 360,
+                          "progress": 0
+                        },
+                        "8": {
+                          "id": "mod_Firepower_8",
+                          "name": "Artillery Support",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                          "rp_cost": 13000,
+                          "sl_cost": 20000,
+                          "ge_cost": 470,
+                          "progress": 0
+                        },
+                        "9": {
+                          "id": "mod_Firepower_9",
+                          "name": "DM33",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 13000,
+                          "sl_cost": 20000,
+                          "ge_cost": 470,
+                          "progress": 0
+                        },
+                        "10": {
+                          "id": "mod_Firepower_10",
+                          "name": "Laser rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
+                          "rp_cost": 13000,
+                          "sl_cost": 20000,
+                          "ge_cost": 470,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "Germ Kpz Super",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_super_group.png"
           },
           "3": {
             "id": "germ_leopard_1_late_group",
@@ -189029,505 +192180,271 @@ export const progressTree = {
             }
           },
           "9": {
-            "id": "germ_kpz_super_group",
-            "children": [
-              {
-                "id": "germ_kpz_70",
-                "name": "KPz-70",
-                "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_70.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 190000,
-                "sl_cost": 190000,
-                "talisman_cost_ge": 2600,
-                "crew_training_sl": 150000,
-                "experts_sl": 520000,
-                "aces_ge": 2100,
-                "research_aces_rp": 950000,
-                "modifications": {
-                  "categories": {
-                    "Mobility": {
-                      "grid": [
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          1,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Mobility_1",
-                          "name": "Tracks",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                          "rp_cost": 8400,
-                          "sl_cost": 13000,
-                          "ge_cost": 320,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Mobility_2",
-                          "name": "Suspension",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                          "rp_cost": 7600,
-                          "sl_cost": 12000,
-                          "ge_cost": 290,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Mobility_3",
-                          "name": "Brake System",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                          "rp_cost": 7600,
-                          "sl_cost": 12000,
-                          "ge_cost": 290,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Mobility_4",
-                          "name": "Filters",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 410,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Mobility_5",
-                          "name": "Transmission",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                          "rp_cost": 14000,
-                          "sl_cost": 22000,
-                          "ge_cost": 530,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Mobility_6",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                          "rp_cost": 14000,
-                          "sl_cost": 22000,
-                          "ge_cost": 530,
-                          "progress": 0
-                        }
-                      }
+            "id": "germ_kpz_t72m1",
+            "name": "◊T-72M1",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_t72m1.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 220000,
+            "sl_cost": 220000,
+            "talisman_cost_ge": 2700,
+            "crew_training_sl": 175000,
+            "experts_sl": 620000,
+            "aces_ge": 2100,
+            "research_aces_rp": 1010000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                      "rp_cost": 7800,
+                      "sl_cost": 12000,
+                      "ge_cost": 300,
+                      "progress": 0
                     },
-                    "Protection": {
-                      "grid": [
-                        [
-                          1
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Protection_1",
-                          "name": "Improved Parts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                          "rp_cost": 2500,
-                          "sl_cost": 13000,
-                          "ge_cost": 320,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Protection_2",
-                          "name": "Improved FPE",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                          "rp_cost": 2300,
-                          "sl_cost": 12000,
-                          "ge_cost": 290,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Protection_3",
-                          "name": "Crew Replenishment",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 410,
-                          "progress": 0
-                        }
-                      }
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                      "rp_cost": 8800,
+                      "sl_cost": 14000,
+                      "ge_cost": 340,
+                      "progress": 0
                     },
-                    "Firepower": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Firepower_1",
-                          "name": "Horizontal Drive",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                          "rp_cost": 8400,
-                          "sl_cost": 13000,
-                          "ge_cost": 320,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Firepower_2",
-                          "name": "XM410E1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                          "rp_cost": 8400,
-                          "sl_cost": 13000,
-                          "ge_cost": 320,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Firepower_3",
-                          "name": "Adjustment of Fire",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                          "rp_cost": 7600,
-                          "sl_cost": 12000,
-                          "ge_cost": 290,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Firepower_4",
-                          "name": "XM578E1",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                          "rp_cost": 7600,
-                          "sl_cost": 12000,
-                          "ge_cost": 290,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Firepower_5",
-                          "name": "Elevation Mechanism",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 410,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Firepower_6",
-                          "name": "Smoke grenade",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 410,
-                          "progress": 0
-                        },
-                        "7": {
-                          "id": "mod_Firepower_7",
-                          "name": "Artillery Support",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
-                          "rp_cost": 14000,
-                          "sl_cost": 22000,
-                          "ge_cost": 530,
-                          "progress": 0
-                        },
-                        "8": {
-                          "id": "mod_Firepower_8",
-                          "name": "Laser rangefinder",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
-                          "rp_cost": 14000,
-                          "sl_cost": 22000,
-                          "ge_cost": 530,
-                          "progress": 0
-                        }
-                      }
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 8800,
+                      "sl_cost": 14000,
+                      "ge_cost": 340,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 9800,
+                      "sl_cost": 15000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 500,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 500,
+                      "progress": 0
                     }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 2300,
+                      "sl_cost": 12000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Dozer Blade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/dozer_blade.png",
+                      "rp_cost": 7800,
+                      "sl_cost": 12000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 2600,
+                      "sl_cost": 14000,
+                      "ge_cost": 340,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
+                      "rp_cost": 9800,
+                      "sl_cost": 15000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Protection_5",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 9800,
+                      "sl_cost": 15000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Protection_6",
+                      "name": "ESS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 500,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 7800,
+                      "sl_cost": 12000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "3BM9",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 7800,
+                      "sl_cost": 12000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 8800,
+                      "sl_cost": 14000,
+                      "ge_cost": 340,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "3BM15",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 8800,
+                      "sl_cost": 14000,
+                      "ge_cost": 340,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 9800,
+                      "sl_cost": 15000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Laser rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
+                      "rp_cost": 9800,
+                      "sl_cost": 15000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 500,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "3BM22",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 500,
+                      "progress": 0
+                    }
+                  }
                 }
               },
-              {
-                "id": "germ_mkpz_super_m48",
-                "name": "M48 Super",
-                "image": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_super_m48.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 110000,
-                "sl_cost": 110000,
-                "talisman_cost_ge": 2700,
-                "crew_training_sl": 175000,
-                "experts_sl": 620000,
-                "aces_ge": 2100,
-                "research_aces_rp": 1010000,
-                "modifications": {
-                  "categories": {
-                    "Mobility": {
-                      "grid": [
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          0
-                        ],
-                        [
-                          1,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Mobility_1",
-                          "name": "Tracks",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                          "rp_cost": 7800,
-                          "sl_cost": 12000,
-                          "ge_cost": 280,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Mobility_2",
-                          "name": "Suspension",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 400,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Mobility_3",
-                          "name": "Brake System",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 400,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Mobility_4",
-                          "name": "Filters",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                          "rp_cost": 9800,
-                          "sl_cost": 15000,
-                          "ge_cost": 360,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Mobility_5",
-                          "name": "Transmission",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                          "rp_cost": 13000,
-                          "sl_cost": 20000,
-                          "ge_cost": 470,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Mobility_6",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                          "rp_cost": 13000,
-                          "sl_cost": 20000,
-                          "ge_cost": 470,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Protection": {
-                      "grid": [
-                        [
-                          1
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Protection_1",
-                          "name": "Improved Parts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                          "rp_cost": 2300,
-                          "sl_cost": 12000,
-                          "ge_cost": 280,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Protection_2",
-                          "name": "Improved FPE",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                          "rp_cost": 3300,
-                          "sl_cost": 17000,
-                          "ge_cost": 400,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Protection_3",
-                          "name": "Crew Replenishment",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                          "rp_cost": 9800,
-                          "sl_cost": 15000,
-                          "ge_cost": 360,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Firepower": {
-                      "grid": [
-                        [
-                          1,
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          0,
-                          0
-                        ],
-                        [
-                          1,
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Firepower_1",
-                          "name": "Horizontal Drive",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                          "rp_cost": 7800,
-                          "sl_cost": 12000,
-                          "ge_cost": 280,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Firepower_2",
-                          "name": "DM512",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                          "rp_cost": 7800,
-                          "sl_cost": 12000,
-                          "ge_cost": 280,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Firepower_3",
-                          "name": "DM23",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                          "rp_cost": 7800,
-                          "sl_cost": 12000,
-                          "ge_cost": 280,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Firepower_4",
-                          "name": "Adjustment of Fire",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                          "rp_cost": 11000,
-                          "sl_cost": 17000,
-                          "ge_cost": 400,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Firepower_5",
-                          "name": "Elevation Mechanism",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                          "rp_cost": 9800,
-                          "sl_cost": 15000,
-                          "ge_cost": 360,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Firepower_6",
-                          "name": "Smoke grenade",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
-                          "rp_cost": 9800,
-                          "sl_cost": 15000,
-                          "ge_cost": 360,
-                          "progress": 0
-                        },
-                        "7": {
-                          "id": "mod_Firepower_7",
-                          "name": "NVD",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
-                          "rp_cost": 9800,
-                          "sl_cost": 15000,
-                          "ge_cost": 360,
-                          "progress": 0
-                        },
-                        "8": {
-                          "id": "mod_Firepower_8",
-                          "name": "Artillery Support",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
-                          "rp_cost": 13000,
-                          "sl_cost": 20000,
-                          "ge_cost": 470,
-                          "progress": 0
-                        },
-                        "9": {
-                          "id": "mod_Firepower_9",
-                          "name": "DM33",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                          "rp_cost": 13000,
-                          "sl_cost": 20000,
-                          "ge_cost": 470,
-                          "progress": 0
-                        },
-                        "10": {
-                          "id": "mod_Firepower_10",
-                          "name": "Laser rangefinder",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
-                          "rp_cost": 13000,
-                          "sl_cost": 20000,
-                          "ge_cost": 470,
-                          "progress": 0
-                        }
-                      }
-                    }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
-                }
-              }
-            ],
-            "name": "Germ Kpz Super",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_super_group.png"
+              "availableRP": 0,
+              "researchedMods": []
+            }
           },
           "10": {
             "id": "germ_wiesel_gepard_group",
@@ -190776,273 +193693,6 @@ export const progressTree = {
             }
           },
           "14": {
-            "id": "germ_kpz_t72m1",
-            "name": "◊T-72M1",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_kpz_t72m1.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 220000,
-            "sl_cost": 220000,
-            "talisman_cost_ge": 2700,
-            "crew_training_sl": 175000,
-            "experts_sl": 620000,
-            "aces_ge": 2100,
-            "research_aces_rp": 1010000,
-            "modifications": {
-              "categories": {
-                "Mobility": {
-                  "grid": [
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Mobility_1",
-                      "name": "Tracks",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
-                      "rp_cost": 7800,
-                      "sl_cost": 12000,
-                      "ge_cost": 300,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Mobility_2",
-                      "name": "Suspension",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
-                      "rp_cost": 8800,
-                      "sl_cost": 14000,
-                      "ge_cost": 340,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Mobility_3",
-                      "name": "Brake System",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
-                      "rp_cost": 8800,
-                      "sl_cost": 14000,
-                      "ge_cost": 340,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Mobility_4",
-                      "name": "Filters",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
-                      "rp_cost": 9800,
-                      "sl_cost": 15000,
-                      "ge_cost": 370,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Mobility_5",
-                      "name": "Transmission",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 20000,
-                      "ge_cost": 500,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Mobility_6",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 20000,
-                      "ge_cost": 500,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Protection": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Protection_1",
-                      "name": "Improved Parts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
-                      "rp_cost": 2300,
-                      "sl_cost": 12000,
-                      "ge_cost": 300,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Protection_2",
-                      "name": "Dozer Blade",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/dozer_blade.png",
-                      "rp_cost": 7800,
-                      "sl_cost": 12000,
-                      "ge_cost": 300,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Protection_3",
-                      "name": "Improved FPE",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
-                      "rp_cost": 2600,
-                      "sl_cost": 14000,
-                      "ge_cost": 340,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Protection_4",
-                      "name": "Crew Replenishment",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ger.png",
-                      "rp_cost": 9800,
-                      "sl_cost": 15000,
-                      "ge_cost": 370,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Protection_5",
-                      "name": "Smoke grenade",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
-                      "rp_cost": 9800,
-                      "sl_cost": 15000,
-                      "ge_cost": 370,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Protection_6",
-                      "name": "ESS",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 20000,
-                      "ge_cost": 500,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Firepower": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Firepower_1",
-                      "name": "Horizontal Drive",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
-                      "rp_cost": 7800,
-                      "sl_cost": 12000,
-                      "ge_cost": 300,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Firepower_2",
-                      "name": "3BM9",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 7800,
-                      "sl_cost": 12000,
-                      "ge_cost": 300,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Firepower_3",
-                      "name": "Adjustment of Fire",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
-                      "rp_cost": 8800,
-                      "sl_cost": 14000,
-                      "ge_cost": 340,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "3BM15",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 8800,
-                      "sl_cost": 14000,
-                      "ge_cost": 340,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "Elevation Mechanism",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
-                      "rp_cost": 9800,
-                      "sl_cost": 15000,
-                      "ge_cost": 370,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Laser rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
-                      "rp_cost": 9800,
-                      "sl_cost": 15000,
-                      "ge_cost": 370,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "Artillery Support",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 20000,
-                      "ge_cost": 500,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "3BM22",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 13000,
-                      "sl_cost": 20000,
-                      "ge_cost": 500,
-                      "progress": 0
-                    }
-                  }
-                }
-              },
-              "availableRP": 0,
-              "researchedMods": []
-            }
-          },
-          "15": {
             "id": "germ_leopard_c2_mexas",
             "name": "C2A1",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_c2_mexas.png",
@@ -191300,7 +193950,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "16": {
+          "15": {
             "id": "germ_th_400",
             "name": "R400",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_th_400.png",
@@ -199289,6 +201939,7 @@ export const progressTree = {
           [
             1,
             1,
+            0,
             1,
             0
           ],
@@ -199296,11 +201947,13 @@ export const progressTree = {
             1,
             1,
             0,
+            0,
             0
           ],
           [
             0,
             1,
+            0,
             0,
             0
           ]
@@ -200888,12 +203541,14 @@ export const progressTree = {
           [
             1,
             1,
+            0,
             1,
             0
           ],
           [
             1,
             1,
+            0,
             1,
             0
           ]
@@ -202471,16 +205126,19 @@ export const progressTree = {
             1,
             1,
             1,
-            1
-          ],
-          [
-            1,
-            1,
             1,
             1
           ],
           [
             1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
             0,
             0,
             0
@@ -202995,6 +205653,162 @@ export const progressTree = {
             }
           },
           "3": {
+            "id": "germ_sub_type_7",
+            "name": "U-27",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 21000,
+            "sl_cost": 21000,
+            "talisman_cost_ge": 1200,
+            "crew_training_sl": 20000,
+            "experts_sl": 70000,
+            "aces_ge": 590,
+            "research_aces_rp": 360000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 2100,
+                      "sl_cost": 4200,
+                      "ge_cost": 185,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 4700,
+                      "sl_cost": 9400,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 175,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 2100,
+                      "sl_cost": 4200,
+                      "ge_cost": 185,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 175,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "8.8 cm Spgr. L/4.5 Br. Lh 31",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 1300,
+                      "sl_cost": 2600,
+                      "ge_cost": 115,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 2000,
+                      "sl_cost": 4000,
+                      "ge_cost": 175,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "4": {
             "id": "germ_destroyer_class1936c_z47",
             "name": "Z47",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1936c_z47.png",
@@ -203251,7 +206065,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "4": {
+          "5": {
             "id": "germ_destroyer_class1939_t31",
             "name": "T31",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1939_t31.png",
@@ -203525,7 +206339,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "germ_destroyer_class1936c_z46",
             "name": "Z46",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1936c_z46.png",
@@ -203792,7 +206606,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "germ_cruiser_emden_1944",
             "name": "Emden",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_emden_1944.png",
@@ -204081,7 +206895,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "germ_destroyer_class1936_z20_karlgalster",
             "name": "Z20 Karl Galster",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1936_z20_karlgalster.png",
@@ -204347,7 +207161,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
             "id": "germ_destroyer_class1936a_z25",
             "name": "Z25",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1936a_z25.png",
@@ -204621,7 +207435,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "9": {
+          "10": {
             "id": "germ_destroyer_class1944_z52",
             "name": "Z52",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_destroyer_class1944_z52.png",
@@ -204888,16 +207702,19 @@ export const progressTree = {
             1,
             1,
             1,
+            1,
             1
           ],
           [
             1,
             1,
+            0,
             1,
-            0
+            1
           ],
           [
             1,
+            0,
             0,
             0,
             0
@@ -205412,6 +208229,171 @@ export const progressTree = {
             }
           },
           "3": {
+            "id": "germ_sub_type_7c_41",
+            "name": "U-292",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7c_41.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 46000,
+            "sl_cost": 46000,
+            "talisman_cost_ge": 1500,
+            "crew_training_sl": 43000,
+            "experts_sl": 150000,
+            "aces_ge": 940,
+            "research_aces_rp": 480000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 5000,
+                      "sl_cost": 9000,
+                      "ge_cost": 260,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 10000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 5000,
+                      "sl_cost": 9000,
+                      "ge_cost": 260,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "37 mm HE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 160,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 10000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 8600,
+                      "ge_cost": 250,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "4": {
             "id": "germ_cruiser_karlsruhe",
             "name": "Karlsruhe",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_karlsruhe.png",
@@ -205695,19 +208677,18 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "4": {
-            "id": "germ_cruiser_admiral_scheer",
-            "name": "Admiral Scheer",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_admiral_scheer.png",
+          "5": {
+            "id": "germ_sub_type_7b",
+            "name": "U-45",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7b.png",
             "premium": true,
             "squadron": false,
             "event": false,
-            "ge_cost": 7480,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
-            "experts_sl": 450000,
-            "aces_ge": 1400,
-            "research_aces_rp": 1240000,
+            "experts_sl": 370000,
+            "aces_ge": 1200,
+            "research_aces_rp": 1140000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
@@ -205767,19 +208748,15 @@ export const progressTree = {
                 "Unsinkability": {
                   "grid": [
                     [
-                      1,
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
                       0
                     ],
                     [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
                       1
                     ]
                   ],
@@ -205804,44 +208781,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
-                      "name": "Smokescreen",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Unsinkability_4",
-                      "name": "Shrapnel Protection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Unsinkability_5",
-                      "name": "Ventilation",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Unsinkability_6",
                       "name": "New Pumps",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Unsinkability_7",
-                      "name": "Ammo Wetting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -205852,30 +208793,22 @@ export const progressTree = {
                 "Firepower": {
                   "grid": [
                     [
-                      1,
-                      1,
                       1
                     ],
                     [
-                      1,
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
                       0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "283 mm Psgr L/3.7 APBC",
+                      "name": "8.8 cm Spgr. L/4.5 Br. Lh 31",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
@@ -205884,8 +208817,8 @@ export const progressTree = {
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "15 cm Spgr. L/4.4 Bdz (m.Hb)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "name": "Mines",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/naval_mine.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -205893,71 +208826,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "Anti-Air Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "283 mm Spgr L/4.2 Bdz SAP",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "15 cm Pzgr. L/3.7 (m.Hb)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "9": {
-                      "id": "mod_Firepower_9",
                       "name": "Torpedo Mode",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "10": {
-                      "id": "mod_Firepower_10",
-                      "name": "Hydroplane",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/shipsupportplane.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -205970,7 +208840,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "germ_cruiser_leipzig_nurnberg_group",
             "children": [
               {
@@ -206502,7 +209372,7 @@ export const progressTree = {
             "name": "Germ Cruiser Leipzig Nurnberg",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_leipzig_nurnberg_group.png"
           },
-          "6": {
+          "7": {
             "id": "germ_cruiser_admiral_graf_spee",
             "name": "Admiral Graf Spee",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_admiral_graf_spee.png",
@@ -206778,7 +209648,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "germ_cruiser_prinz_eugen",
             "name": "Prinz Eugen",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_prinz_eugen.png",
@@ -207053,7 +209923,282 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
+            "id": "germ_cruiser_admiral_scheer",
+            "name": "Admiral Scheer",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_admiral_scheer.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "ge_cost": 7480,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 450000,
+            "aces_ge": 1400,
+            "research_aces_rp": 1240000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "Smokescreen",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Unsinkability_4",
+                      "name": "Shrapnel Protection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Unsinkability_5",
+                      "name": "Ventilation",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Unsinkability_6",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Unsinkability_7",
+                      "name": "Ammo Wetting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "283 mm Psgr L/3.7 APBC",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "15 cm Spgr. L/4.4 Bdz (m.Hb)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Anti-Air Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "283 mm Spgr L/4.2 Bdz SAP",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "15 cm Pzgr. L/3.7 (m.Hb)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "Hydroplane",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/shipsupportplane.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "10": {
             "id": "germ_cruiser_admiral_hipper",
             "name": "Admiral Hipper",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_cruiser_admiral_hipper.png",
@@ -207338,16 +210483,19 @@ export const progressTree = {
             1,
             1,
             1,
-            0
-          ],
-          [
-            1,
-            1,
             1,
             0
           ],
           [
             1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
             0,
             0,
             0
@@ -208082,6 +211230,162 @@ export const progressTree = {
             }
           },
           "3": {
+            "id": "germ_sub_type_9c_40",
+            "name": "U-167",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_9c_40.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 90000,
+            "sl_cost": 90000,
+            "talisman_cost_ge": 1900,
+            "crew_training_sl": 80000,
+            "experts_sl": 280000,
+            "aces_ge": 1400,
+            "research_aces_rp": 620000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 175,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 9500,
+                      "sl_cost": 16000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 21000,
+                      "sl_cost": 36000,
+                      "ge_cost": 650,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 175,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 9500,
+                      "sl_cost": 16000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "10.5 cm Sprgr. L/4.4 Bd.Z",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_base_fuse_tank.png",
+                      "rp_cost": 5600,
+                      "sl_cost": 9600,
+                      "ge_cost": 175,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 9100,
+                      "sl_cost": 16000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "4": {
             "id": "germ_battleship_nassau",
             "name": "SMS Nassau",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_battleship_nassau.png",
@@ -208311,7 +211615,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "4": {
+          "5": {
             "id": "germ_battleship_kaiser",
             "name": "SMS Kaiser",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_battleship_kaiser.png",
@@ -208551,7 +211855,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "5": {
+          "6": {
             "id": "germ_battlecruiser_derfflinger",
             "name": "SMS Derfflinger",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_battlecruiser_derfflinger.png",
@@ -208809,7 +212113,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "germ_battleship_ostfriesland",
             "name": "SMS Ostfriesland",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_battleship_ostfriesland.png",
@@ -209058,7 +212362,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "germ_battleship_konig",
             "name": "SMS König",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_battleship_konig.png",
@@ -209315,12 +212619,14 @@ export const progressTree = {
           [
             1,
             1,
+            0,
             1,
             1
           ],
           [
             1,
             1,
+            0,
             1,
             0
           ]
@@ -211156,10 +214462,12 @@ export const progressTree = {
             1,
             0,
             0,
+            0,
             0
           ],
           [
             1,
+            0,
             0,
             0,
             0
@@ -218944,7 +222252,7 @@ export const progressTree = {
             0
           ],
           [
-            0,
+            1,
             0,
             1,
             0,
@@ -218953,9 +222261,9 @@ export const progressTree = {
         ],
         "vehicles": {
           "1": {
-            "id": "germ_type143_albatros",
-            "name": "Albatros",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_type143_albatros.png",
+            "id": "germ_type148_marder",
+            "name": "Marder",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_type148_marder.png",
             "premium": false,
             "squadron": false,
             "event": false,
@@ -218994,16 +222302,16 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
                       "rp_cost": 19000,
                       "sl_cost": 30000,
-                      "ge_cost": 320,
+                      "ge_cost": 380,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Seakeeping_2",
                       "name": "Rudder Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 11000,
-                      "sl_cost": 18000,
-                      "ge_cost": 190,
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
                       "progress": 0
                     },
                     "3": {
@@ -219012,7 +222320,7 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
                       "rp_cost": 16000,
                       "sl_cost": 26000,
-                      "ge_cost": 270,
+                      "ge_cost": 320,
                       "progress": 0
                     },
                     "4": {
@@ -219021,7 +222329,7 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
                       "rp_cost": 30000,
                       "sl_cost": 48000,
-                      "ge_cost": 510,
+                      "ge_cost": 600,
                       "progress": 0
                     }
                   }
@@ -219052,25 +222360,25 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
                       "rp_cost": 19000,
                       "sl_cost": 30000,
-                      "ge_cost": 320,
+                      "ge_cost": 380,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Unsinkability_2",
                       "name": "Fire Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 11000,
-                      "sl_cost": 18000,
-                      "ge_cost": 190,
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
                       "name": "Smokescreen",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 11000,
-                      "sl_cost": 18000,
-                      "ge_cost": 190,
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
                       "progress": 0
                     },
                     "4": {
@@ -219079,7 +222387,7 @@ export const progressTree = {
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
                       "rp_cost": 30000,
                       "sl_cost": 48000,
-                      "ge_cost": 510,
+                      "ge_cost": 600,
                       "progress": 0
                     }
                   }
@@ -219088,17 +222396,21 @@ export const progressTree = {
                   "grid": [
                     [
                       0,
+                      0,
                       0
                     ],
                     [
                       1,
-                      0
-                    ],
-                    [
                       1,
                       1
                     ],
                     [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
                       0,
                       0
                     ]
@@ -219106,29 +222418,47 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "76 mm DM-261",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
-                      "rp_cost": 11000,
-                      "sl_cost": 18000,
-                      "ge_cost": 190,
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 16000,
-                      "sl_cost": 26000,
-                      "ge_cost": 270,
+                      "name": "76 mm DM-261",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
+                      "name": "40 mm HE-VT",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 7000,
+                      "sl_cost": 11000,
+                      "ge_cost": 140,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
                       "name": "Primary Armament Targeting",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
                       "rp_cost": 16000,
                       "sl_cost": 26000,
-                      "ge_cost": 270,
+                      "ge_cost": 320,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 26000,
+                      "ge_cost": 320,
                       "progress": 0
                     }
                   }
@@ -219778,33 +223108,37 @@ export const progressTree = {
             }
           },
           "5": {
-            "id": "germ_pr_206",
-            "name": "Pr. 206",
-            "image": "https://static.encyclopedia.warthunder.com/slots/germ_pr_206.png",
+            "id": "germ_type143_albatros",
+            "name": "Albatros",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_type143_albatros.png",
             "premium": false,
             "squadron": false,
             "event": false,
-            "rp_cost": 320000,
-            "sl_cost": 320000,
-            "talisman_cost_ge": 2200,
-            "crew_training_sl": 250000,
-            "experts_sl": 860000,
-            "aces_ge": 1800,
-            "research_aces_rp": 780000,
+            "rp_cost": 220000,
+            "sl_cost": 220000,
+            "talisman_cost_ge": 1900,
+            "crew_training_sl": 185000,
+            "experts_sl": 640000,
+            "aces_ge": 1400,
+            "research_aces_rp": 620000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
                   "grid": [
                     [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
                       1
                     ],
                     [
-                      1
+                      1,
+                      0
                     ],
                     [
-                      1
-                    ],
-                    [
+                      0,
                       1
                     ]
                   ],
@@ -219813,36 +223147,36 @@ export const progressTree = {
                       "id": "mod_Seakeeping_1",
                       "name": "Dry-Docking",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
-                      "rp_cost": 29000,
-                      "sl_cost": 43000,
-                      "ge_cost": 460,
+                      "rp_cost": 19000,
+                      "sl_cost": 30000,
+                      "ge_cost": 320,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Seakeeping_2",
                       "name": "Rudder Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 16000,
-                      "sl_cost": 24000,
-                      "ge_cost": 250,
+                      "rp_cost": 11000,
+                      "sl_cost": 18000,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Seakeeping_3",
                       "name": "Propeller Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
-                      "rp_cost": 18000,
-                      "sl_cost": 27000,
-                      "ge_cost": 280,
+                      "rp_cost": 16000,
+                      "sl_cost": 26000,
+                      "ge_cost": 270,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Seakeeping_4",
                       "name": "Engine Maintenance",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 31000,
-                      "sl_cost": 46000,
-                      "ge_cost": 490,
+                      "rp_cost": 30000,
+                      "sl_cost": 48000,
+                      "ge_cost": 510,
                       "progress": 0
                     }
                   }
@@ -219871,36 +223205,36 @@ export const progressTree = {
                       "id": "mod_Unsinkability_1",
                       "name": "Damage Control Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
-                      "rp_cost": 29000,
-                      "sl_cost": 43000,
-                      "ge_cost": 460,
+                      "rp_cost": 19000,
+                      "sl_cost": 30000,
+                      "ge_cost": 320,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Unsinkability_2",
                       "name": "Fire Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 16000,
-                      "sl_cost": 24000,
-                      "ge_cost": 250,
+                      "rp_cost": 11000,
+                      "sl_cost": 18000,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
                       "name": "Smokescreen",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 16000,
-                      "sl_cost": 24000,
-                      "ge_cost": 250,
+                      "rp_cost": 11000,
+                      "sl_cost": 18000,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Unsinkability_4",
                       "name": "New Pumps",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 31000,
-                      "sl_cost": 46000,
-                      "ge_cost": 490,
+                      "rp_cost": 30000,
+                      "sl_cost": 48000,
+                      "ge_cost": 510,
                       "progress": 0
                     }
                   }
@@ -219909,21 +223243,17 @@ export const progressTree = {
                   "grid": [
                     [
                       0,
-                      0,
                       0
                     ],
                     [
                       1,
-                      0,
                       0
                     ],
                     [
-                      1,
                       1,
                       1
                     ],
                     [
-                      1,
                       0,
                       0
                     ]
@@ -219931,47 +223261,29 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "30 mm HE-I",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 16000,
-                      "sl_cost": 24000,
-                      "ge_cost": 250,
+                      "name": "76 mm DM-261",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 18000,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 18000,
-                      "sl_cost": 27000,
-                      "ge_cost": 280,
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 26000,
+                      "ge_cost": 270,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 18000,
-                      "sl_cost": 27000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "Depth Charges",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/depth_charge.png",
-                      "rp_cost": 18000,
-                      "sl_cost": 27000,
-                      "ge_cost": 280,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "Torpedo Mode",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
-                      "rp_cost": 31000,
-                      "sl_cost": 46000,
-                      "ge_cost": 490,
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 26000,
+                      "ge_cost": 270,
                       "progress": 0
                     }
                   }
@@ -220443,6 +223755,210 @@ export const progressTree = {
             }
           },
           "8": {
+            "id": "germ_pr_206",
+            "name": "Pr. 206",
+            "image": "https://static.encyclopedia.warthunder.com/slots/germ_pr_206.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 320000,
+            "sl_cost": 320000,
+            "talisman_cost_ge": 2200,
+            "crew_training_sl": 250000,
+            "experts_sl": 860000,
+            "aces_ge": 1800,
+            "research_aces_rp": 780000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 29000,
+                      "sl_cost": 43000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 27000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 31000,
+                      "sl_cost": 46000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 29000,
+                      "sl_cost": 43000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "Smokescreen",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Unsinkability_4",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 31000,
+                      "sl_cost": 46000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "30 mm HE-I",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 250,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 27000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 27000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Depth Charges",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/depth_charge.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 27000,
+                      "ge_cost": 280,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 31000,
+                      "sl_cost": 46000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "9": {
             "id": "germ_type153_pfeil",
             "name": "Pfeil",
             "image": "https://static.encyclopedia.warthunder.com/slots/germ_type153_pfeil.png",
@@ -260720,7 +264236,7 @@ export const progressTree = {
             1,
             1,
             1,
-            0
+            1
           ],
           [
             1,
@@ -262543,6 +266059,306 @@ export const progressTree = {
             }
           },
           "7": {
+            "id": "mig_29m2_egypt",
+            "name": "▄MiG-29M2",
+            "image": "https://static.encyclopedia.warthunder.com/slots/mig_29m2_egypt.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1770000,
+            "aces_ge": 3800,
+            "research_aces_rp": 2800000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Flight_performance_8",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "R-27T1/R-27ET1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_c_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "T220",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "S-25L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "ASM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "Offensive 30 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "R-73E",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "KAB-L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "Kh-25",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "KAB-S",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Weaponry_11",
+                      "name": "New 30 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "12": {
+                      "id": "mod_Weaponry_12",
+                      "name": "R-27R1/R-27ER1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_c_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "13": {
+                      "id": "mod_Weaponry_13",
+                      "name": "KAB-Kr",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "14": {
+                      "id": "mod_Weaponry_14",
+                      "name": "Kh-29L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "15": {
+                      "id": "mod_Weaponry_15",
+                      "name": "Kh-29TE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "16": {
+                      "id": "mod_Weaponry_16",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "17": {
+                      "id": "mod_Weaponry_17",
+                      "name": "RVV-AE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_r_77_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "8": {
             "id": "mig_29kr_9_41r",
             "name": "MiG-29KR (9-41R)",
             "image": "https://static.encyclopedia.warthunder.com/slots/mig_29kr_9_41r.png",
@@ -262791,7 +266607,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
             "id": "mig_29_9_13",
             "name": "MiG-29 (9-13)",
             "image": "https://static.encyclopedia.warthunder.com/slots/mig_29_9_13.png",
@@ -263080,7 +266896,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "9": {
+          "10": {
             "id": "su_27sm",
             "name": "Su-27SM",
             "image": "https://static.encyclopedia.warthunder.com/slots/su_27sm.png",
@@ -263347,7 +267163,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "10": {
+          "11": {
             "id": "su_30mk2v_venezuela",
             "name": "▄Su-30MK2 AMV",
             "image": "https://static.encyclopedia.warthunder.com/slots/su_30mk2v_venezuela.png",
@@ -263634,7 +267450,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "11": {
+          "12": {
             "id": "mig_29smt_9_19",
             "name": "MiG-29SMT (9-19)",
             "image": "https://static.encyclopedia.warthunder.com/slots/mig_29smt_9_19.png",
@@ -263919,7 +267735,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "12": {
+          "13": {
             "id": "mig_29m_9_15",
             "name": "MiG-29M (9-15)",
             "image": "https://static.encyclopedia.warthunder.com/slots/mig_29m_9_15.png",
@@ -264193,6 +268009,15 @@ export const progressTree = {
           [
             0,
             1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
             1,
             0,
             0,
@@ -265152,6 +268977,326 @@ export const progressTree = {
                       "rp_cost": 17000,
                       "sl_cost": 26000,
                       "ge_cost": 770,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "4": {
+            "id": "su_35s",
+            "name": "Su-35S",
+            "image": "https://static.encyclopedia.warthunder.com/slots/su_35s.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 420000,
+            "sl_cost": 420000,
+            "talisman_cost_ge": 3700,
+            "crew_training_sl": 320000,
+            "experts_sl": 1120000,
+            "aces_ge": 3900,
+            "research_aces_rp": 1450000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Flight_performance_8",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "R-27ET",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_c_midrange_missile.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "ASM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "T220",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "Kh-29L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 9200,
+                      "sl_cost": 14000,
+                      "ge_cost": 430,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "Offensive 30 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "R-74M",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "KAB-S",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "KAB-L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "TV AGM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 10000,
+                      "sl_cost": 15000,
+                      "ge_cost": 460,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Weaponry_11",
+                      "name": "New 30 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "12": {
+                      "id": "mod_Weaponry_12",
+                      "name": "R-27ER",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_c_midrange_missile.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "13": {
+                      "id": "mod_Weaponry_13",
+                      "name": "KAB-Kr",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "14": {
+                      "id": "mod_Weaponry_14",
+                      "name": "Kh-38ML",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_lr_missile.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 600,
+                      "progress": 0
+                    },
+                    "15": {
+                      "id": "mod_Weaponry_15",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "16": {
+                      "id": "mod_Weaponry_16",
+                      "name": "R-77-1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_r_77_midrange_missile.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "17": {
+                      "id": "mod_Weaponry_17",
+                      "name": "R-74M2",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "18": {
+                      "id": "mod_Weaponry_18",
+                      "name": "GPS AGM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_glide_missile.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "19": {
+                      "id": "mod_Weaponry_19",
+                      "name": "IR AGM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_lr_missile.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 700,
                       "progress": 0
                     }
                   }
@@ -312627,7 +316772,7 @@ export const progressTree = {
           ],
           [
             1,
-            0,
+            1,
             0,
             0,
             1,
@@ -313701,6 +317846,273 @@ export const progressTree = {
             }
           },
           "5": {
+            "id": "ussr_t_80bv_rm",
+            "name": "T-80BV-RM",
+            "image": "https://static.encyclopedia.warthunder.com/slots/ussr_t_80bv_rm.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3200,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 2300,
+            "research_aces_rp": 1350000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 4800,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Dozer Blade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/dozer_blade.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 3600,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Protection_5",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_ussr.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Protection_6",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Protection_7",
+                      "name": "ESS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "LWS/LR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/countermeasures.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "9M119M1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "3BM60",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "6": {
             "id": "ussr_buk_m3_fcs",
             "children": [
               {
@@ -314179,7 +318591,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "6": {
+          "7": {
             "id": "ussr_t_90m_arena_m",
             "name": "T-90M (Arena-M)",
             "image": "https://static.encyclopedia.warthunder.com/slots/ussr_t_90m_arena_m.png",
@@ -314464,7 +318876,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "7": {
+          "8": {
             "id": "ussr_pantsyr_sm_sv",
             "name": "Pantsir SM-SV",
             "image": "https://static.encyclopedia.warthunder.com/slots/ussr_pantsyr_sm_sv.png",
@@ -329089,7 +333501,7 @@ export const progressTree = {
             1,
             0,
             0,
-            0,
+            1,
             0
           ]
         ],
@@ -331362,6 +335774,214 @@ export const progressTree = {
                       "rp_cost": 2200,
                       "sl_cost": 4100,
                       "ge_cost": 190,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "11": {
+            "id": "ussr_tk_1003",
+            "name": "TK-1003",
+            "image": "https://static.encyclopedia.warthunder.com/slots/ussr_tk_1003.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "ge_cost": 1150,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 6900,
+            "experts_sl": 46000,
+            "aces_ge": 320,
+            "research_aces_rp": 500000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "Smokescreen",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Unsinkability_4",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "20 mm HE-T",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "20 mm AP-T",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Depth Charges",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/depth_charge.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_art_support.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Torpedo Mode",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
                       "progress": 0
                     }
                   }
@@ -337710,7 +342330,7 @@ export const progressTree = {
             1,
             1,
             0,
-            0
+            1
           ]
         ],
         "vehicles": {
@@ -338948,17 +343568,19 @@ export const progressTree = {
             }
           },
           "7": {
-            "id": "swordfish_mk2",
-            "name": "Swordfish Mk II",
-            "image": "https://static.encyclopedia.warthunder.com/slots/swordfish_mk2.png",
-            "premium": true,
+            "id": "spad_13",
+            "name": "SPAD S.XIII",
+            "image": "https://static.encyclopedia.warthunder.com/slots/spad_13.png",
+            "premium": false,
             "squadron": false,
-            "event": false,
-            "talisman_cost_ge": 0,
-            "crew_training_sl": 450,
-            "experts_sl": 3000,
-            "aces_ge": 45,
-            "research_aces_rp": 220000,
+            "event": true,
+            "rp_cost": 0,
+            "sl_cost": 0,
+            "talisman_cost_ge": 190,
+            "crew_training_sl": 200,
+            "experts_sl": 1000,
+            "aces_ge": 20,
+            "research_aces_rp": 96000,
             "modifications": {
               "categories": {
                 "Flight performance": {
@@ -338968,7 +343590,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      1,
+                      0,
                       1
                     ],
                     [
@@ -338976,8 +343598,8 @@ export const progressTree = {
                       1
                     ],
                     [
-                      1,
-                      1
+                      0,
+                      0
                     ]
                   ],
                   "mods": {
@@ -338985,72 +343607,45 @@ export const progressTree = {
                       "id": "mod_Flight_performance_1",
                       "name": "Fuselage repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Flight_performance_2",
                       "name": "Radiator",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "rp_cost": 330,
+                      "sl_cost": 100,
+                      "ge_cost": 60,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 45,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Flight_performance_5",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Flight_performance_6",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Flight_performance_7",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Flight_performance_8",
-                      "name": "Engine injection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 45,
                       "progress": 0
                     }
                   }
@@ -339064,7 +343659,7 @@ export const progressTree = {
                       0
                     ],
                     [
-                      0
+                      1
                     ],
                     [
                       1
@@ -339073,11 +343668,20 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Survivability_1",
-                      "name": "EFS",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 250,
+                      "sl_cost": 75,
+                      "ge_cost": 45,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 970,
+                      "sl_cost": 290,
+                      "ge_cost": 170,
                       "progress": 0
                     }
                   }
@@ -339085,20 +343689,16 @@ export const progressTree = {
                 "Weaponry": {
                   "grid": [
                     [
-                      1,
                       1
                     ],
                     [
-                      1,
                       1
                     ],
                     [
-                      1,
-                      1
+                      0
                     ],
                     [
-                      1,
-                      1
+                      0
                     ]
                   ],
                   "mods": {
@@ -339106,72 +343706,18 @@ export const progressTree = {
                       "id": "mod_Weaponry_1",
                       "name": "Offensive 7.7 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 200,
+                      "sl_cost": 60,
+                      "ge_cost": 35,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
-                      "name": "UC Mk.1",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Weaponry_3",
                       "name": "New 7.7 mm MGs",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Weaponry_4",
-                      "name": "UC Mk.2",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Weaponry_5",
-                      "name": "Turret 7.7 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Weaponry_6",
-                      "name": "FTC mk.II",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Weaponry_7",
-                      "name": "New 7.7 mm MGs (turret)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Weaponry_8",
-                      "name": "HRC mk.8",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_rocket.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
+                      "rp_cost": 330,
+                      "sl_cost": 100,
+                      "ge_cost": 60,
                       "progress": 0
                     }
                   }
@@ -340384,18 +344930,17 @@ export const progressTree = {
             }
           },
           "13": {
-            "id": "pby-5a_raf",
-            "name": "▄Catalina Mk IIIa",
-            "image": "https://static.encyclopedia.warthunder.com/slots/pby-5a_raf.png",
+            "id": "swordfish_mk2",
+            "name": "Swordfish Mk II",
+            "image": "https://static.encyclopedia.warthunder.com/slots/swordfish_mk2.png",
             "premium": true,
             "squadron": false,
             "event": false,
-            "ge_cost": 880,
             "talisman_cost_ge": 0,
-            "crew_training_sl": 1400,
-            "experts_sl": 9000,
-            "aces_ge": 80,
-            "research_aces_rp": 270000,
+            "crew_training_sl": 450,
+            "experts_sl": 3000,
+            "aces_ge": 45,
+            "research_aces_rp": 220000,
             "modifications": {
               "categories": {
                 "Flight performance": {
@@ -340405,7 +344950,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      0,
+                      1,
                       1
                     ],
                     [
@@ -340413,7 +344958,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      0,
+                      1,
                       1
                     ]
                   ],
@@ -340438,8 +344983,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340447,8 +344992,8 @@ export const progressTree = {
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340456,8 +345001,8 @@ export const progressTree = {
                     },
                     "5": {
                       "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340465,6 +345010,24 @@ export const progressTree = {
                     },
                     "6": {
                       "id": "mod_Flight_performance_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Flight_performance_8",
                       "name": "Engine injection",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
                       "rp_cost": 0,
@@ -340480,7 +345043,7 @@ export const progressTree = {
                       0
                     ],
                     [
-                      1
+                      0
                     ],
                     [
                       0
@@ -340492,17 +345055,8 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340514,29 +345068,25 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
-                      0,
                       1
                     ],
                     [
                       1,
+                      1
+                    ],
+                    [
                       1,
                       1
                     ],
                     [
                       1,
-                      0,
                       1
-                    ],
-                    [
-                      1,
-                      1,
-                      0
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Weaponry_1",
-                      "name": "Turret 7.62 mm belts",
+                      "name": "Offensive 7.7 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
@@ -340545,8 +345095,8 @@ export const progressTree = {
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
-                      "name": "LTC-5",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
+                      "name": "UC Mk.1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340554,8 +345104,8 @@ export const progressTree = {
                     },
                     "3": {
                       "id": "mod_Weaponry_3",
-                      "name": "New 7.62 mm MGs (turret)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
+                      "name": "New 7.7 mm MGs",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340563,7 +345113,7 @@ export const progressTree = {
                     },
                     "4": {
                       "id": "mod_Weaponry_4",
-                      "name": "MBC-5",
+                      "name": "UC Mk.2",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
@@ -340572,8 +345122,8 @@ export const progressTree = {
                     },
                     "5": {
                       "id": "mod_Weaponry_5",
-                      "name": "Improved torpedo",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
+                      "name": "Turret 7.7 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340581,8 +345131,8 @@ export const progressTree = {
                     },
                     "6": {
                       "id": "mod_Weaponry_6",
-                      "name": "Turret 12.7 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "name": "FTC mk.II",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340590,8 +345140,8 @@ export const progressTree = {
                     },
                     "7": {
                       "id": "mod_Weaponry_7",
-                      "name": "Mk 13 Mod 0",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_naval_mine.png",
+                      "name": "New 7.7 mm MGs (turret)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -340599,17 +345149,8 @@ export const progressTree = {
                     },
                     "8": {
                       "id": "mod_Weaponry_8",
-                      "name": "New 12.7 mm MGs (turret)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
-                      "rp_cost": 0,
-                      "sl_cost": 0,
-                      "ge_cost": 0,
-                      "progress": 0
-                    },
-                    "9": {
-                      "id": "mod_Weaponry_9",
-                      "name": "LBC-5",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "name": "HRC mk.8",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_rocket.png",
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
@@ -341628,6 +346169,245 @@ export const progressTree = {
             ],
             "name": "hp52 Hampden",
             "image": "https://static.encyclopedia.warthunder.com/slots/hp52_hampden_group.png"
+          },
+          "18": {
+            "id": "pby-5a_raf",
+            "name": "▄Catalina Mk IIIa",
+            "image": "https://static.encyclopedia.warthunder.com/slots/pby-5a_raf.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "ge_cost": 880,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 1400,
+            "experts_sl": 9000,
+            "aces_ge": 80,
+            "research_aces_rp": 270000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Radiator",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine injection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Turret 7.62 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "LTC-5",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "New 7.62 mm MGs (turret)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "MBC-5",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "Improved torpedo",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "Turret 12.7 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "Mk 13 Mod 0",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_naval_mine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "New 12.7 mm MGs (turret)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "LBC-5",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
           }
         }
       },
@@ -370933,6 +375713,15 @@ export const progressTree = {
             0,
             1,
             0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
           ]
         ],
         "vehicles": {
@@ -373488,6 +378277,302 @@ export const progressTree = {
               "availableRP": 0,
               "researchedMods": []
             }
+          },
+          "9": {
+            "id": "mig_29k_india",
+            "name": "▄MiG-29K",
+            "image": "https://static.encyclopedia.warthunder.com/slots/mig_29k_india.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1540000,
+            "aces_ge": 3700,
+            "research_aces_rp": 2750000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Flares/Chaff",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 30 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "LITENING II",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "ASM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 30 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "R-73E",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "S-25L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "Kh-29TE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "KAB-Kr",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "Kh-25",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Weaponry_11",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "12": {
+                      "id": "mod_Weaponry_12",
+                      "name": "RVV-AE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_r_77_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "13": {
+                      "id": "mod_Weaponry_13",
+                      "name": "Kh-29L",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
           }
         }
       },
@@ -373506,7 +378591,7 @@ export const progressTree = {
           [
             1,
             0,
-            0,
+            1,
             0,
             0,
             0,
@@ -374363,6 +379448,273 @@ export const progressTree = {
                       "rp_cost": 20000,
                       "sl_cost": 31000,
                       "ge_cost": 730,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "4": {
+            "id": "f_35a_raaf",
+            "name": "▄F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_raaf.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
                       "progress": 0
                     }
                   }
@@ -446644,15 +451996,6 @@ export const progressTree = {
             1,
             1,
             1
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0
           ]
         ],
         "vehicles": {
@@ -447678,231 +453021,447 @@ export const progressTree = {
             }
           },
           "4": {
-            "id": "firefly_mk1_thailand",
-            "name": "▄Firefly F Mk I",
-            "image": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 18000,
-            "sl_cost": 18000,
-            "talisman_cost_ge": 980,
-            "crew_training_sl": 13000,
-            "experts_sl": 47000,
-            "aces_ge": 400,
-            "research_aces_rp": 280000,
-            "modifications": {
-              "categories": {
-                "Flight performance": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Flight_performance_1",
-                      "name": "Fuselage repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 990,
-                      "sl_cost": 1600,
-                      "ge_cost": 120,
-                      "progress": 0
+            "id": "firefly_p1y1_group",
+            "children": [
+              {
+                "id": "firefly_mk1_thailand",
+                "name": "▄Firefly F Mk I",
+                "image": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 18000,
+                "sl_cost": 18000,
+                "talisman_cost_ge": 980,
+                "crew_training_sl": 13000,
+                "experts_sl": 47000,
+                "aces_ge": 400,
+                "research_aces_rp": 280000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 990,
+                          "sl_cost": 1600,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 990,
+                          "sl_cost": 1600,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1800,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2000,
+                          "ge_cost": 145,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2000,
+                          "ge_cost": 145,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 1600,
+                          "sl_cost": 2600,
+                          "ge_cost": 195,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "2": {
-                      "id": "mod_Flight_performance_2",
-                      "name": "Radiator",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 990,
-                      "sl_cost": 1600,
-                      "ge_cost": 120,
-                      "progress": 0
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1800,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 1600,
+                          "sl_cost": 2600,
+                          "ge_cost": 195,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "3": {
-                      "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1800,
-                      "ge_cost": 135,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2000,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2000,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Flight_performance_6",
-                      "name": "Engine injection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 1600,
-                      "sl_cost": 2600,
-                      "ge_cost": 195,
-                      "progress": 0
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 20 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 990,
+                          "sl_cost": 1600,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "HSBC mk.2",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 990,
+                          "sl_cost": 1600,
+                          "ge_cost": 120,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Weaponry_3",
+                          "name": "New 20 mm cannons",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1800,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Weaponry_4",
+                          "name": "HMBC mk.2",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 1800,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Weaponry_5",
+                          "name": "Mk.II year 1942",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/gun_camora_mod.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2000,
+                          "ge_cost": 145,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Weaponry_6",
+                          "name": "HLBC mk.2",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2000,
+                          "ge_cost": 145,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Weaponry_7",
+                          "name": "Mk.II year 1943",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/gun_camora_mod.png",
+                          "rp_cost": 1600,
+                          "sl_cost": 2600,
+                          "ge_cost": 195,
+                          "progress": 0
+                        },
+                        "8": {
+                          "id": "mod_Weaponry_8",
+                          "name": "HRC mk.8",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_rocket.png",
+                          "rp_cost": 1600,
+                          "sl_cost": 2600,
+                          "ge_cost": 195,
+                          "progress": 0
+                        }
+                      }
                     }
-                  }
-                },
-                "Survivability": {
-                  "grid": [
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1800,
-                      "ge_cost": 135,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 1600,
-                      "sl_cost": 2600,
-                      "ge_cost": 195,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Weaponry": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Weaponry_1",
-                      "name": "Offensive 20 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 990,
-                      "sl_cost": 1600,
-                      "ge_cost": 120,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Weaponry_2",
-                      "name": "HSBC mk.2",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 990,
-                      "sl_cost": 1600,
-                      "ge_cost": 120,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Weaponry_3",
-                      "name": "New 20 mm cannons",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1800,
-                      "ge_cost": 135,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Weaponry_4",
-                      "name": "HMBC mk.2",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1100,
-                      "sl_cost": 1800,
-                      "ge_cost": 135,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Weaponry_5",
-                      "name": "Mk.II year 1942",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/gun_camora_mod.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2000,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Weaponry_6",
-                      "name": "HLBC mk.2",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2000,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Weaponry_7",
-                      "name": "Mk.II year 1943",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/gun_camora_mod.png",
-                      "rp_cost": 1600,
-                      "sl_cost": 2600,
-                      "ge_cost": 195,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Weaponry_8",
-                      "name": "HRC mk.8",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_rocket.png",
-                      "rp_cost": 1600,
-                      "sl_cost": 2600,
-                      "ge_cost": 195,
-                      "progress": 0
-                    }
-                  }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
                 }
               },
-              "availableRP": 0,
-              "researchedMods": []
-            }
+              {
+                "id": "p1y1_mod11",
+                "name": "P1Y1 mod. 11",
+                "image": "https://static.encyclopedia.warthunder.com/slots/p1y1_mod11.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 26000,
+                "sl_cost": 26000,
+                "talisman_cost_ge": 1100,
+                "crew_training_sl": 22000,
+                "experts_sl": 76000,
+                "aces_ge": 500,
+                "research_aces_rp": 320000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2200,
+                          "ge_cost": 115,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2200,
+                          "ge_cost": 115,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 1900,
+                          "sl_cost": 3500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 1500,
+                          "sl_cost": 2700,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 1500,
+                          "sl_cost": 2700,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 2700,
+                          "sl_cost": 4900,
+                          "ge_cost": 250,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 1900,
+                          "sl_cost": 3500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "EFS",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
+                          "rp_cost": 1500,
+                          "sl_cost": 2700,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Survivability_3",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 2700,
+                          "sl_cost": 4900,
+                          "ge_cost": 250,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Turret 20 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2200,
+                          "ge_cost": 115,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "17 3/4 in (mod45)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
+                          "rp_cost": 1200,
+                          "sl_cost": 2200,
+                          "ge_cost": 115,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Weaponry_3",
+                          "name": "New 20 mm cannons (turret)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
+                          "rp_cost": 1900,
+                          "sl_cost": 3500,
+                          "ge_cost": 180,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Weaponry_4",
+                          "name": "14 in (mod30)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 1500,
+                          "sl_cost": 2700,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Weaponry_5",
+                          "name": "14 in (mod35)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                          "rp_cost": 2700,
+                          "sl_cost": 4900,
+                          "ge_cost": 250,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "Firefly p1y1",
+            "image": "https://static.encyclopedia.warthunder.com/slots/firefly_p1y1_group.png"
           },
           "5": {
             "id": "ki_49_2_group",
@@ -449605,19 +455164,19 @@ export const progressTree = {
             }
           },
           "11": {
-            "id": "p1y1_mod11",
-            "name": "P1Y1 mod. 11",
-            "image": "https://static.encyclopedia.warthunder.com/slots/p1y1_mod11.png",
+            "id": "b7a2",
+            "name": "B7A2",
+            "image": "https://static.encyclopedia.warthunder.com/slots/b7a2.png",
             "premium": false,
             "squadron": false,
             "event": false,
-            "rp_cost": 26000,
-            "sl_cost": 26000,
-            "talisman_cost_ge": 1100,
-            "crew_training_sl": 22000,
-            "experts_sl": 76000,
-            "aces_ge": 500,
-            "research_aces_rp": 320000,
+            "rp_cost": 33000,
+            "sl_cost": 33000,
+            "talisman_cost_ge": 1200,
+            "crew_training_sl": 30000,
+            "experts_sl": 105000,
+            "aces_ge": 590,
+            "research_aces_rp": 360000,
             "modifications": {
               "categories": {
                 "Flight performance": {
@@ -449644,54 +455203,54 @@ export const progressTree = {
                       "id": "mod_Flight_performance_1",
                       "name": "Fuselage repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2200,
-                      "ge_cost": 115,
+                      "rp_cost": 1500,
+                      "sl_cost": 2900,
+                      "ge_cost": 150,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Flight_performance_2",
                       "name": "Radiator",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2200,
-                      "ge_cost": 115,
+                      "rp_cost": 1500,
+                      "sl_cost": 2900,
+                      "ge_cost": 150,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
                       "name": "Compressor",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3500,
-                      "ge_cost": 180,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
                       "name": "Wings repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2700,
-                      "ge_cost": 140,
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Flight_performance_5",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2700,
-                      "ge_cost": 140,
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 190,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Flight_performance_6",
                       "name": "Engine injection",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 4900,
-                      "ge_cost": 250,
+                      "rp_cost": 2400,
+                      "sl_cost": 4700,
+                      "ge_cost": 240,
                       "progress": 0
                     }
                   }
@@ -449705,7 +455264,7 @@ export const progressTree = {
                       1
                     ],
                     [
-                      1
+                      0
                     ],
                     [
                       1
@@ -449716,27 +455275,18 @@ export const progressTree = {
                       "id": "mod_Survivability_1",
                       "name": "Airframe",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3500,
-                      "ge_cost": 180,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Survivability_2",
-                      "name": "EFS",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2700,
-                      "ge_cost": 140,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Survivability_3",
                       "name": "Cover",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 4900,
-                      "ge_cost": 250,
+                      "rp_cost": 2400,
+                      "sl_cost": 4700,
+                      "ge_cost": 240,
                       "progress": 0
                     }
                   }
@@ -449749,61 +455299,88 @@ export const progressTree = {
                     ],
                     [
                       1,
-                      0
-                    ],
-                    [
-                      0,
                       1
                     ],
                     [
-                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
                       1
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Weaponry_1",
-                      "name": "Turret 20 mm belts",
+                      "name": "Turret 13 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2200,
-                      "ge_cost": 115,
+                      "rp_cost": 1500,
+                      "sl_cost": 2900,
+                      "ge_cost": 150,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
                       "name": "17 3/4 in (mod45)",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
-                      "rp_cost": 1200,
-                      "sl_cost": 2200,
-                      "ge_cost": 115,
+                      "rp_cost": 1500,
+                      "sl_cost": 2900,
+                      "ge_cost": 150,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Weaponry_3",
-                      "name": "New 20 mm cannons (turret)",
+                      "name": "New 13 mm MGs (turret)",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3500,
-                      "ge_cost": 180,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Weaponry_4",
-                      "name": "14 in (mod30)",
+                      "name": "12 in (mod30)",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2700,
-                      "ge_cost": 140,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Weaponry_5",
+                      "name": "Offensive 20 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "14 in (mod30)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 190,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "New 20 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 2400,
+                      "sl_cost": 4700,
+                      "ge_cost": 240,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
                       "name": "14 in (mod35)",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 4900,
-                      "ge_cost": 250,
+                      "rp_cost": 2400,
+                      "sl_cost": 4700,
+                      "ge_cost": 240,
                       "progress": 0
                     }
                   }
@@ -450873,19 +456450,19 @@ export const progressTree = {
             }
           },
           "17": {
-            "id": "b7a2",
-            "name": "B7A2",
-            "image": "https://static.encyclopedia.warthunder.com/slots/b7a2.png",
+            "id": "ki_93_1_ko",
+            "name": "Ki-93-I Ko",
+            "image": "https://static.encyclopedia.warthunder.com/slots/ki_93_1_ko.png",
             "premium": false,
             "squadron": false,
             "event": false,
-            "rp_cost": 33000,
-            "sl_cost": 33000,
-            "talisman_cost_ge": 1200,
-            "crew_training_sl": 30000,
-            "experts_sl": 105000,
-            "aces_ge": 590,
-            "research_aces_rp": 360000,
+            "rp_cost": 40000,
+            "sl_cost": 40000,
+            "talisman_cost_ge": 1300,
+            "crew_training_sl": 39000,
+            "experts_sl": 135000,
+            "aces_ge": 700,
+            "research_aces_rp": 390000,
             "modifications": {
               "categories": {
                 "Flight performance": {
@@ -450912,35 +456489,35 @@ export const progressTree = {
                       "id": "mod_Flight_performance_1",
                       "name": "Fuselage repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2900,
-                      "ge_cost": 150,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 145,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Flight_performance_2",
                       "name": "Radiator",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2900,
-                      "ge_cost": 150,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 145,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Flight_performance_3",
                       "name": "Compressor",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 170,
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Flight_performance_4",
                       "name": "Wings repair",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
+                      "rp_cost": 2200,
+                      "sl_cost": 4300,
                       "ge_cost": 190,
                       "progress": 0
                     },
@@ -450948,8 +456525,8 @@ export const progressTree = {
                       "id": "mod_Flight_performance_5",
                       "name": "Engine",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
+                      "rp_cost": 2200,
+                      "sl_cost": 4300,
                       "ge_cost": 190,
                       "progress": 0
                     },
@@ -450957,9 +456534,9 @@ export const progressTree = {
                       "id": "mod_Flight_performance_6",
                       "name": "Engine injection",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 2400,
-                      "sl_cost": 4700,
-                      "ge_cost": 240,
+                      "rp_cost": 3800,
+                      "sl_cost": 7400,
+                      "ge_cost": 330,
                       "progress": 0
                     }
                   }
@@ -450984,18 +456561,18 @@ export const progressTree = {
                       "id": "mod_Survivability_1",
                       "name": "Airframe",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 170,
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Survivability_2",
                       "name": "Cover",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 2400,
-                      "sl_cost": 4700,
-                      "ge_cost": 240,
+                      "rp_cost": 3800,
+                      "sl_cost": 7400,
+                      "ge_cost": 330,
                       "progress": 0
                     }
                   }
@@ -451016,80 +456593,71 @@ export const progressTree = {
                     ],
                     [
                       1,
-                      1
+                      0
                     ]
                   ],
                   "mods": {
                     "1": {
                       "id": "mod_Weaponry_1",
-                      "name": "Turret 13 mm belts",
+                      "name": "Offensive 20 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2900,
-                      "ge_cost": 150,
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 145,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Weaponry_2",
-                      "name": "17 3/4 in (mod45)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_torpedo.png",
-                      "rp_cost": 1500,
-                      "sl_cost": 2900,
-                      "ge_cost": 150,
+                      "name": "Turret 12.7 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 1700,
+                      "sl_cost": 3300,
+                      "ge_cost": 145,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Weaponry_3",
-                      "name": "New 13 mm MGs (turret)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 170,
+                      "name": "New 20 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Weaponry_4",
-                      "name": "12 in (mod30)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 170,
+                      "name": "New 12.7 mm MGs (turret)",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
+                      "rp_cost": 1900,
+                      "sl_cost": 3700,
+                      "ge_cost": 165,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Weaponry_5",
-                      "name": "Offensive 20 mm belts",
+                      "name": "Offensive 57 mm belts",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
+                      "rp_cost": 2200,
+                      "sl_cost": 4300,
                       "ge_cost": 190,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Weaponry_6",
-                      "name": "14 in (mod30)",
+                      "name": "12 in (mod30)",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
+                      "rp_cost": 2200,
+                      "sl_cost": 4300,
                       "ge_cost": 190,
                       "progress": 0
                     },
                     "7": {
                       "id": "mod_Weaponry_7",
-                      "name": "New 20 mm cannons",
+                      "name": "New 57 mm cannons",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 2400,
-                      "sl_cost": 4700,
-                      "ge_cost": 240,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Weaponry_8",
-                      "name": "14 in (mod35)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 2400,
-                      "sl_cost": 4700,
-                      "ge_cost": 240,
+                      "rp_cost": 3800,
+                      "sl_cost": 7400,
+                      "ge_cost": 330,
                       "progress": 0
                     }
                   }
@@ -452076,224 +457644,6 @@ export const progressTree = {
                       "rp_cost": 0,
                       "sl_cost": 0,
                       "ge_cost": 0,
-                      "progress": 0
-                    }
-                  }
-                }
-              },
-              "availableRP": 0,
-              "researchedMods": []
-            }
-          },
-          "21": {
-            "id": "ki_93_1_ko",
-            "name": "Ki-93-I Ko",
-            "image": "https://static.encyclopedia.warthunder.com/slots/ki_93_1_ko.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 40000,
-            "sl_cost": 40000,
-            "talisman_cost_ge": 1300,
-            "crew_training_sl": 39000,
-            "experts_sl": 135000,
-            "aces_ge": 700,
-            "research_aces_rp": 390000,
-            "modifications": {
-              "categories": {
-                "Flight performance": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Flight_performance_1",
-                      "name": "Fuselage repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Flight_performance_2",
-                      "name": "Radiator",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
-                      "ge_cost": 165,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4300,
-                      "ge_cost": 190,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4300,
-                      "ge_cost": 190,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Flight_performance_6",
-                      "name": "Engine injection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                      "rp_cost": 3800,
-                      "sl_cost": 7400,
-                      "ge_cost": 330,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Survivability": {
-                  "grid": [
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
-                      "ge_cost": 165,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 3800,
-                      "sl_cost": 7400,
-                      "ge_cost": 330,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Weaponry": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Weaponry_1",
-                      "name": "Offensive 20 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Weaponry_2",
-                      "name": "Turret 12.7 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 1700,
-                      "sl_cost": 3300,
-                      "ge_cost": 145,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Weaponry_3",
-                      "name": "New 20 mm cannons",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
-                      "ge_cost": 165,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Weaponry_4",
-                      "name": "New 12.7 mm MGs (turret)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/turret_gun.png",
-                      "rp_cost": 1900,
-                      "sl_cost": 3700,
-                      "ge_cost": 165,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Weaponry_5",
-                      "name": "Offensive 57 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4300,
-                      "ge_cost": 190,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Weaponry_6",
-                      "name": "12 in (mod30)",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/pilon_bomb.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4300,
-                      "ge_cost": 190,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Weaponry_7",
-                      "name": "New 57 mm cannons",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 3800,
-                      "sl_cost": 7400,
-                      "ge_cost": 330,
                       "progress": 0
                     }
                   }
@@ -464252,7 +469602,7 @@ export const progressTree = {
             1,
             0,
             1,
-            0,
+            1,
             0
           ]
         ],
@@ -467340,6 +472690,262 @@ export const progressTree = {
               "availableRP": 0,
               "researchedMods": []
             }
+          },
+          "10": {
+            "id": "f_16bm_indonesia",
+            "name": "◥F-16BM",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_16bm_indonesia.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1540000,
+            "aces_ge": 3700,
+            "research_aces_rp": 2750000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Flares/Chaff",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 20 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "SNIPER ATP",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "New 20 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "AGM-65D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_middle_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "AIM-9P-5",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AIM-120B",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AGM-65G",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_middle_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
           }
         }
       },
@@ -467347,7 +472953,7 @@ export const progressTree = {
         "name": "IX",
         "grid": [
           [
-            0,
+            1,
             0,
             0,
             0,
@@ -467358,6 +472964,273 @@ export const progressTree = {
         ],
         "vehicles": {
           "1": {
+            "id": "f_35a_japan",
+            "name": "▅F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_japan.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "2": {
             "id": "su_30mkm",
             "name": "▄Su-30MKM",
             "image": "https://static.encyclopedia.warthunder.com/slots/su_30mkm.png",
@@ -485040,7 +490913,7 @@ export const progressTree = {
           [
             0,
             0,
-            0,
+            1,
             0,
             0,
             1,
@@ -487658,6 +493531,219 @@ export const progressTree = {
             }
           },
           "10": {
+            "id": "jp_mmpm",
+            "name": "MMPM",
+            "image": "https://static.encyclopedia.warthunder.com/slots/jp_mmpm.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 350000,
+            "sl_cost": 350000,
+            "talisman_cost_ge": 3000,
+            "crew_training_sl": 270000,
+            "experts_sl": 950000,
+            "aces_ge": 2200,
+            "research_aces_rp": 1210000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tires",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_wheels.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_car_suspension.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 37000,
+                      "sl_cost": 57000,
+                      "ge_cost": 650,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 19000,
+                      "sl_cost": 29000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 19000,
+                      "sl_cost": 29000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 6000,
+                      "sl_cost": 31000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 5100,
+                      "sl_cost": 26000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_jp.png",
+                      "rp_cost": 37000,
+                      "sl_cost": 57000,
+                      "ge_cost": 650,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Airstrike",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/airstrike.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 19000,
+                      "sl_cost": 29000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Improved optics",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scouting.png",
+                      "rp_cost": 19000,
+                      "sl_cost": 29000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 19000,
+                      "sl_cost": 29000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "11": {
             "id": "jp_type_90b_sm",
             "name": "◍Type 90 (B)",
             "image": "https://static.encyclopedia.warthunder.com/slots/jp_type_90b_sm.png",
@@ -496924,7 +503010,7 @@ export const progressTree = {
           [
             1,
             1,
-            0,
+            1,
             0,
             0
           ]
@@ -497703,19 +503789,19 @@ export const progressTree = {
             }
           },
           "3": {
-            "id": "jp_armoredcruiser_ikoma",
-            "name": "IJN Ikoma",
-            "image": "https://static.encyclopedia.warthunder.com/slots/jp_armoredcruiser_ikoma.png",
+            "id": "jp_destroyer_akizuki1959",
+            "name": "JDS Akizuki",
+            "image": "https://static.encyclopedia.warthunder.com/slots/jp_destroyer_akizuki1959.png",
             "premium": false,
             "squadron": false,
             "event": false,
-            "rp_cost": 59000,
-            "sl_cost": 59000,
-            "talisman_cost_ge": 1700,
-            "crew_training_sl": 53000,
-            "experts_sl": 185000,
-            "aces_ge": 1100,
-            "research_aces_rp": 520000,
+            "rp_cost": 46000,
+            "sl_cost": 46000,
+            "talisman_cost_ge": 1500,
+            "crew_training_sl": 43000,
+            "experts_sl": 150000,
+            "aces_ge": 940,
+            "research_aces_rp": 480000,
             "modifications": {
               "categories": {
                 "Seakeeping": {
@@ -497738,36 +503824,36 @@ export const progressTree = {
                       "id": "mod_Seakeeping_1",
                       "name": "Dry-Docking",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4000,
-                      "ge_cost": 165,
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 300,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Seakeeping_2",
                       "name": "Rudder Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 4100,
-                      "sl_cost": 7500,
-                      "ge_cost": 300,
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Seakeeping_3",
                       "name": "Propeller Replacement",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 5000,
-                      "ge_cost": 200,
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 220,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Seakeeping_4",
                       "name": "Engine Maintenance",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 5900,
-                      "sl_cost": 11000,
-                      "ge_cost": 440,
+                      "rp_cost": 2900,
+                      "sl_cost": 5200,
+                      "ge_cost": 290,
                       "progress": 0
                     }
                   }
@@ -497776,17 +503862,21 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
+                      0,
                       0
                     ],
                     [
+                      1,
                       1,
                       0
                     ],
                     [
                       1,
-                      1
+                      1,
+                      0
                     ],
                     [
+                      1,
                       1,
                       1
                     ]
@@ -497796,54 +503886,72 @@ export const progressTree = {
                       "id": "mod_Unsinkability_1",
                       "name": "Damage Control Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4000,
-                      "ge_cost": 165,
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 300,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Unsinkability_2",
                       "name": "Fire Division",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 4100,
-                      "sl_cost": 7500,
-                      "ge_cost": 300,
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Unsinkability_3",
-                      "name": "Shrapnel Protection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 5000,
-                      "ge_cost": 200,
+                      "name": "Smokescreen",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Unsinkability_4",
-                      "name": "Ventilation",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 5000,
-                      "ge_cost": 200,
+                      "name": "Shrapnel Protection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 220,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Unsinkability_5",
-                      "name": "New Pumps",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 5900,
-                      "sl_cost": 11000,
-                      "ge_cost": 440,
+                      "name": "Ventilation",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 220,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Unsinkability_6",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 2900,
+                      "sl_cost": 5200,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Unsinkability_7",
                       "name": "Ammo Wetting",
                       "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
-                      "rp_cost": 5900,
-                      "sl_cost": 11000,
-                      "ge_cost": 440,
+                      "rp_cost": 2900,
+                      "sl_cost": 5200,
+                      "ge_cost": 290,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Unsinkability_8",
+                      "name": "Degaussing Coils",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 2900,
+                      "sl_cost": 5200,
+                      "ge_cost": 290,
                       "progress": 0
                     }
                   }
@@ -497852,21 +503960,21 @@ export const progressTree = {
                   "grid": [
                     [
                       1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
                       1,
                       1
                     ],
                     [
                       1,
-                      0,
-                      0
-                    ],
-                    [
-                      1,
                       1,
                       0
                     ],
                     [
-                      0,
+                      1,
                       0,
                       0
                     ]
@@ -497874,56 +503982,65 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Firepower_1",
-                      "name": "Anti-Air Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4000,
-                      "ge_cost": 165,
+                      "name": "5 inch SP Mk.42 common",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 3000,
+                      "sl_cost": 5400,
+                      "ge_cost": 300,
                       "progress": 0
                     },
                     "2": {
                       "id": "mod_Firepower_2",
-                      "name": "12-inch APC",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4000,
-                      "ge_cost": 165,
+                      "name": "5 inch Mark 41 HC-VT",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "3": {
                       "id": "mod_Firepower_3",
-                      "name": "6-inch APC",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
-                      "rp_cost": 2200,
-                      "sl_cost": 4000,
-                      "ge_cost": 165,
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "4": {
                       "id": "mod_Firepower_4",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 4100,
-                      "sl_cost": 7500,
-                      "ge_cost": 300,
+                      "name": "76 mm AA Mk.31",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_proxi_fuze_ship.png",
+                      "rp_cost": 1700,
+                      "sl_cost": 3100,
+                      "ge_cost": 170,
                       "progress": 0
                     },
                     "5": {
                       "id": "mod_Firepower_5",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 5000,
-                      "ge_cost": 200,
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 220,
                       "progress": 0
                     },
                     "6": {
                       "id": "mod_Firepower_6",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 2700,
-                      "sl_cost": 5000,
-                      "ge_cost": 200,
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 220,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Bomb mortar",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_mortar.png",
+                      "rp_cost": 2900,
+                      "sl_cost": 5200,
+                      "ge_cost": 290,
                       "progress": 0
                     }
                   }
@@ -498697,6 +504814,237 @@ export const progressTree = {
                       "rp_cost": 3500,
                       "sl_cost": 6400,
                       "ge_cost": 310,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "7": {
+            "id": "jp_armoredcruiser_ikoma",
+            "name": "IJN Ikoma",
+            "image": "https://static.encyclopedia.warthunder.com/slots/jp_armoredcruiser_ikoma.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 59000,
+            "sl_cost": 59000,
+            "talisman_cost_ge": 1700,
+            "crew_training_sl": 53000,
+            "experts_sl": 185000,
+            "aces_ge": 1100,
+            "research_aces_rp": 520000,
+            "modifications": {
+              "categories": {
+                "Seakeeping": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Seakeeping_1",
+                      "name": "Dry-Docking",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 165,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Seakeeping_2",
+                      "name": "Rudder Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                      "rp_cost": 4100,
+                      "sl_cost": 7500,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Seakeeping_3",
+                      "name": "Propeller Replacement",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                      "rp_cost": 2700,
+                      "sl_cost": 5000,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Seakeeping_4",
+                      "name": "Engine Maintenance",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                      "rp_cost": 5900,
+                      "sl_cost": 11000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Unsinkability": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Unsinkability_1",
+                      "name": "Damage Control Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 165,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Unsinkability_2",
+                      "name": "Fire Division",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                      "rp_cost": 4100,
+                      "sl_cost": 7500,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Unsinkability_3",
+                      "name": "Shrapnel Protection",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                      "rp_cost": 2700,
+                      "sl_cost": 5000,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Unsinkability_4",
+                      "name": "Ventilation",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                      "rp_cost": 2700,
+                      "sl_cost": 5000,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Unsinkability_5",
+                      "name": "New Pumps",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                      "rp_cost": 5900,
+                      "sl_cost": 11000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Unsinkability_6",
+                      "name": "Ammo Wetting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                      "rp_cost": 5900,
+                      "sl_cost": 11000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Anti-Air Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 165,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "12-inch APC",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 165,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "6-inch APC",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 2200,
+                      "sl_cost": 4000,
+                      "ge_cost": 165,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Auxiliary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                      "rp_cost": 4100,
+                      "sl_cost": 7500,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Primary Armament Targeting",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                      "rp_cost": 2700,
+                      "sl_cost": 5000,
+                      "ge_cost": 200,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Improved Rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                      "rp_cost": 2700,
+                      "sl_cost": 5000,
+                      "ge_cost": 200,
                       "progress": 0
                     }
                   }
@@ -527526,7 +533874,7 @@ export const progressTree = {
             1,
             1,
             1,
-            0
+            1
           ]
         ],
         "vehicles": {
@@ -530866,6 +537214,253 @@ export const progressTree = {
               "availableRP": 0,
               "researchedMods": []
             }
+          },
+          "12": {
+            "id": "j_15",
+            "name": "J-15",
+            "image": "https://static.encyclopedia.warthunder.com/slots/j_15.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1770000,
+            "aces_ge": 3800,
+            "research_aces_rp": 2800000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "Flares/Chaff",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 30 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "ASM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "PL-8B",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 30 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "PL-12",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "KD-88 TV",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "KD-88 IR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_lr_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
           }
         }
       },
@@ -530876,6 +537471,14 @@ export const progressTree = {
             1,
             1,
             1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
             1,
             0,
             0
@@ -532105,6 +538708,237 @@ export const progressTree = {
                       "rp_cost": 17000,
                       "sl_cost": 26000,
                       "ge_cost": 720,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
+            "id": "j_35",
+            "name": "J-35",
+            "image": "https://static.encyclopedia.warthunder.com/slots/j_35.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 28000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 28000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Flight_performance_8",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "ASM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "GNSS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 410,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "PL-12A",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 28000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LGB",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 18000,
+                      "sl_cost": 28000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "LS-6",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "KD-88 IR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_lr_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "PL-10",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "LS-6 IR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_a_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 630,
                       "progress": 0
                     }
                   }
@@ -552131,7 +558965,7 @@ export const progressTree = {
             }
           },
           "14": {
-            "id": "cn_ptl_aft_group",
+            "id": "cn_cm_zbd_group",
             "children": [
               {
                 "id": "cn_cm_34",
@@ -552676,8 +559510,8 @@ export const progressTree = {
                 }
               }
             ],
-            "name": "Cn Ptl Aft",
-            "image": "https://static.encyclopedia.warthunder.com/slots/cn_ptl_aft_group.png"
+            "name": "Cn Cm Zbd",
+            "image": "https://static.encyclopedia.warthunder.com/slots/cn_cm_zbd_group.png"
           },
           "15": {
             "id": "cn_type_69_2g",
@@ -552970,7 +559804,7 @@ export const progressTree = {
             0,
             0,
             0,
-            0,
+            1,
             1,
             1
           ],
@@ -556388,6 +563222,295 @@ export const progressTree = {
             }
           },
           "12": {
+            "id": "cn_vn_20",
+            "name": "VN20",
+            "image": "https://static.encyclopedia.warthunder.com/slots/cn_vn_20.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 350000,
+            "sl_cost": 350000,
+            "talisman_cost_ge": 3000,
+            "crew_training_sl": 270000,
+            "experts_sl": 950000,
+            "aces_ge": 2200,
+            "research_aces_rp": 1210000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 550,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 6000,
+                      "sl_cost": 31000,
+                      "ge_cost": 550,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 3300,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_cn.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "ESS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 550,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "LWS/LR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/countermeasures.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Airstrike",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/airstrike.png",
+                      "rp_cost": 11000,
+                      "sl_cost": 17000,
+                      "ge_cost": 300,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "DTC04-30",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Scout UAV",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scout_streak.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 19000,
+                      "ge_cost": 330,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Firepower_11",
+                      "name": "DTC10-30",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    },
+                    "12": {
+                      "id": "mod_Firepower_12",
+                      "name": "Improved optics",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scouting.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 390,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "13": {
             "id": "cn_vt_5",
             "name": "VT5",
             "image": "https://static.encyclopedia.warthunder.com/slots/cn_vt_5.png",
@@ -556702,7 +563825,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "13": {
+          "14": {
             "id": "cn_mbt2000_sm",
             "name": "◍MBT-2000",
             "image": "https://static.encyclopedia.warthunder.com/slots/cn_mbt2000_sm.png",
@@ -556980,7 +564103,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "14": {
+          "15": {
             "id": "cn_ztz_96b",
             "name": "ZTZ96B",
             "image": "https://static.encyclopedia.warthunder.com/slots/cn_ztz_96b.png",
@@ -584388,7 +591511,7 @@ export const progressTree = {
         "grid": [
           [
             1,
-            0,
+            1,
             0,
             0,
             0,
@@ -584674,6 +591797,273 @@ export const progressTree = {
             }
           },
           "2": {
+            "id": "f_35a_italy",
+            "name": "▄F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_italy.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "3": {
             "id": "ef_2000a_aesa",
             "name": "F-2000A (AESA)",
             "image": "https://static.encyclopedia.warthunder.com/slots/ef_2000a_aesa.png",
@@ -611936,13 +619326,22 @@ export const progressTree = {
             1,
             0,
             0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
           ]
         ],
         "vehicles": {
           "1": {
-            "id": "it_centauro_2",
-            "name": "Centauro II (P)",
-            "image": "https://static.encyclopedia.warthunder.com/slots/it_centauro_2.png",
+            "id": "it_c1_ariete_hitfact_mk2",
+            "name": "C1 Hitfact Mk.2",
+            "image": "https://static.encyclopedia.warthunder.com/slots/it_c1_ariete_hitfact_mk2.png",
             "premium": false,
             "squadron": false,
             "event": false,
@@ -611977,8 +619376,8 @@ export const progressTree = {
                   "mods": {
                     "1": {
                       "id": "mod_Mobility_1",
-                      "name": "Tires",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_wheels.png",
+                      "name": "Tracks",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_traks.png",
                       "rp_cost": 15000,
                       "sl_cost": 23000,
                       "ge_cost": 370,
@@ -611987,7 +619386,7 @@ export const progressTree = {
                     "2": {
                       "id": "mod_Mobility_2",
                       "name": "Suspension",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_car_suspension.png",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_suspension.png",
                       "rp_cost": 14000,
                       "sl_cost": 22000,
                       "ge_cost": 350,
@@ -613094,6 +620493,273 @@ export const progressTree = {
                       "rp_cost": 17000,
                       "sl_cost": 26000,
                       "ge_cost": 380,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "5": {
+            "id": "it_centauro_2",
+            "name": "Centauro II (P)",
+            "image": "https://static.encyclopedia.warthunder.com/slots/it_centauro_2.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 400000,
+            "sl_cost": 400000,
+            "talisman_cost_ge": 3100,
+            "crew_training_sl": 310000,
+            "experts_sl": 1080000,
+            "aces_ge": 2200,
+            "research_aces_rp": 1280000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tires",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_wheels.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_car_suspension.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 4500,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 4200,
+                      "sl_cost": 22000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_it.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Airstrike",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/airstrike.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 22000,
+                      "ge_cost": 350,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Improved optics",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scouting.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Scout UAV",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scout_streak.png",
+                      "rp_cost": 15000,
+                      "sl_cost": 23000,
+                      "ge_cost": 370,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "LWS/LR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/countermeasures.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "DM53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 17000,
+                      "sl_cost": 26000,
+                      "ge_cost": 420,
                       "progress": 0
                     }
                   }
@@ -629071,7 +636737,7 @@ export const progressTree = {
           ],
           [
             1,
-            1,
+            0,
             0,
             1,
             0,
@@ -629444,164 +637110,367 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/d_371_group.png"
           },
           "2": {
-            "id": "spad_13",
-            "name": "SPAD S.XIII",
-            "image": "https://static.encyclopedia.warthunder.com/slots/spad_13.png",
-            "premium": false,
-            "squadron": false,
-            "event": true,
-            "rp_cost": 0,
-            "sl_cost": 0,
-            "talisman_cost_ge": 190,
-            "crew_training_sl": 200,
-            "experts_sl": 1000,
-            "aces_ge": 20,
-            "research_aces_rp": 96000,
-            "modifications": {
-              "categories": {
-                "Flight performance": {
-                  "grid": [
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      0,
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Flight_performance_1",
-                      "name": "Fuselage repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 35,
-                      "progress": 0
+            "id": "d_500_group",
+            "children": [
+              {
+                "id": "d_500",
+                "name": "D.500",
+                "image": "https://static.encyclopedia.warthunder.com/slots/d_500.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 0,
+                "sl_cost": 0,
+                "talisman_cost_ge": 190,
+                "crew_training_sl": null,
+                "experts_sl": 1000,
+                "aces_ge": 10,
+                "research_aces_rp": 80000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 0,
+                          "sl_cost": 0,
+                          "ge_cost": 0,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 440,
+                          "sl_cost": 19,
+                          "ge_cost": 35,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 0,
+                          "sl_cost": 0,
+                          "ge_cost": 0,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 750,
+                          "sl_cost": 35,
+                          "ge_cost": 55,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 0,
+                          "sl_cost": 0,
+                          "ge_cost": 0,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 0,
+                          "sl_cost": 0,
+                          "ge_cost": 0,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Flight_performance_7",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 0,
+                          "sl_cost": 0,
+                          "ge_cost": 0,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "2": {
-                      "id": "mod_Flight_performance_2",
-                      "name": "Radiator",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 35,
-                      "progress": 0
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "EFS(a)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
+                          "rp_cost": 1100,
+                          "sl_cost": 50,
+                          "ge_cost": 80,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "3": {
-                      "id": "mod_Flight_performance_3",
-                      "name": "Compressor",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                      "rp_cost": 330,
-                      "sl_cost": 100,
-                      "ge_cost": 60,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Flight_performance_4",
-                      "name": "Wings repair",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 45,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Flight_performance_5",
-                      "name": "Engine",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 45,
-                      "progress": 0
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 7.5 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 440,
+                          "sl_cost": 19,
+                          "ge_cost": 35,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "New 7.5 mm MGs",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 540,
+                          "sl_cost": 25,
+                          "ge_cost": 40,
+                          "progress": 0
+                        }
+                      }
                     }
-                  }
-                },
-                "Survivability": {
-                  "grid": [
-                    [
-                      0
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Survivability_1",
-                      "name": "Airframe",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                      "rp_cost": 250,
-                      "sl_cost": 75,
-                      "ge_cost": 45,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Survivability_2",
-                      "name": "Cover",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                      "rp_cost": 970,
-                      "sl_cost": 290,
-                      "ge_cost": 170,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Weaponry": {
-                  "grid": [
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      0
-                    ],
-                    [
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Weaponry_1",
-                      "name": "Offensive 7.7 mm belts",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 200,
-                      "sl_cost": 60,
-                      "ge_cost": 35,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Weaponry_2",
-                      "name": "New 7.7 mm MGs",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                      "rp_cost": 330,
-                      "sl_cost": 100,
-                      "ge_cost": 60,
-                      "progress": 0
-                    }
-                  }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
                 }
               },
-              "availableRP": 0,
-              "researchedMods": []
-            }
+              {
+                "id": "d_501",
+                "name": "D.501",
+                "image": "https://static.encyclopedia.warthunder.com/slots/d_501.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 1500,
+                "sl_cost": 1500,
+                "talisman_cost_ge": 190,
+                "crew_training_sl": 200,
+                "experts_sl": 1000,
+                "aces_ge": 20,
+                "research_aces_rp": 96000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 200,
+                          "sl_cost": 60,
+                          "ge_cost": 45,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 200,
+                          "sl_cost": 60,
+                          "ge_cost": 45,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 220,
+                          "sl_cost": 65,
+                          "ge_cost": 50,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 220,
+                          "sl_cost": 65,
+                          "ge_cost": 50,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 250,
+                          "sl_cost": 75,
+                          "ge_cost": 60,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 250,
+                          "sl_cost": 75,
+                          "ge_cost": 60,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Flight_performance_7",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 320,
+                          "sl_cost": 95,
+                          "ge_cost": 75,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "EFS(a)",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
+                          "rp_cost": 320,
+                          "sl_cost": 95,
+                          "ge_cost": 75,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 7.5 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 200,
+                          "sl_cost": 60,
+                          "ge_cost": 45,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "New 7.5 mm MGs",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 220,
+                          "sl_cost": 65,
+                          "ge_cost": 50,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Weaponry_3",
+                          "name": "Offensive 20 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 250,
+                          "sl_cost": 75,
+                          "ge_cost": 60,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Weaponry_4",
+                          "name": "New 20 mm cannons",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 320,
+                          "sl_cost": 95,
+                          "ge_cost": 75,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "D 500",
+            "image": "https://static.encyclopedia.warthunder.com/slots/d_500_group.png"
           },
           "3": {
             "id": "v_156_f",
@@ -630780,186 +638649,17 @@ export const progressTree = {
             }
           },
           "9": {
-            "id": "d_500_group",
+            "id": "h-75_france_group",
             "children": [
               {
-                "id": "d_500",
-                "name": "D.500",
-                "image": "https://static.encyclopedia.warthunder.com/slots/d_500.png",
+                "id": "h-75a-1_france",
+                "name": "H-75A-1",
+                "image": "https://static.encyclopedia.warthunder.com/slots/h-75a-1_france.png",
                 "premium": false,
                 "squadron": false,
                 "event": false,
-                "rp_cost": 0,
-                "sl_cost": 0,
-                "talisman_cost_ge": 190,
-                "crew_training_sl": null,
-                "experts_sl": 1000,
-                "aces_ge": 10,
-                "research_aces_rp": 80000,
-                "modifications": {
-                  "categories": {
-                    "Flight performance": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          1,
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Flight_performance_1",
-                          "name": "Fuselage repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                          "rp_cost": 0,
-                          "sl_cost": 0,
-                          "ge_cost": 0,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Flight_performance_2",
-                          "name": "Radiator",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                          "rp_cost": 440,
-                          "sl_cost": 19,
-                          "ge_cost": 35,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Flight_performance_3",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 0,
-                          "sl_cost": 0,
-                          "ge_cost": 0,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Flight_performance_4",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 750,
-                          "sl_cost": 35,
-                          "ge_cost": 55,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Flight_performance_5",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 0,
-                          "sl_cost": 0,
-                          "ge_cost": 0,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                          "rp_cost": 0,
-                          "sl_cost": 0,
-                          "ge_cost": 0,
-                          "progress": 0
-                        },
-                        "7": {
-                          "id": "mod_Flight_performance_7",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 0,
-                          "sl_cost": 0,
-                          "ge_cost": 0,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Survivability": {
-                      "grid": [
-                        [
-                          0
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Survivability_1",
-                          "name": "EFS(a)",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
-                          "rp_cost": 1100,
-                          "sl_cost": 50,
-                          "ge_cost": 80,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Weaponry": {
-                      "grid": [
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Weaponry_1",
-                          "name": "Offensive 7.5 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 440,
-                          "sl_cost": 19,
-                          "ge_cost": 35,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Weaponry_2",
-                          "name": "New 7.5 mm MGs",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 540,
-                          "sl_cost": 25,
-                          "ge_cost": 40,
-                          "progress": 0
-                        }
-                      }
-                    }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
-                }
-              },
-              {
-                "id": "d_501",
-                "name": "D.501",
-                "image": "https://static.encyclopedia.warthunder.com/slots/d_501.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 1500,
-                "sl_cost": 1500,
+                "rp_cost": 2900,
+                "sl_cost": 2900,
                 "talisman_cost_ge": 190,
                 "crew_training_sl": 200,
                 "experts_sl": 1000,
@@ -630974,7 +638674,7 @@ export const progressTree = {
                           1
                         ],
                         [
-                          1,
+                          0,
                           1
                         ],
                         [
@@ -630982,8 +638682,8 @@ export const progressTree = {
                           1
                         ],
                         [
-                          1,
-                          0
+                          0,
+                          1
                         ]
                       ],
                       "mods": {
@@ -630993,7 +638693,7 @@ export const progressTree = {
                           "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
                           "rp_cost": 200,
                           "sl_cost": 60,
-                          "ge_cost": 45,
+                          "ge_cost": 40,
                           "progress": 0
                         },
                         "2": {
@@ -631002,52 +638702,43 @@ export const progressTree = {
                           "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
                           "rp_cost": 200,
                           "sl_cost": 60,
-                          "ge_cost": 45,
+                          "ge_cost": 40,
                           "progress": 0
                         },
                         "3": {
                           "id": "mod_Flight_performance_3",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 220,
-                          "sl_cost": 65,
-                          "ge_cost": 50,
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 330,
+                          "sl_cost": 100,
+                          "ge_cost": 65,
                           "progress": 0
                         },
                         "4": {
                           "id": "mod_Flight_performance_4",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 220,
-                          "sl_cost": 65,
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 250,
+                          "sl_cost": 75,
                           "ge_cost": 50,
                           "progress": 0
                         },
                         "5": {
                           "id": "mod_Flight_performance_5",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 250,
-                          "sl_cost": 75,
-                          "ge_cost": 60,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
                           "name": "Engine",
                           "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
                           "rp_cost": 250,
                           "sl_cost": 75,
-                          "ge_cost": 60,
+                          "ge_cost": 50,
                           "progress": 0
                         },
-                        "7": {
-                          "id": "mod_Flight_performance_7",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 320,
-                          "sl_cost": 95,
-                          "ge_cost": 75,
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 480,
+                          "sl_cost": 145,
+                          "ge_cost": 95,
                           "progress": 0
                         }
                       }
@@ -631058,7 +638749,7 @@ export const progressTree = {
                           0
                         ],
                         [
-                          0
+                          1
                         ],
                         [
                           0
@@ -631070,11 +638761,20 @@ export const progressTree = {
                       "mods": {
                         "1": {
                           "id": "mod_Survivability_1",
-                          "name": "EFS(a)",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_extinguisher.png",
-                          "rp_cost": 320,
-                          "sl_cost": 95,
-                          "ge_cost": 75,
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 330,
+                          "sl_cost": 100,
+                          "ge_cost": 65,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 480,
+                          "sl_cost": 145,
+                          "ge_cost": 95,
                           "progress": 0
                         }
                       }
@@ -631085,13 +638785,13 @@ export const progressTree = {
                           1
                         ],
                         [
-                          1
+                          0
                         ],
                         [
                           1
                         ],
                         [
-                          1
+                          0
                         ]
                       ],
                       "mods": {
@@ -631101,6 +638801,175 @@ export const progressTree = {
                           "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
                           "rp_cost": 200,
                           "sl_cost": 60,
+                          "ge_cost": 40,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Weaponry_2",
+                          "name": "New 7.5 mm MGs",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                          "rp_cost": 250,
+                          "sl_cost": 75,
+                          "ge_cost": 50,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              },
+              {
+                "id": "h-75a-4_france",
+                "name": "H-75A-4",
+                "image": "https://static.encyclopedia.warthunder.com/slots/h-75a-4_france.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 2000,
+                "sl_cost": 2000,
+                "talisman_cost_ge": 300,
+                "crew_training_sl": 600,
+                "experts_sl": 2100,
+                "aces_ge": 45,
+                "research_aces_rp": 110000,
+                "modifications": {
+                  "categories": {
+                    "Flight performance": {
+                      "grid": [
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          0,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Flight_performance_1",
+                          "name": "Fuselage repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                          "rp_cost": 300,
+                          "sl_cost": 180,
+                          "ge_cost": 45,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Flight_performance_2",
+                          "name": "Radiator",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
+                          "rp_cost": 300,
+                          "sl_cost": 180,
+                          "ge_cost": 45,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Flight_performance_3",
+                          "name": "Compressor",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
+                          "rp_cost": 500,
+                          "sl_cost": 300,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Flight_performance_4",
+                          "name": "Wings repair",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                          "rp_cost": 370,
+                          "sl_cost": 220,
+                          "ge_cost": 55,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Flight_performance_5",
+                          "name": "Engine",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
+                          "rp_cost": 370,
+                          "sl_cost": 220,
+                          "ge_cost": 55,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Flight_performance_6",
+                          "name": "Engine injection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
+                          "rp_cost": 720,
+                          "sl_cost": 440,
+                          "ge_cost": 110,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Survivability": {
+                      "grid": [
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Survivability_1",
+                          "name": "Airframe",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                          "rp_cost": 500,
+                          "sl_cost": 300,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Survivability_2",
+                          "name": "Cover",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                          "rp_cost": 720,
+                          "sl_cost": 440,
+                          "ge_cost": 110,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Weaponry": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Weaponry_1",
+                          "name": "Offensive 7.5 mm belts",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 300,
+                          "sl_cost": 180,
                           "ge_cost": 45,
                           "progress": 0
                         },
@@ -631108,27 +638977,9 @@ export const progressTree = {
                           "id": "mod_Weaponry_2",
                           "name": "New 7.5 mm MGs",
                           "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 220,
-                          "sl_cost": 65,
-                          "ge_cost": 50,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Weaponry_3",
-                          "name": "Offensive 20 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 250,
-                          "sl_cost": 75,
-                          "ge_cost": 60,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Weaponry_4",
-                          "name": "New 20 mm cannons",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 320,
-                          "sl_cost": 95,
-                          "ge_cost": 75,
+                          "rp_cost": 370,
+                          "sl_cost": 220,
+                          "ge_cost": 55,
                           "progress": 0
                         }
                       }
@@ -631139,8 +638990,8 @@ export const progressTree = {
                 }
               }
             ],
-            "name": "D 500",
-            "image": "https://static.encyclopedia.warthunder.com/slots/d_500_group.png"
+            "name": "H-75 France",
+            "image": "https://static.encyclopedia.warthunder.com/slots/h-75_france_group.png"
           },
           "10": {
             "id": "br_693_ab2",
@@ -632561,351 +640412,6 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/ms_405_406_group.png"
           },
           "16": {
-            "id": "h-75_france_group",
-            "children": [
-              {
-                "id": "h-75a-1_france",
-                "name": "H-75A-1",
-                "image": "https://static.encyclopedia.warthunder.com/slots/h-75a-1_france.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 2900,
-                "sl_cost": 2900,
-                "talisman_cost_ge": 190,
-                "crew_training_sl": 200,
-                "experts_sl": 1000,
-                "aces_ge": 20,
-                "research_aces_rp": 96000,
-                "modifications": {
-                  "categories": {
-                    "Flight performance": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Flight_performance_1",
-                          "name": "Fuselage repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                          "rp_cost": 200,
-                          "sl_cost": 60,
-                          "ge_cost": 40,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Flight_performance_2",
-                          "name": "Radiator",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                          "rp_cost": 200,
-                          "sl_cost": 60,
-                          "ge_cost": 40,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Flight_performance_3",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 330,
-                          "sl_cost": 100,
-                          "ge_cost": 65,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Flight_performance_4",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 250,
-                          "sl_cost": 75,
-                          "ge_cost": 50,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Flight_performance_5",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                          "rp_cost": 250,
-                          "sl_cost": 75,
-                          "ge_cost": 50,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
-                          "name": "Engine injection",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                          "rp_cost": 480,
-                          "sl_cost": 145,
-                          "ge_cost": 95,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Survivability": {
-                      "grid": [
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Survivability_1",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 330,
-                          "sl_cost": 100,
-                          "ge_cost": 65,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Survivability_2",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 480,
-                          "sl_cost": 145,
-                          "ge_cost": 95,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Weaponry": {
-                      "grid": [
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Weaponry_1",
-                          "name": "Offensive 7.5 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 200,
-                          "sl_cost": 60,
-                          "ge_cost": 40,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Weaponry_2",
-                          "name": "New 7.5 mm MGs",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 250,
-                          "sl_cost": 75,
-                          "ge_cost": 50,
-                          "progress": 0
-                        }
-                      }
-                    }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
-                }
-              },
-              {
-                "id": "h-75a-4_france",
-                "name": "H-75A-4",
-                "image": "https://static.encyclopedia.warthunder.com/slots/h-75a-4_france.png",
-                "premium": false,
-                "squadron": false,
-                "event": false,
-                "rp_cost": 2000,
-                "sl_cost": 2000,
-                "talisman_cost_ge": 300,
-                "crew_training_sl": 600,
-                "experts_sl": 2100,
-                "aces_ge": 45,
-                "research_aces_rp": 110000,
-                "modifications": {
-                  "categories": {
-                    "Flight performance": {
-                      "grid": [
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ],
-                        [
-                          1,
-                          1
-                        ],
-                        [
-                          0,
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Flight_performance_1",
-                          "name": "Fuselage repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
-                          "rp_cost": 300,
-                          "sl_cost": 180,
-                          "ge_cost": 45,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Flight_performance_2",
-                          "name": "Radiator",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/radiator.png",
-                          "rp_cost": 300,
-                          "sl_cost": 180,
-                          "ge_cost": 45,
-                          "progress": 0
-                        },
-                        "3": {
-                          "id": "mod_Flight_performance_3",
-                          "name": "Compressor",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/compressor.png",
-                          "rp_cost": 500,
-                          "sl_cost": 300,
-                          "ge_cost": 75,
-                          "progress": 0
-                        },
-                        "4": {
-                          "id": "mod_Flight_performance_4",
-                          "name": "Wings repair",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
-                          "rp_cost": 370,
-                          "sl_cost": 220,
-                          "ge_cost": 55,
-                          "progress": 0
-                        },
-                        "5": {
-                          "id": "mod_Flight_performance_5",
-                          "name": "Engine",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_engine.png",
-                          "rp_cost": 370,
-                          "sl_cost": 220,
-                          "ge_cost": 55,
-                          "progress": 0
-                        },
-                        "6": {
-                          "id": "mod_Flight_performance_6",
-                          "name": "Engine injection",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/metanol.png",
-                          "rp_cost": 720,
-                          "sl_cost": 440,
-                          "ge_cost": 110,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Survivability": {
-                      "grid": [
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Survivability_1",
-                          "name": "Airframe",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
-                          "rp_cost": 500,
-                          "sl_cost": 300,
-                          "ge_cost": 75,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Survivability_2",
-                          "name": "Cover",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
-                          "rp_cost": 720,
-                          "sl_cost": 440,
-                          "ge_cost": 110,
-                          "progress": 0
-                        }
-                      }
-                    },
-                    "Weaponry": {
-                      "grid": [
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ],
-                        [
-                          1
-                        ],
-                        [
-                          0
-                        ]
-                      ],
-                      "mods": {
-                        "1": {
-                          "id": "mod_Weaponry_1",
-                          "name": "Offensive 7.5 mm belts",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                          "rp_cost": 300,
-                          "sl_cost": 180,
-                          "ge_cost": 45,
-                          "progress": 0
-                        },
-                        "2": {
-                          "id": "mod_Weaponry_2",
-                          "name": "New 7.5 mm MGs",
-                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
-                          "rp_cost": 370,
-                          "sl_cost": 220,
-                          "ge_cost": 55,
-                          "progress": 0
-                        }
-                      }
-                    }
-                  },
-                  "availableRP": 0,
-                  "researchedMods": []
-                }
-              }
-            ],
-            "name": "H-75 France",
-            "image": "https://static.encyclopedia.warthunder.com/slots/h-75_france_group.png"
-          },
-          "17": {
             "id": "maryland_group",
             "children": [
               {
@@ -633321,7 +640827,7 @@ export const progressTree = {
             "name": "Maryland",
             "image": "https://static.encyclopedia.warthunder.com/slots/maryland_group.png"
           },
-          "18": {
+          "17": {
             "id": "mb_151c1",
             "name": "M.B.151C.1",
             "image": "https://static.encyclopedia.warthunder.com/slots/mb_151c1.png",
@@ -649242,6 +656748,7 @@ export const progressTree = {
             "premium": true,
             "squadron": false,
             "event": false,
+            "ge_cost": 9270,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
             "experts_sl": 940000,
@@ -649489,8 +656996,7 @@ export const progressTree = {
               },
               "availableRP": 0,
               "researchedMods": []
-            },
-            "ge_cost": 9270
+            }
           },
           "7": {
             "id": "jaguar_e",
@@ -651272,6 +658778,15 @@ export const progressTree = {
             1,
             1,
             1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             1
           ]
         ],
@@ -654268,6 +661783,266 @@ export const progressTree = {
               "availableRP": 0,
               "researchedMods": []
             }
+          },
+          "12": {
+            "id": "mirage_2000_9ead_uae",
+            "name": "▄Mirage 2000-9EAD",
+            "image": "https://static.encyclopedia.warthunder.com/slots/mirage_2000_9ead_uae.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1770000,
+            "aces_ge": 3800,
+            "research_aces_rp": 2800000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "Offensive 30 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Sniper",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "New 30 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "PGM Laser",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "Matra R550 Magic 2",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "PGM IR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "Matra 530D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_longrange_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "MICA-EM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_mica_em_missile.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
           }
         }
       },
@@ -654279,7 +662054,7 @@ export const progressTree = {
             1,
             0,
             0,
-            0,
+            1,
             0,
             0
           ]
@@ -654774,6 +662549,273 @@ export const progressTree = {
                       "rp_cost": 15000,
                       "sl_cost": 23000,
                       "ge_cost": 480,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "3": {
+            "id": "f_35a_netherlands",
+            "name": "◘F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_netherlands.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
                       "progress": 0
                     }
                   }
@@ -674368,7 +682410,7 @@ export const progressTree = {
             "image": "https://static.encyclopedia.warthunder.com/slots/fr_amx_32_group.png"
           },
           "4": {
-            "id": "fr_m44_55_group",
+            "id": "fr_dca_prtl_group",
             "children": [
               {
                 "id": "fr_amx_30_dca",
@@ -674847,8 +682889,8 @@ export const progressTree = {
                 }
               }
             ],
-            "name": "Fr m44 55",
-            "image": "https://static.encyclopedia.warthunder.com/slots/fr_m44_55_group.png"
+            "name": "Fr Dca Prtl",
+            "image": "https://static.encyclopedia.warthunder.com/slots/fr_dca_prtl_group.png"
           },
           "5": {
             "id": "fr_amx_30_acra",
@@ -677149,7 +685191,7 @@ export const progressTree = {
             1,
             1,
             1,
-            0
+            1
           ],
           [
             0,
@@ -678776,6 +686818,280 @@ export const progressTree = {
             }
           },
           "7": {
+            "id": "fr_vbci_philoctetes",
+            "name": "VBCI/T40",
+            "image": "https://static.encyclopedia.warthunder.com/slots/fr_vbci_philoctetes.png",
+            "premium": true,
+            "squadron": false,
+            "event": false,
+            "talisman_cost_ge": 0,
+            "crew_training_sl": 10000,
+            "experts_sl": 1160000,
+            "aces_ge": 2100,
+            "research_aces_rp": 2150000,
+            "modifications": {
+              "categories": {
+                "Mobility": {
+                  "grid": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Mobility_1",
+                      "name": "Tires",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_wheels.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Mobility_2",
+                      "name": "Suspension",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_car_suspension.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Mobility_3",
+                      "name": "Brake System",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_break.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Mobility_4",
+                      "name": "Filters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_filter.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Mobility_5",
+                      "name": "Transmission",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_transmission.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Mobility_6",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_engine.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Protection": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Protection_1",
+                      "name": "Improved Parts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_tool_kit.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Protection_2",
+                      "name": "Improved FPE",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/extinguisher.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Protection_3",
+                      "name": "Crew Replenishment",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_reinforcement_fr.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Protection_4",
+                      "name": "Smoke grenade",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/smoke_screen.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Firepower": {
+                  "grid": [
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Firepower_1",
+                      "name": "Horizontal Drive",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_horizontal_aiming.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Firepower_2",
+                      "name": "Laser rangefinder",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_laser_rangefinder.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Firepower_3",
+                      "name": "NVD",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/thermal_sight.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Firepower_4",
+                      "name": "Adjustment of Fire",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_cannon.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Firepower_5",
+                      "name": "Airstrike",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/airstrike.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Firepower_6",
+                      "name": "Elevation Mechanism",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_tank_vertical_aiming.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Firepower_7",
+                      "name": "Improved optics",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scouting.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Firepower_8",
+                      "name": "Scout UAV",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/scout_streak.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Firepower_9",
+                      "name": "Artillery Support",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/art_support.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Firepower_10",
+                      "name": "PPM CHR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Firepower_11",
+                      "name": "OET CHR",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                      "rp_cost": 0,
+                      "sl_cost": 0,
+                      "ge_cost": 0,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "8": {
             "id": "fr_leopard_2a4nl",
             "name": "Leopard 2A4NL",
             "image": "https://static.encyclopedia.warthunder.com/slots/fr_leopard_2a4nl.png",
@@ -679024,7 +687340,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "8": {
+          "9": {
             "id": "fr_leopard_2a4nl_les",
             "name": "Leopard 2 (OTCo)",
             "image": "https://static.encyclopedia.warthunder.com/slots/fr_leopard_2a4nl_les.png",
@@ -683657,271 +691973,545 @@ export const progressTree = {
             }
           },
           "2": {
-            "id": "fr_destroyer_desaix_class_kleber",
-            "name": "Kleber",
-            "image": "https://static.encyclopedia.warthunder.com/slots/fr_destroyer_desaix_class_kleber.png",
-            "premium": false,
-            "squadron": false,
-            "event": false,
-            "rp_cost": 7000,
-            "sl_cost": 7000,
-            "talisman_cost_ge": 530,
-            "crew_training_sl": 2500,
-            "experts_sl": 8700,
-            "aces_ge": 125,
-            "research_aces_rp": 160000,
-            "modifications": {
-              "categories": {
-                "Seakeeping": {
-                  "grid": [
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ],
-                    [
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Seakeeping_1",
-                      "name": "Dry-Docking",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
-                      "rp_cost": 270,
-                      "sl_cost": 270,
-                      "ge_cost": 75,
-                      "progress": 0
+            "id": "fr_destroyer_kleber_duchaffault_group",
+            "children": [
+              {
+                "id": "fr_destroyer_desaix_class_kleber",
+                "name": "Kleber",
+                "image": "https://static.encyclopedia.warthunder.com/slots/fr_destroyer_desaix_class_kleber.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 7000,
+                "sl_cost": 7000,
+                "talisman_cost_ge": 530,
+                "crew_training_sl": 2500,
+                "experts_sl": 8700,
+                "aces_ge": 125,
+                "research_aces_rp": 160000,
+                "modifications": {
+                  "categories": {
+                    "Seakeeping": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Seakeeping_1",
+                          "name": "Dry-Docking",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                          "rp_cost": 270,
+                          "sl_cost": 270,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Seakeeping_2",
+                          "name": "Rudder Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Seakeeping_3",
+                          "name": "Propeller Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                          "rp_cost": 340,
+                          "sl_cost": 340,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Seakeeping_4",
+                          "name": "Engine Maintenance",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                          "rp_cost": 550,
+                          "sl_cost": 550,
+                          "ge_cost": 150,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "2": {
-                      "id": "mod_Seakeeping_2",
-                      "name": "Rudder Replacement",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
+                    "Unsinkability": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Unsinkability_1",
+                          "name": "Damage Control Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                          "rp_cost": 270,
+                          "sl_cost": 270,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Unsinkability_2",
+                          "name": "Fire Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Unsinkability_3",
+                          "name": "Smokescreen",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Unsinkability_4",
+                          "name": "Ventilation",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                          "rp_cost": 340,
+                          "sl_cost": 340,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Unsinkability_5",
+                          "name": "Shrapnel Protection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                          "rp_cost": 340,
+                          "sl_cost": 340,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Unsinkability_6",
+                          "name": "New Pumps",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                          "rp_cost": 550,
+                          "sl_cost": 550,
+                          "ge_cost": 150,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Unsinkability_7",
+                          "name": "Ammo Wetting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                          "rp_cost": 550,
+                          "sl_cost": 550,
+                          "ge_cost": 150,
+                          "progress": 0
+                        }
+                      }
                     },
-                    "3": {
-                      "id": "mod_Seakeeping_3",
-                      "name": "Propeller Replacement",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
-                      "rp_cost": 340,
-                      "sl_cost": 340,
-                      "ge_cost": 95,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Seakeeping_4",
-                      "name": "Engine Maintenance",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
-                      "rp_cost": 550,
-                      "sl_cost": 550,
-                      "ge_cost": 150,
-                      "progress": 0
+                    "Firepower": {
+                      "grid": [
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          0,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "12.8 cm Sprgr. L/4.4 Bd.Z",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_base_fuse_tank.png",
+                          "rp_cost": 270,
+                          "sl_cost": 270,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "40 mm HE",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 270,
+                          "sl_cost": 270,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "Anti-Air Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
+                          "rp_cost": 270,
+                          "sl_cost": 270,
+                          "ge_cost": 75,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "12.8 cm Sprgr. L/4.4 Zt.Z",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_dist_fuse_ship.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "40 mm AP",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "Auxiliary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                          "rp_cost": 250,
+                          "sl_cost": 250,
+                          "ge_cost": 70,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "Improved Rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                          "rp_cost": 340,
+                          "sl_cost": 340,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "8": {
+                          "id": "mod_Firepower_8",
+                          "name": "Primary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                          "rp_cost": 340,
+                          "sl_cost": 340,
+                          "ge_cost": 95,
+                          "progress": 0
+                        },
+                        "9": {
+                          "id": "mod_Firepower_9",
+                          "name": "Torpedo Mode",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                          "rp_cost": 550,
+                          "sl_cost": 550,
+                          "ge_cost": 150,
+                          "progress": 0
+                        }
+                      }
                     }
-                  }
-                },
-                "Unsinkability": {
-                  "grid": [
-                    [
-                      1,
-                      0
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Unsinkability_1",
-                      "name": "Damage Control Division",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
-                      "rp_cost": 270,
-                      "sl_cost": 270,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Unsinkability_2",
-                      "name": "Fire Division",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Unsinkability_3",
-                      "name": "Smokescreen",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Unsinkability_4",
-                      "name": "Ventilation",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
-                      "rp_cost": 340,
-                      "sl_cost": 340,
-                      "ge_cost": 95,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Unsinkability_5",
-                      "name": "Shrapnel Protection",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
-                      "rp_cost": 340,
-                      "sl_cost": 340,
-                      "ge_cost": 95,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Unsinkability_6",
-                      "name": "New Pumps",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
-                      "rp_cost": 550,
-                      "sl_cost": 550,
-                      "ge_cost": 150,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Unsinkability_7",
-                      "name": "Ammo Wetting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
-                      "rp_cost": 550,
-                      "sl_cost": 550,
-                      "ge_cost": 150,
-                      "progress": 0
-                    }
-                  }
-                },
-                "Firepower": {
-                  "grid": [
-                    [
-                      1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      1,
-                      1
-                    ],
-                    [
-                      1,
-                      0,
-                      1
-                    ],
-                    [
-                      1,
-                      0,
-                      0
-                    ]
-                  ],
-                  "mods": {
-                    "1": {
-                      "id": "mod_Firepower_1",
-                      "name": "12.8 cm Sprgr. L/4.4 Bd.Z",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_base_fuse_tank.png",
-                      "rp_cost": 270,
-                      "sl_cost": 270,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "2": {
-                      "id": "mod_Firepower_2",
-                      "name": "40 mm HE",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 270,
-                      "sl_cost": 270,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "3": {
-                      "id": "mod_Firepower_3",
-                      "name": "Anti-Air Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aa_caliber_turrets.png",
-                      "rp_cost": 270,
-                      "sl_cost": 270,
-                      "ge_cost": 75,
-                      "progress": 0
-                    },
-                    "4": {
-                      "id": "mod_Firepower_4",
-                      "name": "12.8 cm Sprgr. L/4.4 Zt.Z",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_dist_fuse_ship.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
-                    },
-                    "5": {
-                      "id": "mod_Firepower_5",
-                      "name": "40 mm AP",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
-                    },
-                    "6": {
-                      "id": "mod_Firepower_6",
-                      "name": "Auxiliary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
-                      "rp_cost": 250,
-                      "sl_cost": 250,
-                      "ge_cost": 70,
-                      "progress": 0
-                    },
-                    "7": {
-                      "id": "mod_Firepower_7",
-                      "name": "Improved Rangefinder",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
-                      "rp_cost": 340,
-                      "sl_cost": 340,
-                      "ge_cost": 95,
-                      "progress": 0
-                    },
-                    "8": {
-                      "id": "mod_Firepower_8",
-                      "name": "Primary Armament Targeting",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
-                      "rp_cost": 340,
-                      "sl_cost": 340,
-                      "ge_cost": 95,
-                      "progress": 0
-                    },
-                    "9": {
-                      "id": "mod_Firepower_9",
-                      "name": "Torpedo Mode",
-                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
-                      "rp_cost": 550,
-                      "sl_cost": 550,
-                      "ge_cost": 150,
-                      "progress": 0
-                    }
-                  }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
                 }
               },
-              "availableRP": 0,
-              "researchedMods": []
-            }
+              {
+                "id": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+                "name": "Jurien de la Gravière",
+                "image": "https://static.encyclopedia.warthunder.com/slots/fr_destroyer_jurien_de_la_graviere_class_duchaffault.png",
+                "premium": false,
+                "squadron": false,
+                "event": false,
+                "rp_cost": 4500,
+                "sl_cost": 4500,
+                "talisman_cost_ge": 640,
+                "crew_training_sl": 4500,
+                "experts_sl": 16000,
+                "aces_ge": 180,
+                "research_aces_rp": 190000,
+                "modifications": {
+                  "categories": {
+                    "Seakeeping": {
+                      "grid": [
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ],
+                        [
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Seakeeping_1",
+                          "name": "Dry-Docking",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_hull.png",
+                          "rp_cost": 570,
+                          "sl_cost": 640,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Seakeeping_2",
+                          "name": "Rudder Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_rudder.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Seakeeping_3",
+                          "name": "Propeller Replacement",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_screw.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Seakeeping_4",
+                          "name": "Engine Maintenance",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_engine.png",
+                          "rp_cost": 550,
+                          "sl_cost": 610,
+                          "ge_cost": 135,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Unsinkability": {
+                      "grid": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Unsinkability_1",
+                          "name": "Damage Control Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_damage_control_crew.png",
+                          "rp_cost": 570,
+                          "sl_cost": 640,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Unsinkability_2",
+                          "name": "Fire Division",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_fire_control_crew.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Unsinkability_3",
+                          "name": "Smokescreen",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/engine_smoke_screen_system.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Unsinkability_4",
+                          "name": "Shrapnel Protection",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_anti_fragmentation_protection.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Unsinkability_5",
+                          "name": "Ventilation",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_venting.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Unsinkability_6",
+                          "name": "New Pumps",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_ship_pumps.png",
+                          "rp_cost": 550,
+                          "sl_cost": 610,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Unsinkability_7",
+                          "name": "Ammo Wetting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_ammo_wetting.png",
+                          "rp_cost": 550,
+                          "sl_cost": 610,
+                          "ge_cost": 135,
+                          "progress": 0
+                        }
+                      }
+                    },
+                    "Firepower": {
+                      "grid": [
+                        [
+                          0,
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1,
+                          1
+                        ],
+                        [
+                          1,
+                          1,
+                          0
+                        ]
+                      ],
+                      "mods": {
+                        "1": {
+                          "id": "mod_Firepower_1",
+                          "name": "20 mm HE",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 570,
+                          "sl_cost": 640,
+                          "ge_cost": 140,
+                          "progress": 0
+                        },
+                        "2": {
+                          "id": "mod_Firepower_2",
+                          "name": "120 mm APCBC Perforante",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "3": {
+                          "id": "mod_Firepower_3",
+                          "name": "20 mm AP",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/tank_ammo.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "4": {
+                          "id": "mod_Firepower_4",
+                          "name": "Auxiliary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_aux_caliber_turrets.png",
+                          "rp_cost": 320,
+                          "sl_cost": 360,
+                          "ge_cost": 80,
+                          "progress": 0
+                        },
+                        "5": {
+                          "id": "mod_Firepower_5",
+                          "name": "120 mm HE-TF Contro-aerea",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/he_frag_dist_fuse_ship.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "6": {
+                          "id": "mod_Firepower_6",
+                          "name": "Improved Rangefinder",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_rangefinder.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "7": {
+                          "id": "mod_Firepower_7",
+                          "name": "Primary Armament Targeting",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/new_main_caliber_turrets.png",
+                          "rp_cost": 350,
+                          "sl_cost": 390,
+                          "ge_cost": 85,
+                          "progress": 0
+                        },
+                        "8": {
+                          "id": "mod_Firepower_8",
+                          "name": "Torpedo Mode",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/torpedo.png",
+                          "rp_cost": 550,
+                          "sl_cost": 610,
+                          "ge_cost": 135,
+                          "progress": 0
+                        },
+                        "9": {
+                          "id": "mod_Firepower_9",
+                          "name": "Bomb mortar",
+                          "image": "https://static.encyclopedia.warthunder.com/gui_skin/ship_mortar.png",
+                          "rp_cost": 550,
+                          "sl_cost": 610,
+                          "ge_cost": 135,
+                          "progress": 0
+                        }
+                      }
+                    }
+                  },
+                  "availableRP": 0,
+                  "researchedMods": []
+                }
+              }
+            ],
+            "name": "Fr Destroyer Kleber Duchaffault",
+            "image": "https://static.encyclopedia.warthunder.com/slots/fr_destroyer_kleber_duchaffault_group.png"
           },
           "3": {
             "id": "fr_destroyer_aigle_class_aigle",
@@ -708863,6 +717453,7 @@ export const progressTree = {
             "premium": true,
             "squadron": false,
             "event": false,
+            "ge_cost": 9090,
             "talisman_cost_ge": 0,
             "crew_training_sl": 10000,
             "experts_sl": 860000,
@@ -709043,8 +717634,7 @@ export const progressTree = {
               },
               "availableRP": 0,
               "researchedMods": []
-            },
-            "ge_cost": 9090
+            }
           }
         }
       },
@@ -714385,7 +722975,7 @@ export const progressTree = {
             1,
             0,
             0,
-            0,
+            1,
             0,
             0
           ]
@@ -714698,6 +723288,273 @@ export const progressTree = {
                       "rp_cost": 20000,
                       "sl_cost": 31000,
                       "ge_cost": 880,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "2": {
+            "id": "f_35a_finland",
+            "name": "▄F-35A",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35a_finland.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 450,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 14000,
+                      "sl_cost": 21000,
+                      "ge_cost": 490,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 560,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 700,
                       "progress": 0
                     }
                   }
@@ -751642,7 +760499,7 @@ export const progressTree = {
         "name": "VI",
         "grid": [
           [
-            0,
+            1,
             0,
             1,
             1,
@@ -751652,6 +760509,282 @@ export const progressTree = {
         ],
         "vehicles": {
           "1": {
+            "id": "f_35i_adir",
+            "name": "F-35I",
+            "image": "https://static.encyclopedia.warthunder.com/slots/f_35i_adir.png",
+            "premium": false,
+            "squadron": false,
+            "event": false,
+            "rp_cost": 410000,
+            "sl_cost": 410000,
+            "talisman_cost_ge": 3600,
+            "crew_training_sl": 310000,
+            "experts_sl": 1100000,
+            "aces_ge": 3800,
+            "research_aces_rp": 1430000,
+            "modifications": {
+              "categories": {
+                "Flight performance": {
+                  "grid": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Flight_performance_1",
+                      "name": "Compressor",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_compressor.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Flight_performance_2",
+                      "name": "Fuselage repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_fuse.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Flight_performance_3",
+                      "name": "New boosters",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/booster.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Flight_performance_4",
+                      "name": "Airframe",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_frame.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Flight_performance_5",
+                      "name": "Wings repair",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/aerodinamic_wing.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 590,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Flight_performance_6",
+                      "name": "Cover",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/armor_cover.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 590,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Flight_performance_7",
+                      "name": "Engine",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 730,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Survivability": {
+                  "grid": [
+                    [
+                      1
+                    ],
+                    [
+                      1
+                    ],
+                    [
+                      0
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Survivability_1",
+                      "name": "MAW",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/heli_false_thermal_targets.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Survivability_2",
+                      "name": "G-suit",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/g_suit.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Survivability_3",
+                      "name": "EFS",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/jet_engine_extinguisher.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 730,
+                      "progress": 0
+                    }
+                  }
+                },
+                "Weaponry": {
+                  "grid": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ]
+                  ],
+                  "mods": {
+                    "1": {
+                      "id": "mod_Weaponry_1",
+                      "name": "LGBU",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/laser_guided_bomb.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "2": {
+                      "id": "mod_Weaponry_2",
+                      "name": "Offensive 25 mm belts",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/ammo.png",
+                      "rp_cost": 13000,
+                      "sl_cost": 20000,
+                      "ge_cost": 480,
+                      "progress": 0
+                    },
+                    "3": {
+                      "id": "mod_Weaponry_3",
+                      "name": "JDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "4": {
+                      "id": "mod_Weaponry_4",
+                      "name": "SPICE 1000/2000",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/optical_guided_bomb.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "5": {
+                      "id": "mod_Weaponry_5",
+                      "name": "New 25 mm cannons",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/weapon.png",
+                      "rp_cost": 12000,
+                      "sl_cost": 18000,
+                      "ge_cost": 440,
+                      "progress": 0
+                    },
+                    "6": {
+                      "id": "mod_Weaponry_6",
+                      "name": "LJDAM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_jdam_01.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 590,
+                      "progress": 0
+                    },
+                    "7": {
+                      "id": "mod_Weaponry_7",
+                      "name": "GBU-53",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/bomb_glide_little.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 590,
+                      "progress": 0
+                    },
+                    "8": {
+                      "id": "mod_Weaponry_8",
+                      "name": "AIM-120C",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 16000,
+                      "sl_cost": 24000,
+                      "ge_cost": 590,
+                      "progress": 0
+                    },
+                    "9": {
+                      "id": "mod_Weaponry_9",
+                      "name": "AGM-154C1",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/agm_heavy_long_range_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 730,
+                      "progress": 0
+                    },
+                    "10": {
+                      "id": "mod_Weaponry_10",
+                      "name": "ARM",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/anti_radiation_type_b_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 730,
+                      "progress": 0
+                    },
+                    "11": {
+                      "id": "mod_Weaponry_11",
+                      "name": "AIM-120D",
+                      "image": "https://static.encyclopedia.warthunder.com/gui_skin/air_to_air_type_b_midrange_missile.png",
+                      "rp_cost": 20000,
+                      "sl_cost": 31000,
+                      "ge_cost": 730,
+                      "progress": 0
+                    }
+                  }
+                }
+              },
+              "availableRP": 0,
+              "researchedMods": []
+            }
+          },
+          "2": {
             "id": "f_15ia",
             "name": "F-15IA Ra’am II",
             "image": "https://static.encyclopedia.warthunder.com/slots/f_15ia.png",
@@ -751994,7 +761127,7 @@ export const progressTree = {
               "researchedMods": []
             }
           },
-          "2": {
+          "3": {
             "id": "rafale_eg_greece",
             "name": "▄Rafale EG",
             "image": "https://static.encyclopedia.warthunder.com/slots/rafale_eg_greece.png",

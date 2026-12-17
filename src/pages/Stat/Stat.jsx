@@ -494,6 +494,8 @@ const Stat = () => {
   const [reportMessage, setReportMessage] = useState('');
   const [hoveredBattle, setHoveredBattle] = useState(null);
   const [pinnedBattleSession, setPinnedBattleSession] = useState(null);
+  const [hoveredExpense, setHoveredExpense] = useState(null);
+  const [pinnedExpenseKey, setPinnedExpenseKey] = useState(null);
   const [chartTab, setChartTab] = useState('Par char');
   const [hoveredBarIndex, setHoveredBarIndex] = useState(null);
   const [mainChartSize, setMainChartSize] = useState({ height: 220, minWidth: 0 });
@@ -519,10 +521,36 @@ const Stat = () => {
     }, 120);
   };
 
+  const openExpenseTooltip = (point, clientX, clientY) => {
+    if (tooltipCloseTimeoutRef.current) {
+      clearTimeout(tooltipCloseTimeoutRef.current);
+      tooltipCloseTimeoutRef.current = null;
+    }
+
+    setHoveredExpense({ point, clientX, clientY });
+  };
+
+  const scheduleCloseExpenseTooltip = () => {
+    if (tooltipCloseTimeoutRef.current) {
+      clearTimeout(tooltipCloseTimeoutRef.current);
+    }
+
+    tooltipCloseTimeoutRef.current = setTimeout(() => {
+      setHoveredExpense(null);
+      tooltipCloseTimeoutRef.current = null;
+    }, 120);
+  };
+
   useEffect(() => {
     const handleOutsidePointerDown = (event) => {
-      if (event.target.closest?.('[data-battle-tooltip], [data-battle-point], [data-battle-chart]')) return;
+      if (
+        event.target.closest?.(
+          '[data-battle-tooltip], [data-battle-point], [data-battle-chart], [data-expense-tooltip], [data-expense-point]'
+        )
+      ) return;
+
       setPinnedBattleSession(null);
+      setPinnedExpenseKey(null);
     };
     document.addEventListener('pointerdown', handleOutsidePointerDown);
     return () => {
@@ -1933,52 +1961,6 @@ const Stat = () => {
           Annuler le dernier ajout
         </button>
 
-        {/* Dépenses automatiques de l'arbre */}
-        <div
-          style={{
-            marginTop: '16px',
-            padding: '14px 16px',
-            backgroundColor: theme.colors.surfaceLight,
-            border: `1px solid ${theme.colors.border}`,
-            borderRadius: theme.radius.md,
-          }}
-        >
-          <h3
-            style={{
-              margin: '0 0 10px 0',
-              fontSize: '0.95rem',
-              color: theme.colors.text,
-            }}
-          >
-            Dépenses automatiques de l'arbre
-          </h3>
-
-          {automaticExpenses.map((expense) => (
-            <div
-              key={expense.id}
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                padding: '6px 10px',
-                marginBottom: '6px',
-                backgroundColor: theme.colors.surface,
-                borderRadius: theme.radius.sm,
-                fontSize: '0.85rem',
-              }}
-            >
-              <span>{expense.name}</span>
-              <strong style={{ display: 'inline-flex', alignItems: 'center', color: theme.colors.danger }}>
-                -{expense.amount.toLocaleString()} SL
-              </strong>
-            </div>
-          ))}
-
-          <strong style={{ display: 'block', marginTop: '8px', color: theme.colors.text }}>
-            Total : {totalAutomaticExpenses.toLocaleString()} SL
-          </strong>
-        </div>
-
         {(slHistory.length > 0 || baseSl !== 0 || automaticExpenses.length > 0) && (() => {
           // Construction des points cumulés : point 0 = capital de départ, puis +SL à chaque bataille
           let runningCapital = baseSl;
@@ -2290,28 +2272,63 @@ const Stat = () => {
                         }
 
                         if (pt.isExpense) {
-                          const expenseTooltip = [
-                            'Dépenses entre les batailles',
-                            ...pt.purchases.map(
-                              (purchase) =>
-                                `${purchase.name} : -${Number(purchase.amount).toLocaleString('fr-FR')} SL`
-                            ),
-                            `Total dépensé : -${pt.total.toLocaleString('fr-FR')} SL`,
-                            `Capital après dépenses : ${pt.capital.toLocaleString('fr-FR')} SL`,
-                          ].join('\n');
+                          const isPinned = pinnedExpenseKey === pt.key;
 
                           return (
-                            <g key={pt.key}>
-                              <circle
-                                cx={x}
-                                cy={y}
-                                r="7"
-                                fill={theme.colors.danger}
-                                stroke={theme.colors.background}
-                                strokeWidth="2"
-                              />
-                              <title>{expenseTooltip}</title>
-                            </g>
+                            <circle
+                              key={pt.key}
+                              data-expense-point="true"
+                              cx={x}
+                              cy={y}
+                              r={isPinned ? '9' : '7'}
+                              fill={isPinned ? '#fff' : theme.colors.danger}
+                              stroke={isPinned ? theme.colors.danger : theme.colors.background}
+                              strokeWidth={isPinned ? '3' : '2'}
+                              style={{
+                                cursor: 'pointer',
+                                transition: 'r 0.15s ease',
+                              }}
+                              onMouseEnter={(event) => {
+                                openExpenseTooltip(pt, event.clientX, event.clientY);
+                              }}
+                              onMouseMove={(event) => {
+                                if (pinnedExpenseKey !== pt.key) {
+                                  openExpenseTooltip(pt, event.clientX, event.clientY);
+                                }
+                              }}
+                              onMouseLeave={() => {
+                                if (pinnedExpenseKey !== pt.key) {
+                                  scheduleCloseExpenseTooltip();
+                                }
+                              }}
+                              onClick={(event) => {
+                                event.stopPropagation();
+
+                                if (pinnedExpenseKey === pt.key) {
+                                  setPinnedExpenseKey(null);
+                                  setHoveredExpense(null);
+                                } else {
+                                  setPinnedExpenseKey(pt.key);
+                                  openExpenseTooltip(pt, event.clientX, event.clientY);
+                                }
+                              }}
+                              onFocus={(event) => {
+                                const rect = event.currentTarget.getBoundingClientRect();
+                                openExpenseTooltip(
+                                  pt,
+                                  rect.left + rect.width / 2,
+                                  rect.top
+                                );
+                              }}
+                              onBlur={() => {
+                                if (pinnedExpenseKey !== pt.key) {
+                                  scheduleCloseExpenseTooltip();
+                                }
+                              }}
+                              tabIndex="0"
+                              role="button"
+                              aria-label="Afficher le détail des dépenses"
+                            />
                           );
                         }
 
@@ -2576,6 +2593,151 @@ const Stat = () => {
                             </div>
                           );
                         })}
+                      </div>
+                    </div>
+                  );
+                })()}
+
+                {/* Fenêtre flottante des dépenses entre les batailles */}
+                {hoveredExpense && (() => {
+                  const point = hoveredExpense.point;
+
+                  const isPinned = pinnedExpenseKey === point.key;
+
+                  return (
+                    <div
+                      role="tooltip"
+                      data-expense-tooltip="true"
+                      onMouseEnter={() => {
+                        if (tooltipCloseTimeoutRef.current) {
+                          clearTimeout(tooltipCloseTimeoutRef.current);
+                          tooltipCloseTimeoutRef.current = null;
+                        }
+                      }}
+                      onMouseLeave={() => {
+                        if (!isPinned) {
+                          scheduleCloseExpenseTooltip();
+                        }
+                      }}
+                      style={{
+                        position: 'fixed',
+                        left: `${Math.max(
+                          8,
+                          Math.min(
+                            hoveredExpense.clientX + 14,
+                            window.innerWidth - 310
+                          )
+                        )}px`,
+                        top: `${Math.max(
+                          8,
+                          Math.min(
+                            hoveredExpense.clientY - 12,
+                            window.innerHeight - 240
+                          )
+                        )}px`,
+                        zIndex: 20,
+                        minWidth: '230px',
+                        maxWidth: 'min(300px, calc(100vw - 16px))',
+                        maxHeight: 'min(320px, calc(100vh - 16px))',
+                        overflowY: 'auto',
+                        padding: '8px 12px',
+                        borderRadius: theme.radius.sm,
+                        border: `1px solid ${theme.colors.border}`,
+                        background: theme.colors.surface,
+                        color: theme.colors.text,
+                        boxShadow: '0 4px 14px rgba(0,0,0,0.25)',
+                        fontSize: '0.8rem',
+                        lineHeight: 1.45,
+                        pointerEvents: 'auto',
+                      }}
+                    >
+                      <div style={{
+                        display: 'flex',
+                        flexDirection: 'column',
+                      }}>
+
+                        <div style={{
+                          fontWeight: '700',
+                          padding: '5px 0',
+                          borderBottom: '1px solid rgba(255,255,255,0.18)',
+                        }}>
+                          Dépenses entre les batailles
+                        </div>
+
+                        {point.purchases.map((purchase, index) => (
+                          <div
+                            key={purchase.uniqueId || purchase.id || index}
+                            style={{
+                              display: 'flex',
+                              justifyContent: 'space-between',
+                              alignItems: 'center',
+                              gap: '12px',
+                              padding: '5px 0',
+                              borderBottom: '1px solid rgba(255,255,255,0.18)',
+                            }}
+                          >
+                            <span style={{
+                              minWidth: 0,
+                              overflowWrap: 'anywhere',
+                              textAlign: 'left',
+                            }}>
+                              {purchase.name}
+                            </span>
+
+                            <span style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              flexShrink: 0,
+                              fontWeight: '600',
+                              color: theme.colors.danger,
+                            }}>
+                              -{Number(purchase.amount).toLocaleString('fr-FR')}
+                              <SlIcon size="1.15em" />
+                            </span>
+                          </div>
+                        ))}
+
+                        <div style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'center',
+                          gap: '12px',
+                          padding: '6px 0',
+                          borderBottom: '1px solid rgba(255,255,255,0.18)',
+                          fontWeight: '700',
+                        }}>
+                          <span>Total dépensé</span>
+
+                          <span style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            color: theme.colors.danger,
+                          }}>
+                            -{point.total.toLocaleString('fr-FR')}
+                            <SlIcon size="1.15em" />
+                          </span>
+                        </div>
+
+                        <div style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'center',
+                          gap: '12px',
+                          padding: '6px 0',
+                          fontWeight: '700',
+                          color: theme.colors.accent,
+                        }}>
+                          <span>Capital restant</span>
+
+                          <span style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                          }}>
+                            {point.capital.toLocaleString('fr-FR')}
+                            <SlIcon size="1.15em" />
+                          </span>
+                        </div>
+
                       </div>
                     </div>
                   );

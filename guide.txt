@@ -62,8 +62,8 @@ pour mettre a jour le fichier server-response.js, excécuter node server.js
 
 
 Nouvelle liste des choses a faire:
-->finir les ârbres de recherches, c'est long mais nécessaire urgemment
-->changer l'icone talisman et équipage dans la page stat
+finir les ârbres de recherches, c'est long mais nécessaire urgemment
+changer l'icone talisman et équipage dans la page stat
 ->changer l'icone des modifications et des véhicules dans la page des stats
 mettre correctement les icones d'équipages et talisman dans les bloc de véhicule
 faire fonctionner les logos (crew/spade/talisman) pour les children
@@ -71,7 +71,7 @@ faire fonctionner les logos (crew/spade/talisman) pour les children
 -rendre le fond des children opaque
 ->rendre le site utilisable sur mobile
 ->faire une barre de recherche pour être directement rediriger sur le véhicule souhaiter
-->ajouter un systeme de véhicule en cours de recherche, en incluant les mods
+->ajouter un systeme de véhicule en cours de recherche, en incluant les MODS
 ->faire un systeme d'avancement automatique en copiant les résultats d'une bataille dans le site
 faire une zone pour voir: les véhicules a acheter, les véhicules en cours de recherche, les véhicules non spade.
 ->refaire le css des modifications
@@ -80,4 +80,4 @@ faire une zone pour voir: les véhicules a acheter, les véhicules en cours de r
 ->faire fonctionner les véhicules d'escadron avec leur progression détaillé
 ->faire le css pour le bouton recherche du véhicule
 mettre en surbrillance le véhicule rechercher
-->régler le problème des couts rp des premiers helico
+->régler le problème des couts sl des premiers helico
